@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-07-23T00:00:00.000Z",
-  "promptCount": 57,
-  "variantCount": 230,
+  "updatedAt": "2026-07-27T00:00:00.000Z",
+  "promptCount": 58,
+  "variantCount": 235,
   "prompts": [
     {
       "$schema": "../schema.json",
@@ -9728,6 +9728,202 @@
         "zh": {
           "title": "黑化钢园艺修枝剪多平台套图",
           "description": "让同一把黑化钢修枝剪在白底零售、铁匠工艺、玫瑰园细节、成年园艺动作和工具平铺中保持一致。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0058",
+      "slug": "ivory-coral-instant-camera-platform-set",
+      "model": "gpt-image-2",
+      "title": "Ivory-and-Coral Instant Camera Platform Set",
+      "description": "Keeps one fictional instant camera consistent across clean retail, lens-detail electronics merchandising, Mediterranean travel editorial, adult creator action, and a tactile scrapbook flat lay.",
+      "prompt": "Create five platform-native e-commerce images for exactly one fictional unbranded instant camera, preserving its exact product design while varying scene, composition, lighting, and platform intent.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "consumer-electronics",
+      "useCases": [
+        "main-image",
+        "detail-macro",
+        "branded-hero",
+        "on-model",
+        "lifestyle-scene"
+      ],
+      "styles": [
+        "bright-playful",
+        "editorial",
+        "social-native"
+      ],
+      "backgrounds": [
+        "pure-white",
+        "dark-studio",
+        "outdoor-location",
+        "lifestyle-location",
+        "natural-material"
+      ],
+      "platforms": [
+        "amazon",
+        "best-buy",
+        "shopify",
+        "tiktok-shop",
+        "pinterest"
+      ],
+      "aspectRatios": [
+        "4:5",
+        "5:8"
+      ],
+      "assetPurpose": "campaign-set",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU."
+      },
+      "productInvariants": [
+        "Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.",
+        "Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side."
+      ],
+      "negativePrompt": "No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "amazon-instant-camera-main",
+          "title": "AMAZON INSTANT CAMERA MAIN",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: product-mockup.\nAsset type: main image for amazon.\nPrimary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.\nProduct design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.\nScene/backdrop: Place the camera at a slight three-quarter angle on seamless pure #FFFFFF, with the strap resting in one neat loose curve beside the right edge.\nComposition/framing: Center the complete camera at about 76% frame fill; show the full body, lens, viewfinder, shutter button, print slot, strap attachment, and a restrained contact shadow.\nLighting/mood: Broad high-key electronics softboxes, clean ivory color, controlled silver and optical-glass highlights, and neutral white balance.\nMaterials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.\nProduct invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.\nConstraints: Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.\nAvoid: No instant print, packaging, hand, prop, reflection pool, colored backdrop, cropped strap, extra button, or tilted horizon. No brand, text, logo, fake display, extra camera, extra lens, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped geometry, watermark, cheap CGI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-ivory-coral-instant-camera/preview-1.png",
+            "alt": "Ivory and coral instant camera on pure white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "best-buy-lens-detail",
+          "title": "BEST BUY LENS DETAIL",
+          "useCase": "detail-macro",
+          "assetPurpose": "secondary-image",
+          "platforms": [
+            "best-buy"
+          ],
+          "background": "dark-studio",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: product-mockup.\nAsset type: secondary image for best buy.\nPrimary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.\nProduct design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.\nScene/backdrop: Stand the camera on a dark midnight-blue studio plinth with a cobalt-to-charcoal gradient and no other object.\nComposition/framing: Use a close low three-quarter electronics portrait while keeping the complete camera and strap attachment visible; make the lens, silver ring, viewfinder glass, coral texture, and front slot the visual hierarchy.\nLighting/mood: Precise cobalt rim light, one soft coral reflection, crisp controlled specular highlights, rich shadow detail, and premium electronics merchandising.\nMaterials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.\nProduct invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.\nConstraints: Keep the image photographic and product-led; show no technical claim, interface, annotation, or unverified feature.\nAvoid: No text callout, fake screen, exploded view, glowing lens, second camera, loose component, print, hand, colored button change, or cropped body. No brand, text, logo, extra lens, changed viewfinder position, missing strap, duplicate strap, impossible reflection, watermark, cheap CGI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-ivory-coral-instant-camera/preview-2.png",
+            "alt": "Instant camera lens and coral leatherette in a dark electronics studio",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "shopify-riviera-travel-hero",
+          "title": "SHOPIFY RIVIERA TRAVEL HERO",
+          "useCase": "branded-hero",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "shopify"
+          ],
+          "background": "outdoor-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: product-mockup.\nAsset type: branded hero for shopify.\nPrimary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera.\nProduct design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.\nScene/backdrop: Rest the camera on a sun-warmed pale travertine ledge above a turquoise Mediterranean cove, beside one folded coral linen ribbon and one small natural seashell.\nComposition/framing: Build a vertical editorial hero with the complete camera in sharp focus in the lower-middle frame, the strap falling naturally along the stone, and clean sea-and-sky negative space above.\nLighting/mood: Bright late-morning coastal sun, crisp graphic shadows, turquoise bounce, coral warmth, and polished travel-editorial energy.\nMaterials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, porous travertine, linen, shell, sea, and skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.\nProduct invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.\nConstraints: Keep the product dominant and complete, with an original fictional design and no implied travel or durability claim.\nAvoid: No person, hand, drink, sunglasses, second shell, instant print, readable signage, boat logo, extra camera, lens cap, open compartment, or strap knot. No brand, text, logo, changed color, missing strap, duplicate strap, watermark, cheap CGI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-ivory-coral-instant-camera/preview-3.png",
+            "alt": "Ivory and coral instant camera on a Mediterranean travertine ledge",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "tiktok-adult-street-creator",
+          "title": "TIKTOK SHOP ADULT STREET CREATOR",
+          "useCase": "on-model",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "tiktok-shop"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: photorealistic-natural.\nAsset type: social creative for tiktok shop.\nPrimary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera in safe adult use.\nProduct design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.\nScene/backdrop: A stylish adult creator stands safely on a wide pedestrian plaza at blue hour, holding the camera at chest height while looking through the upper-right viewfinder; the cream strap is secured around the right wrist.\nComposition/framing: Use a dynamic close vertical creator frame showing the adult from shoulders to waist, both complete hands, natural grip, unobstructed lens and coral panel, and soft city lights behind.\nLighting/mood: Direct on-camera flash mixed with cobalt evening ambience, lively coral accents, authentic skin texture, and confident social-native energy.\nMaterials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, fabric, pavement, and natural adult skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.\nProduct invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.\nConstraints: Show only one adult, exactly two anatomically correct hands, a safe stationary pose away from traffic, fingers clear of the lens and print slot, and no fake social interface.\nAvoid: No child, roadway, moving vehicle, extra finger, missing finger, face distortion, unsafe grip, second camera, instant print, fake UI, engagement icons, text, brand, logo, changed product color, missing strap, floating strap, watermark, cheap CGI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-ivory-coral-instant-camera/preview-4.png",
+            "alt": "Adult street creator safely using an ivory and coral instant camera",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-scrapbook-flatlay",
+          "title": "PINTEREST SCRAPBOOK FLAT LAY",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "natural-material",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: product-mockup.\nAsset type: social creative for pinterest.\nPrimary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.\nProduct design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.\nScene/backdrop: Arrange the camera on a pale birch tabletop beside exactly two blank white instant-photo cards, one loose coral linen ribbon, one small natural seashell, and three tiny dried blue flowers.\nComposition/framing: Use an organized overhead editorial flat lay with the complete camera as the largest object, its strap forming one graceful curve, the two blank cards offset below, and balanced negative space.\nLighting/mood: Hard diagonal window sunlight, graphic plant-free shadows, warm birch bounce, vivid coral and powder-blue accents, and tactile saved-memory storytelling.\nMaterials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, uncoated paper, birch grain, linen, shell, and dried petals with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.\nProduct invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.\nConstraints: Keep both instant-photo cards completely blank and use only the listed prop counts; maintain an original fictional, unbranded product design.\nAvoid: No handwriting, printed photo, scrapbook text, sticker, tape, pen, hand, extra flower, second shell, second camera, cropped strap, fake brand, logo, watermark, changed product color, cheap CGI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-ivory-coral-instant-camera/preview-5.png",
+            "alt": "Instant camera with blank photo cards in a bright scrapbook flat lay",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          },
+          {
+            "type": "visual-research",
+            "url": "https://github.com/buluslan/gpt-image2-ecommerce"
+          },
+          {
+            "type": "visual-research",
+            "url": "https://github.com/motiful/product-shots"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-27"
+      },
+      "featured": false,
+      "publishedAt": "2026-07-27",
+      "translations": {
+        "zh": {
+          "title": "象牙白与珊瑚红即时相机多平台套图",
+          "description": "让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。"
         }
       }
     }

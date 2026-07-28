@@ -40,7 +40,7 @@ Copy any prompt from this library into PixPix to create or edit e-commerce image
 - **Use Cases**
   - [Branded hero](#usecases-branded-hero) · [Lifestyle scene](#usecases-lifestyle-scene) · [Marketplace main image](#usecases-main-image) · [Social commerce ad](#usecases-social-ad) · [On-model](#usecases-on-model) · [Feature visual](#usecases-feature-callout) · [Catalog image](#usecases-catalog-image) · [Detail and macro](#usecases-detail-macro)
 - **Platforms**
-  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [Xiaohongshu](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [Tmall Luxury](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Tmall](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Best Buy](#platforms-best-buy) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [Decathlon](#platforms-decathlon) · [Outdoor retail](#platforms-outdoor-retail) · [Chewy](#platforms-chewy) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [eBay](#platforms-ebay) · [JD](#platforms-jd) · [Meituan](#platforms-meituan) · [Shopee](#platforms-shopee) · [Uber Eats](#platforms-uber-eats)
+  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [Xiaohongshu](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [Tmall Luxury](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [Tmall](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [Decathlon](#platforms-decathlon) · [Outdoor retail](#platforms-outdoor-retail) · [Chewy](#platforms-chewy) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [eBay](#platforms-ebay) · [JD](#platforms-jd) · [Meituan](#platforms-meituan) · [Shopee](#platforms-shopee) · [Uber Eats](#platforms-uber-eats)
 
 ---
 
@@ -82,13 +82,13 @@ Each visible entry pairs one copy-ready prompt with the preview generated from t
 
 | Metric | Count |
 |---|---:|
-| Total prompts | **230** |
-| Product collections | **57** |
+| Total prompts | **235** |
+| Product collections | **58** |
 | ⭐ Prompt nổi bật | **6** |
-| Generated preview images | **230** |
+| Generated preview images | **235** |
 | Industries | **22** |
 | Platforms | **29** |
-| Last updated | **2026-07-23** |
+| Last updated | **2026-07-27** |
 
 ---
 
@@ -566,13 +566,13 @@ Avoid: No child, extra scarf, wind-obscured face, distorted fingers, branded dre
 
 > Sorted by publish date, newest first.
 
-<a id="categories-garden-and-planters"></a>
+<a id="categories-consumer-electronics"></a>
 
 <a id="usecases-main-image"></a>
 
 <a id="platforms-amazon"></a>
 
-<a id="platforms-etsy"></a>
+<a id="platforms-best-buy"></a>
 
 <a id="platforms-shopify"></a>
 
@@ -580,9 +580,406 @@ Avoid: No child, extra scarf, wind-obscured face, distorted fingers, branded dre
 
 <a id="platforms-pinterest"></a>
 
+<a id="prompt-ec-0058-amazon-instant-camera-main"></a>
+
+### No. 1: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: AMAZON INSTANT CAMERA MAIN
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
+
+#### Mô tả
+
+Keeps one fictional instant camera consistent across clean retail, lens-detail electronics merchandising, Mediterranean travel editorial, adult creator action, and a tactile scrapbook flat lay.
+
+> This title and description use the English fallback.
+
+**Marketplace main image · Amazon · 4:5**
+
+#### Prompt
+
+```text
+Use case: product-mockup.
+Asset type: main image for amazon.
+Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Place the camera at a slight three-quarter angle on seamless pure #FFFFFF, with the strap resting in one neat loose curve beside the right edge.
+Composition/framing: Center the complete camera at about 76% frame fill; show the full body, lens, viewfinder, shutter button, print slot, strap attachment, and a restrained contact shadow.
+Lighting/mood: Broad high-key electronics softboxes, clean ivory color, controlled silver and optical-glass highlights, and neutral white balance.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
+Avoid: No instant print, packaging, hand, prop, reflection pool, colored backdrop, cropped strap, extra button, or tilted horizon. No brand, text, logo, fake display, extra camera, extra lens, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped geometry, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Ivory and coral instant camera on pure white](assets/prompts/electronics-ivory-coral-instant-camera/preview-1.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-27
+- **Languages:** en
+- **Nền tảng:** Amazon
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Consumer electronics | Marketplace main image | 4:5 |
+
+- **Styles:** Bright playful, Editorial, Social native
+- **Backgrounds:** Pure white
+- **Asset purpose:** Marketplace main image
+- **Input requirements:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **Product invariants:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **Negative constraints:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-detail-macro"></a>
+
+<a id="prompt-ec-0058-best-buy-lens-detail"></a>
+
+### No. 2: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: BEST BUY LENS DETAIL
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
+
+#### Mô tả
+
+Keeps one fictional instant camera consistent across clean retail, lens-detail electronics merchandising, Mediterranean travel editorial, adult creator action, and a tactile scrapbook flat lay.
+
+> This title and description use the English fallback.
+
+**Detail and macro · Best Buy · 4:5**
+
+#### Prompt
+
+```text
+Use case: product-mockup.
+Asset type: secondary image for best buy.
+Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Stand the camera on a dark midnight-blue studio plinth with a cobalt-to-charcoal gradient and no other object.
+Composition/framing: Use a close low three-quarter electronics portrait while keeping the complete camera and strap attachment visible; make the lens, silver ring, viewfinder glass, coral texture, and front slot the visual hierarchy.
+Lighting/mood: Precise cobalt rim light, one soft coral reflection, crisp controlled specular highlights, rich shadow detail, and premium electronics merchandising.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep the image photographic and product-led; show no technical claim, interface, annotation, or unverified feature.
+Avoid: No text callout, fake screen, exploded view, glowing lens, second camera, loose component, print, hand, colored button change, or cropped body. No brand, text, logo, extra lens, changed viewfinder position, missing strap, duplicate strap, impossible reflection, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Instant camera lens and coral leatherette in a dark electronics studio](assets/prompts/electronics-ivory-coral-instant-camera/preview-2.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-27
+- **Languages:** en
+- **Nền tảng:** Best Buy
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Consumer electronics | Detail and macro | 4:5 |
+
+- **Styles:** Bright playful, Editorial, Social native
+- **Backgrounds:** Dark studio
+- **Asset purpose:** Secondary listing image
+- **Input requirements:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **Product invariants:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **Negative constraints:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-branded-hero"></a>
+
+<a id="prompt-ec-0058-shopify-riviera-travel-hero"></a>
+
+### No. 3: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: SHOPIFY RIVIERA TRAVEL HERO
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
+
+#### Mô tả
+
+Keeps one fictional instant camera consistent across clean retail, lens-detail electronics merchandising, Mediterranean travel editorial, adult creator action, and a tactile scrapbook flat lay.
+
+> This title and description use the English fallback.
+
+**Branded hero · Shopify · 5:8**
+
+#### Prompt
+
+```text
+Use case: product-mockup.
+Asset type: branded hero for shopify.
+Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Rest the camera on a sun-warmed pale travertine ledge above a turquoise Mediterranean cove, beside one folded coral linen ribbon and one small natural seashell.
+Composition/framing: Build a vertical editorial hero with the complete camera in sharp focus in the lower-middle frame, the strap falling naturally along the stone, and clean sea-and-sky negative space above.
+Lighting/mood: Bright late-morning coastal sun, crisp graphic shadows, turquoise bounce, coral warmth, and polished travel-editorial energy.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, porous travertine, linen, shell, sea, and skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep the product dominant and complete, with an original fictional design and no implied travel or durability claim.
+Avoid: No person, hand, drink, sunglasses, second shell, instant print, readable signage, boat logo, extra camera, lens cap, open compartment, or strap knot. No brand, text, logo, changed color, missing strap, duplicate strap, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Ivory and coral instant camera on a Mediterranean travertine ledge](assets/prompts/electronics-ivory-coral-instant-camera/preview-3.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-27
+- **Languages:** en
+- **Nền tảng:** Shopify
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Consumer electronics | Branded hero | 5:8 |
+
+- **Styles:** Bright playful, Editorial, Social native
+- **Backgrounds:** Outdoor location
+- **Asset purpose:** Branded hero
+- **Input requirements:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **Product invariants:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **Negative constraints:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-on-model"></a>
+
+<a id="prompt-ec-0058-tiktok-adult-street-creator"></a>
+
+### No. 4: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: TIKTOK SHOP ADULT STREET CREATOR
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
+
+#### Mô tả
+
+Keeps one fictional instant camera consistent across clean retail, lens-detail electronics merchandising, Mediterranean travel editorial, adult creator action, and a tactile scrapbook flat lay.
+
+> This title and description use the English fallback.
+
+**On-model · TikTok Shop · 5:8**
+
+#### Prompt
+
+```text
+Use case: photorealistic-natural.
+Asset type: social creative for tiktok shop.
+Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera in safe adult use.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: A stylish adult creator stands safely on a wide pedestrian plaza at blue hour, holding the camera at chest height while looking through the upper-right viewfinder; the cream strap is secured around the right wrist.
+Composition/framing: Use a dynamic close vertical creator frame showing the adult from shoulders to waist, both complete hands, natural grip, unobstructed lens and coral panel, and soft city lights behind.
+Lighting/mood: Direct on-camera flash mixed with cobalt evening ambience, lively coral accents, authentic skin texture, and confident social-native energy.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, fabric, pavement, and natural adult skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Show only one adult, exactly two anatomically correct hands, a safe stationary pose away from traffic, fingers clear of the lens and print slot, and no fake social interface.
+Avoid: No child, roadway, moving vehicle, extra finger, missing finger, face distortion, unsafe grip, second camera, instant print, fake UI, engagement icons, text, brand, logo, changed product color, missing strap, floating strap, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Adult street creator safely using an ivory and coral instant camera](assets/prompts/electronics-ivory-coral-instant-camera/preview-4.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-27
+- **Languages:** en
+- **Nền tảng:** TikTok Shop
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Consumer electronics | On-model | 5:8 |
+
+- **Styles:** Bright playful, Editorial, Social native
+- **Backgrounds:** Lifestyle location
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **Product invariants:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **Negative constraints:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-lifestyle-scene"></a>
+
+<a id="prompt-ec-0058-pinterest-scrapbook-flatlay"></a>
+
+### No. 5: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: PINTEREST SCRAPBOOK FLAT LAY
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+
+#### Mô tả
+
+Keeps one fictional instant camera consistent across clean retail, lens-detail electronics merchandising, Mediterranean travel editorial, adult creator action, and a tactile scrapbook flat lay.
+
+> This title and description use the English fallback.
+
+**Lifestyle scene · Pinterest · 4:5**
+
+#### Prompt
+
+```text
+Use case: product-mockup.
+Asset type: social creative for pinterest.
+Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Arrange the camera on a pale birch tabletop beside exactly two blank white instant-photo cards, one loose coral linen ribbon, one small natural seashell, and three tiny dried blue flowers.
+Composition/framing: Use an organized overhead editorial flat lay with the complete camera as the largest object, its strap forming one graceful curve, the two blank cards offset below, and balanced negative space.
+Lighting/mood: Hard diagonal window sunlight, graphic plant-free shadows, warm birch bounce, vivid coral and powder-blue accents, and tactile saved-memory storytelling.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, uncoated paper, birch grain, linen, shell, and dried petals with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep both instant-photo cards completely blank and use only the listed prop counts; maintain an original fictional, unbranded product design.
+Avoid: No handwriting, printed photo, scrapbook text, sticker, tape, pen, hand, extra flower, second shell, second camera, cropped strap, fake brand, logo, watermark, changed product color, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Instant camera with blank photo cards in a bright scrapbook flat lay](assets/prompts/electronics-ivory-coral-instant-camera/preview-5.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-27
+- **Languages:** en
+- **Nền tảng:** Pinterest
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Consumer electronics | Lifestyle scene | 4:5 |
+
+- **Styles:** Bright playful, Editorial, Social native
+- **Backgrounds:** Natural material
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **Product invariants:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **Negative constraints:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="categories-garden-and-planters"></a>
+
+<a id="platforms-etsy"></a>
+
 <a id="prompt-ec-0057-amazon-garden-shears-main"></a>
 
-### No. 1: Garden and planters — Blackened-Steel Pruning Shears Platform Set: AMAZON GARDEN SHEARS MAIN
+### No. 6: Garden and planters — Blackened-Steel Pruning Shears Platform Set: AMAZON GARDEN SHEARS MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -657,11 +1054,9 @@ Avoid: No branch, glove, packaging, oil, extra tool, open blade, hand, or croppe
 
 ---
 
-<a id="usecases-lifestyle-scene"></a>
-
 <a id="prompt-ec-0057-etsy-blacksmith-bench"></a>
 
-### No. 2: Garden and planters — Blackened-Steel Pruning Shears Platform Set: ETSY BLACKSMITH BENCH
+### No. 7: Garden and planters — Blackened-Steel Pruning Shears Platform Set: ETSY BLACKSMITH BENCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -736,11 +1131,9 @@ Avoid: No active flame touching tool, person, text, extra shears, loose blade, r
 
 ---
 
-<a id="usecases-detail-macro"></a>
-
 <a id="prompt-ec-0057-shopify-rose-garden-detail"></a>
 
-### No. 3: Garden and planters — Blackened-Steel Pruning Shears Platform Set: SHOPIFY ROSE GARDEN DETAIL
+### No. 8: Garden and planters — Blackened-Steel Pruning Shears Platform Set: SHOPIFY ROSE GARDEN DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -815,11 +1208,9 @@ Avoid: No human hand, blood, thorn touching handle, extra tool, open blade beyon
 
 ---
 
-<a id="usecases-on-model"></a>
-
 <a id="prompt-ec-0057-tiktok-adult-gardener"></a>
 
-### No. 4: Garden and planters — Blackened-Steel Pruning Shears Platform Set: TIKTOK SHOP ADULT GARDENER
+### No. 9: Garden and planters — Blackened-Steel Pruning Shears Platform Set: TIKTOK SHOP ADULT GARDENER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -896,7 +1287,7 @@ Avoid: No child, bare fingers near blade, extra fingers, severed thick branch, l
 
 <a id="prompt-ec-0057-pinterest-tool-flatlay"></a>
 
-### No. 5: Garden and planters — Blackened-Steel Pruning Shears Platform Set: PINTEREST TOOL FLAT LAY
+### No. 10: Garden and planters — Blackened-Steel Pruning Shears Platform Set: PINTEREST TOOL FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -979,7 +1370,7 @@ Avoid: No text tag, extra tool, soil covering blade, gloves, flowers, duplicate 
 
 <a id="prompt-ec-0056-amazon-cooler-clean-main"></a>
 
-### No. 6: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: AMAZON COOLER CLEAN MAIN
+### No. 11: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: AMAZON COOLER CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -1058,7 +1449,7 @@ Avoid: No ice, food, hand, packaging, open lid, extra accessory, or cropped foot
 
 <a id="prompt-ec-0056-outdoor-retail-ice-detail"></a>
 
-### No. 7: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: OUTDOOR RETAIL ICE DETAIL
+### No. 12: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: OUTDOOR RETAIL ICE DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Outdoor retail](https://img.shields.io/badge/Platform-Outdoor_retail-6857ff)
 
@@ -1133,11 +1524,9 @@ Avoid: No brand, alcohol, loose food, extra cooler, detached lid, more than thre
 
 ---
 
-<a id="usecases-branded-hero"></a>
-
 <a id="prompt-ec-0056-shopify-rocky-shore"></a>
 
-### No. 8: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: SHOPIFY ROCKY SHORE
+### No. 13: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: SHOPIFY ROCKY SHORE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -1214,7 +1603,7 @@ Avoid: No person, waves touching cooler, fish, boat, extra gear, text, open lid,
 
 <a id="prompt-ec-0056-instagram-adult-camp"></a>
 
-### No. 9: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: INSTAGRAM ADULT CAMP
+### No. 14: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: INSTAGRAM ADULT CAMP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -1291,7 +1680,7 @@ Avoid: No child, alcohol, logo clothing, extra cooler, campfire near product, di
 
 <a id="prompt-ec-0056-pinterest-tailgate-color"></a>
 
-### No. 10: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: PINTEREST TAILGATE COLOR
+### No. 15: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: PINTEREST TAILGATE COLOR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -1370,7 +1759,7 @@ Avoid: No vehicle logo, license plate, alcohol, extra cooler, food, text, open l
 
 <a id="prompt-ec-0055-amazon-stroller-clean-main"></a>
 
-### No. 11: Toys and kids — Oat Modular Stroller Platform Set: AMAZON STROLLER CLEAN MAIN
+### No. 16: Toys and kids — Oat Modular Stroller Platform Set: AMAZON STROLLER CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -1447,7 +1836,7 @@ Avoid: No baby, parent, bag, blanket, packaging, extra wheel, folded frame, or c
 
 <a id="prompt-ec-0055-shopify-curved-arcade"></a>
 
-### No. 12: Toys and kids — Oat Modular Stroller Platform Set: SHOPIFY CURVED ARCADE
+### No. 17: Toys and kids — Oat Modular Stroller Platform Set: SHOPIFY CURVED ARCADE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -1524,7 +1913,7 @@ Avoid: No person, baby, stairs, bag, plants, text, extra stroller, or wheel clip
 
 <a id="prompt-ec-0055-instagram-adult-parent-walk"></a>
 
-### No. 13: Toys and kids — Oat Modular Stroller Platform Set: INSTAGRAM ADULT PARENT WALK
+### No. 18: Toys and kids — Oat Modular Stroller Platform Set: INSTAGRAM ADULT PARENT WALK
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -1601,7 +1990,7 @@ Avoid: No visible child face, extra stroller, phone use, stairs, traffic, distor
 
 <a id="prompt-ec-0055-tiktok-safe-fold-demo"></a>
 
-### No. 14: Toys and kids — Oat Modular Stroller Platform Set: TIKTOK SHOP SAFE FOLD DEMO
+### No. 19: Toys and kids — Oat Modular Stroller Platform Set: TIKTOK SHOP SAFE FOLD DEMO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -1678,7 +2067,7 @@ Avoid: No child, extra fingers, unsafe pinch, detached parts, floating arrows, l
 
 <a id="prompt-ec-0055-pinterest-park-still"></a>
 
-### No. 15: Toys and kids — Oat Modular Stroller Platform Set: PINTEREST PARK STILL
+### No. 20: Toys and kids — Oat Modular Stroller Platform Set: PINTEREST PARK STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -1759,7 +2148,7 @@ Avoid: No child, parent, picnic props, extra stroller, flowers in basket, text, 
 
 <a id="prompt-ec-0054-wayfair-vase-clean-main"></a>
 
-### No. 16: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: WAYFAIR VASE CLEAN MAIN
+### No. 21: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: WAYFAIR VASE CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -1836,7 +2225,7 @@ Avoid: No flower, water, hand, packaging, second vase, harsh clipping, or hidden
 
 <a id="prompt-ec-0054-shopify-architectural-sunset"></a>
 
-### No. 17: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: SHOPIFY ARCHITECTURAL SUNSET
+### No. 22: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: SHOPIFY ARCHITECTURAL SUNSET
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -1913,7 +2302,7 @@ Avoid: No flowers, person, second vase, wall art, text, clutter, or sun flare ob
 
 <a id="prompt-ec-0054-pinterest-cobalt-apricot-room"></a>
 
-### No. 18: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: PINTEREST COBALT APRICOT ROOM
+### No. 23: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: PINTEREST COBALT APRICOT ROOM
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -1990,7 +2379,7 @@ Avoid: No flowers, books, extra vase, text, clutter, chair overlapping vase, or 
 
 <a id="prompt-ec-0054-instagram-adult-florist"></a>
 
-### No. 19: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: INSTAGRAM ADULT FLORIST
+### No. 24: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: INSTAGRAM ADULT FLORIST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -2067,7 +2456,7 @@ Avoid: No child, extra fingers, extra vase, water spill, logo apron, flowers hid
 
 <a id="prompt-ec-0054-etsy-glassmaker-bench"></a>
 
-### No. 20: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: ETSY GLASSMAKER BENCH
+### No. 25: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: ETSY GLASSMAKER BENCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -2150,7 +2539,7 @@ Avoid: No active molten glass, person, fire touching vase, written tools, extra 
 
 <a id="prompt-ec-0053-amazon-grocery-can-trio"></a>
 
-### No. 21: Food and beverage — Citrus Botanical Sparkling Water Platform Set: AMAZON GROCERY CAN TRIO
+### No. 26: Food and beverage — Citrus Botanical Sparkling Water Platform Set: AMAZON GROCERY CAN TRIO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -2227,7 +2616,7 @@ Avoid: No fruit, ice, water, hand, packaging, extra can, open tab, or cropped ba
 
 <a id="prompt-ec-0053-shopify-citrus-splash"></a>
 
-### No. 22: Food and beverage — Citrus Botanical Sparkling Water Platform Set: SHOPIFY CITRUS SPLASH
+### No. 27: Food and beverage — Citrus Botanical Sparkling Water Platform Set: SHOPIFY CITRUS SPLASH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -2304,7 +2693,7 @@ Avoid: No fruit slice covering panel, extra can, colored liquid, straw, floating
 
 <a id="prompt-ec-0053-tiktok-adult-beach-cooler"></a>
 
-### No. 23: Food and beverage — Citrus Botanical Sparkling Water Platform Set: TIKTOK SHOP BEACH COOLER
+### No. 28: Food and beverage — Citrus Botanical Sparkling Water Platform Set: TIKTOK SHOP BEACH COOLER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -2381,7 +2770,7 @@ Avoid: No child, alcohol, drinking action, logo swimwear, extra can, distorted f
 
 <a id="prompt-ec-0053-xiaohongshu-citrus-picnic"></a>
 
-### No. 24: Food and beverage — Citrus Botanical Sparkling Water Platform Set: XIAOHONGSHU CITRUS PICNIC
+### No. 29: Food and beverage — Citrus Botanical Sparkling Water Platform Set: XIAOHONGSHU CITRUS PICNIC
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -2460,7 +2849,7 @@ Avoid: No person, readable napkin, extra beverage, straw, snack branding, extra 
 
 <a id="prompt-ec-0053-pinterest-gradient-packaging"></a>
 
-### No. 25: Food and beverage — Citrus Botanical Sparkling Water Platform Set: PINTEREST GRADIENT PACKAGING
+### No. 30: Food and beverage — Citrus Botanical Sparkling Water Platform Set: PINTEREST GRADIENT PACKAGING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -2537,7 +2926,7 @@ Avoid: No fruit, people, water, text, extra can, floating product, duplicate col
 
 <a id="prompt-ec-0052-amazon-grocery-box-main"></a>
 
-### No. 26: Food and beverage — Midnight Botanical Bonbon Box Platform Set: AMAZON GROCERY BOX MAIN
+### No. 31: Food and beverage — Midnight Botanical Bonbon Box Platform Set: AMAZON GROCERY BOX MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -2614,7 +3003,7 @@ Avoid: No hand, ribbon, loose chocolate, crumbs, packaging sleeve, extra lid, or
 
 <a id="prompt-ec-0052-shopify-dark-reveal"></a>
 
-### No. 27: Food and beverage — Midnight Botanical Bonbon Box Platform Set: SHOPIFY DARK REVEAL
+### No. 32: Food and beverage — Midnight Botanical Bonbon Box Platform Set: SHOPIFY DARK REVEAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -2691,7 +3080,7 @@ Avoid: No smoke, gold text, extra chocolate, floating lid, fruit, flowers, or me
 
 <a id="prompt-ec-0052-instagram-adult-gift"></a>
 
-### No. 28: Food and beverage — Midnight Botanical Bonbon Box Platform Set: INSTAGRAM ADULT GIFT
+### No. 33: Food and beverage — Midnight Botanical Bonbon Box Platform Set: INSTAGRAM ADULT GIFT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -2768,7 +3157,7 @@ Avoid: No child, extra box, ribbon, logo clothing, distorted fingers, readable c
 
 <a id="prompt-ec-0052-tiktok-chocolatier-finish"></a>
 
-### No. 29: Food and beverage — Midnight Botanical Bonbon Box Platform Set: TIKTOK SHOP CHOCOLATIER FINISH
+### No. 34: Food and beverage — Midnight Botanical Bonbon Box Platform Set: TIKTOK SHOP CHOCOLATIER FINISH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -2845,7 +3234,7 @@ Avoid: No child, bare hand touching food, extra fingers, more than twelve pieces
 
 <a id="prompt-ec-0052-pinterest-cobalt-cocoa"></a>
 
-### No. 30: Food and beverage — Midnight Botanical Bonbon Box Platform Set: PINTEREST COBALT COCOA
+### No. 35: Food and beverage — Midnight Botanical Bonbon Box Platform Set: PINTEREST COBALT COCOA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -2922,7 +3311,7 @@ Avoid: No loose chocolate, fruit, flowers, text, extra box, cropped grid, or sca
 
 <a id="prompt-ec-0051-amazon-grocery-bottle-main"></a>
 
-### No. 31: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: AMAZON GROCERY BOTTLE MAIN
+### No. 36: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: AMAZON GROCERY BOTTLE MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -2999,7 +3388,7 @@ Avoid: No olives, dish, hand, packaging, extra stopper, reflection, or label tex
 
 <a id="prompt-ec-0051-shopify-orchard-stone"></a>
 
-### No. 32: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: SHOPIFY ORCHARD STONE
+### No. 37: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: SHOPIFY ORCHARD STONE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -3076,7 +3465,7 @@ Avoid: No person, basket, text, second bottle, branch touching bottle, floating 
 
 <a id="prompt-ec-0051-pinterest-sunlit-table"></a>
 
-### No. 33: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: PINTEREST SUNLIT TABLE
+### No. 38: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: PINTEREST SUNLIT TABLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -3153,7 +3542,7 @@ Avoid: No people, second bottle, wine, readable menu, excessive food, flowers, o
 
 <a id="prompt-ec-0051-instagram-adult-chef-drizzle"></a>
 
-### No. 34: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: INSTAGRAM CHEF DRIZZLE
+### No. 39: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: INSTAGRAM CHEF DRIZZLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -3230,7 +3619,7 @@ Avoid: No child, extra fingers, logo apron, excessive pour, hot flame, second bo
 
 <a id="prompt-ec-0051-etsy-harvest-maker"></a>
 
-### No. 35: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: ETSY HARVEST MAKER
+### No. 40: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: ETSY HARVEST MAKER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -3311,7 +3700,7 @@ Avoid: No person, handwritten tag, extra bottle, pottery tools, logo stamp, exce
 
 <a id="prompt-ec-0050-amazon-home-mixer-main"></a>
 
-### No. 36: Kitchen appliances — Buttercream Stand Mixer Platform Set: AMAZON HOME MIXER MAIN
+### No. 41: Kitchen appliances — Buttercream Stand Mixer Platform Set: AMAZON HOME MIXER MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -3388,7 +3777,7 @@ Avoid: No ingredients, cord, packaging, extra attachment, hand, countertop, or o
 
 <a id="prompt-ec-0050-shopify-travertine-kitchen"></a>
 
-### No. 37: Kitchen appliances — Buttercream Stand Mixer Platform Set: SHOPIFY TRAVERTINE KITCHEN
+### No. 42: Kitchen appliances — Buttercream Stand Mixer Platform Set: SHOPIFY TRAVERTINE KITCHEN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -3465,7 +3854,7 @@ Avoid: No person, clutter, text, extra appliance, food inside mixer, flowers, or
 
 <a id="prompt-ec-0050-tiktok-adult-baker"></a>
 
-### No. 38: Kitchen appliances — Buttercream Stand Mixer Platform Set: TIKTOK SHOP ADULT BAKER
+### No. 43: Kitchen appliances — Buttercream Stand Mixer Platform Set: TIKTOK SHOP ADULT BAKER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -3542,7 +3931,7 @@ Avoid: No child, moving whisk, hand inside bowl, extra fingers, logo apron, text
 
 <a id="prompt-ec-0050-xiaohongshu-strawberry-bake"></a>
 
-### No. 39: Kitchen appliances — Buttercream Stand Mixer Platform Set: XIAOHONGSHU STRAWBERRY BAKE
+### No. 44: Kitchen appliances — Buttercream Stand Mixer Platform Set: XIAOHONGSHU STRAWBERRY BAKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -3619,7 +4008,7 @@ Avoid: No readable recipe, human hand, extra mixer, splashing cream, unsafe open
 
 <a id="prompt-ec-0050-pinterest-cobalt-sun"></a>
 
-### No. 40: Kitchen appliances — Buttercream Stand Mixer Platform Set: PINTEREST COBALT SUN
+### No. 45: Kitchen appliances — Buttercream Stand Mixer Platform Set: PINTEREST COBALT SUN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -3702,7 +4091,7 @@ Avoid: No food, person, text, extra attachment, levitation, floral prop, or crop
 
 <a id="prompt-ec-0049-amazon-sports-racket-main"></a>
 
-### No. 41: Fitness and wellness — Plum Carbon Padel Racket Platform Set: AMAZON SPORTS RACKET MAIN
+### No. 46: Fitness and wellness — Plum Carbon Padel Racket Platform Set: AMAZON SPORTS RACKET MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -3779,7 +4168,7 @@ Avoid: No ball, hand, case, packaging, court, second racket, or cropped cord. No
 
 <a id="prompt-ec-0049-decathlon-carbon-detail"></a>
 
-### No. 42: Fitness and wellness — Plum Carbon Padel Racket Platform Set: DECATHLON CARBON DETAIL
+### No. 47: Fitness and wellness — Plum Carbon Padel Racket Platform Set: DECATHLON CARBON DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
 
@@ -3856,7 +4245,7 @@ Avoid: No text, arrows, cutaway, exploded face, extra ball, extra racket, or flo
 
 <a id="prompt-ec-0049-tiktok-adult-court-action"></a>
 
-### No. 43: Fitness and wellness — Plum Carbon Padel Racket Platform Set: TIKTOK SHOP COURT ACTION
+### No. 48: Fitness and wellness — Plum Carbon Padel Racket Platform Set: TIKTOK SHOP COURT ACTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -3933,7 +4322,7 @@ Avoid: No child, extra player, multiple balls, distorted arm, unsafe wrist, logo
 
 <a id="prompt-ec-0049-instagram-flash-tunnel"></a>
 
-### No. 44: Fitness and wellness — Plum Carbon Padel Racket Platform Set: INSTAGRAM FLASH TUNNEL
+### No. 49: Fitness and wellness — Plum Carbon Padel Racket Platform Set: INSTAGRAM FLASH TUNNEL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -4010,7 +4399,7 @@ Avoid: No child, extra racket, distorted fingers, brand clothing, text signage, 
 
 <a id="prompt-ec-0049-pinterest-terrazzo-still"></a>
 
-### No. 45: Fitness and wellness — Plum Carbon Padel Racket Platform Set: PINTEREST TERRAZZO STILL
+### No. 50: Fitness and wellness — Plum Carbon Padel Racket Platform Set: PINTEREST TERRAZZO STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -4089,7 +4478,7 @@ Avoid: No person, extra ball, text, floating racket, second racket, or prop cove
 
 <a id="prompt-ec-0048-amazon-sports-bike-side"></a>
 
-### No. 46: Cycling — Cobalt Carbon Gravel Bike Platform Set: AMAZON SPORTS BIKE SIDE
+### No. 51: Cycling — Cobalt Carbon Gravel Bike Platform Set: AMAZON SPORTS BIKE SIDE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -4166,7 +4555,7 @@ Avoid: No rider, helmet, bottle, rack, bag, mud, visible stand, turned front whe
 
 <a id="prompt-ec-0048-decathlon-technical-angle"></a>
 
-### No. 47: Cycling — Cobalt Carbon Gravel Bike Platform Set: DECATHLON TECHNICAL ANGLE
+### No. 52: Cycling — Cobalt Carbon Gravel Bike Platform Set: DECATHLON TECHNICAL ANGLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
 
@@ -4243,7 +4632,7 @@ Avoid: No measurements, arrows, exploded parts, text, rider, extra wheel, smoke,
 
 <a id="prompt-ec-0048-instagram-gravel-sprint"></a>
 
-### No. 48: Cycling — Cobalt Carbon Gravel Bike Platform Set: INSTAGRAM GRAVEL SPRINT
+### No. 53: Cycling — Cobalt Carbon Gravel Bike Platform Set: INSTAGRAM GRAVEL SPRINT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -4320,7 +4709,7 @@ Avoid: No child, missing helmet, extra cyclist, distorted limbs, warped wheel, l
 
 <a id="prompt-ec-0048-shopify-mist-forest"></a>
 
-### No. 49: Cycling — Cobalt Carbon Gravel Bike Platform Set: SHOPIFY MIST FOREST
+### No. 54: Cycling — Cobalt Carbon Gravel Bike Platform Set: SHOPIFY MIST FOREST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -4397,7 +4786,7 @@ Avoid: No visible support, luggage, bottle, mud covering frame, extra bike, fog 
 
 <a id="prompt-ec-0048-pinterest-desert-sculpture"></a>
 
-### No. 50: Cycling — Cobalt Carbon Gravel Bike Platform Set: PINTEREST DESERT SCULPTURE
+### No. 55: Cycling — Cobalt Carbon Gravel Bike Platform Set: PINTEREST DESERT SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -4472,13 +4861,9 @@ Avoid: No rider, cactus touching bicycle, text, extra bike, water bottle, floati
 
 ---
 
-<a id="categories-consumer-electronics"></a>
-
-<a id="platforms-best-buy"></a>
-
 <a id="prompt-ec-0047-amazon-projector-clean-main"></a>
 
-### No. 51: Consumer electronics — Sandstone Portable Projector Platform Set: AMAZON PROJECTOR CLEAN MAIN
+### No. 56: Consumer electronics — Sandstone Portable Projector Platform Set: AMAZON PROJECTOR CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -4555,7 +4940,7 @@ Avoid: No beam, screen, cable, hand, packaging, extra remote, or lens cap. No br
 
 <a id="prompt-ec-0047-bestbuy-light-path"></a>
 
-### No. 52: Consumer electronics — Sandstone Portable Projector Platform Set: BEST BUY LIGHT PATH
+### No. 57: Consumer electronics — Sandstone Portable Projector Platform Set: BEST BUY LIGHT PATH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -4632,7 +5017,7 @@ Avoid: No movie image, floating diagram, text, icons, visible fan, extra project
 
 <a id="prompt-ec-0047-shopify-limewash-living"></a>
 
-### No. 53: Consumer electronics — Sandstone Portable Projector Platform Set: SHOPIFY LIMEWASH LIVING
+### No. 58: Consumer electronics — Sandstone Portable Projector Platform Set: SHOPIFY LIMEWASH LIVING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -4709,7 +5094,7 @@ Avoid: No people, television, readable screen, sofa clutter, candles, extra remo
 
 <a id="prompt-ec-0047-tiktok-adult-movie-night"></a>
 
-### No. 54: Consumer electronics — Sandstone Portable Projector Platform Set: TIKTOK SHOP MOVIE NIGHT
+### No. 59: Consumer electronics — Sandstone Portable Projector Platform Set: TIKTOK SHOP MOVIE NIGHT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -4786,7 +5171,7 @@ Avoid: No children, copyrighted film, readable subtitles, alcohol, phone screens
 
 <a id="prompt-ec-0047-pinterest-desert-cinema"></a>
 
-### No. 55: Consumer electronics — Sandstone Portable Projector Platform Set: PINTEREST DESERT CINEMA
+### No. 60: Consumer electronics — Sandstone Portable Projector Platform Set: PINTEREST DESERT CINEMA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -4865,7 +5250,7 @@ Avoid: No lens facing the viewer, no beam behind the projector, no sideways scre
 
 <a id="prompt-ec-0046-amazon-electronics-open-case"></a>
 
-### No. 56: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: AMAZON ELECTRONICS OPEN CASE
+### No. 61: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: AMAZON ELECTRONICS OPEN CASE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -4942,7 +5327,7 @@ Avoid: No cable, hand, packaging, floating bud, closed lid, extra component, or 
 
 <a id="prompt-ec-0046-bestbuy-acoustic-detail"></a>
 
-### No. 57: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: BEST BUY ACOUSTIC DETAIL
+### No. 62: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: BEST BUY ACOUSTIC DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -5019,7 +5404,7 @@ Avoid: No floating sound-wave graphic, labels, exploded parts, extra bud, visibl
 
 <a id="prompt-ec-0046-tmall-obsidian-launch"></a>
 
-### No. 58: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: TMALL OBSIDIAN LAUNCH
+### No. 63: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: TMALL OBSIDIAN LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -5096,7 +5481,7 @@ Avoid: No neon text, smoke cloud, extra case, floating product, gemstones, gold 
 
 <a id="prompt-ec-0046-instagram-adult-subway"></a>
 
-### No. 59: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: INSTAGRAM ADULT SUBWAY
+### No. 64: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: INSTAGRAM ADULT SUBWAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -5173,7 +5558,7 @@ Avoid: No second earbud inside the case, no third earbud, no two occupied cradle
 
 <a id="prompt-ec-0046-pinterest-ice-refraction"></a>
 
-### No. 60: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: PINTEREST ICE REFRACTION
+### No. 65: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: PINTEREST ICE REFRACTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -5252,7 +5637,7 @@ Avoid: No real melting ice, water on electronics, extra bud, text, floating case
 
 <a id="prompt-ec-0045-bestbuy-clean-keyboard"></a>
 
-### No. 61: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: BEST BUY CLEAN KEYBOARD
+### No. 66: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: BEST BUY CLEAN KEYBOARD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -5329,7 +5714,7 @@ Avoid: No hands, computer, mouse, desk mat, packaging, floating keys, or cropped
 
 <a id="prompt-ec-0045-shopify-midnight-desk"></a>
 
-### No. 62: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: SHOPIFY MIDNIGHT DESK
+### No. 67: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: SHOPIFY MIDNIGHT DESK
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -5406,7 +5791,7 @@ Avoid: No visible UI, readable screen, mouse, headphones, cup, extra cable, mess
 
 <a id="prompt-ec-0045-tmall-technical-grid"></a>
 
-### No. 63: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: TMALL TECHNICAL GRID
+### No. 68: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: TMALL TECHNICAL GRID
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall](https://img.shields.io/badge/Platform-Tmall-6857ff)
 
@@ -5483,7 +5868,7 @@ Avoid: No exploded parts, arrows, measurements, interface labels, extra keyboard
 
 <a id="prompt-ec-0045-tiktok-creator-hands"></a>
 
-### No. 64: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: TIKTOK SHOP CREATOR HANDS
+### No. 69: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: TIKTOK SHOP CREATOR HANDS
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -5560,7 +5945,7 @@ Avoid: No child, extra fingers, long nails obscuring keys, rings, logo clothing,
 
 <a id="prompt-ec-0045-pinterest-coral-cobalt-workspace"></a>
 
-### No. 65: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: PINTEREST CORAL COBALT WORKSPACE
+### No. 70: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: PINTEREST CORAL COBALT WORKSPACE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -5641,7 +6026,7 @@ Avoid: No monitor, notebook text, mouse, plant, extra keyboard, letters on keys,
 
 <a id="prompt-ec-0044-sephora-clean-jar"></a>
 
-### No. 66: Beauty and skincare — Jade Refill Face Cream Platform Set: SEPHORA CLEAN JAR
+### No. 71: Beauty and skincare — Jade Refill Face Cream Platform Set: SEPHORA CLEAN JAR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -5718,7 +6103,7 @@ Avoid: No spatula, flowers, water, packaging, extra refill, hand, or cropped lid
 
 <a id="prompt-ec-0044-shopify-wet-river-stone"></a>
 
-### No. 67: Beauty and skincare — Jade Refill Face Cream Platform Set: SHOPIFY WET RIVER STONE
+### No. 72: Beauty and skincare — Jade Refill Face Cream Platform Set: SHOPIFY WET RIVER STONE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -5795,7 +6180,7 @@ Avoid: No leaves, flowers, splashing over open cream, extra jar, floating stone,
 
 <a id="prompt-ec-0044-tmall-jade-portal"></a>
 
-### No. 68: Beauty and skincare — Jade Refill Face Cream Platform Set: TMALL JADE PORTAL
+### No. 73: Beauty and skincare — Jade Refill Face Cream Platform Set: TMALL JADE PORTAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -5872,7 +6257,7 @@ Avoid: No Chinese characters, gold dragon motif, smoke, extra lid, floating jar,
 
 <a id="prompt-ec-0044-instagram-adult-skin-ritual"></a>
 
-### No. 69: Beauty and skincare — Jade Refill Face Cream Platform Set: INSTAGRAM ADULT SKIN RITUAL
+### No. 74: Beauty and skincare — Jade Refill Face Cream Platform Set: INSTAGRAM ADULT SKIN RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -5949,7 +6334,7 @@ Avoid: No third hand, extra hand, extra fingers, child, cream near eye, distorte
 
 <a id="prompt-ec-0044-pinterest-fern-apricot"></a>
 
-### No. 70: Beauty and skincare — Jade Refill Face Cream Platform Set: PINTEREST FERN APRICOT
+### No. 75: Beauty and skincare — Jade Refill Face Cream Platform Set: PINTEREST FERN APRICOT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -6026,7 +6411,7 @@ Avoid: No leaf touching product, botanical ingredient claim, extra refill, model
 
 <a id="prompt-ec-0043-amazon-beauty-clean-main"></a>
 
-### No. 71: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: AMAZON BEAUTY CLEAN MAIN
+### No. 76: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: AMAZON BEAUTY CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -6103,7 +6488,7 @@ Avoid: No person, stand, packaging, extra nozzle, floating cord, wall outlet, wa
 
 <a id="prompt-ec-0043-sephora-chrome-launch"></a>
 
-### No. 72: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: SEPHORA CHROME LAUNCH
+### No. 77: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: SEPHORA CHROME LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -6180,7 +6565,7 @@ Avoid: No model, smoke, glitter, text, extra attachment, levitating device, liqu
 
 <a id="prompt-ec-0043-xiaohongshu-evening-style"></a>
 
-### No. 73: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: XIAOHONGSHU EVENING STYLE
+### No. 78: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: XIAOHONGSHU EVENING STYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -6257,7 +6642,7 @@ Avoid: No child, wet counter, sink, bath, distorted fingers, extra dryer in refl
 
 <a id="prompt-ec-0043-tiktok-salon-motion"></a>
 
-### No. 74: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: TIKTOK SHOP SALON MOTION
+### No. 79: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: TIKTOK SHOP SALON MOTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -6334,7 +6719,7 @@ Avoid: No child, face distortion, extra hands, second dryer, hair entering intak
 
 <a id="prompt-ec-0043-pinterest-ice-cherry-still"></a>
 
-### No. 75: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: PINTEREST ICE CHERRY STILL
+### No. 80: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: PINTEREST ICE CHERRY STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -6419,7 +6804,7 @@ Avoid: No ice touching electronics, water drops, model, extra attachment, text, 
 
 <a id="prompt-ec-0042-amazon-fashion-ghost-form"></a>
 
-### No. 76: Fashion — Clay Linen Blazer Platform Set: AMAZON FASHION GHOST FORM
+### No. 81: Fashion — Clay Linen Blazer Platform Set: AMAZON FASHION GHOST FORM
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -6496,7 +6881,7 @@ Avoid: No model, visible mannequin, trousers, shirt, hanger, accessories, wrinkl
 
 <a id="prompt-ec-0042-farfetch-courtyard-model"></a>
 
-### No. 77: Fashion — Clay Linen Blazer Platform Set: FARFETCH COURTYARD MODEL
+### No. 82: Fashion — Clay Linen Blazer Platform Set: FARFETCH COURTYARD MODEL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -6573,7 +6958,7 @@ Avoid: No child, extra blazer, bag, jewelry distraction, branded clothing, disto
 
 <a id="prompt-ec-0042-shopify-linen-detail"></a>
 
-### No. 78: Fashion — Clay Linen Blazer Platform Set: SHOPIFY LINEN DETAIL
+### No. 83: Fashion — Clay Linen Blazer Platform Set: SHOPIFY LINEN DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -6650,7 +7035,7 @@ Avoid: No scissors, written labels, tailor chalk, extra fabric swatches, loose b
 
 <a id="prompt-ec-0042-tmall-ink-gallery"></a>
 
-### No. 79: Fashion — Clay Linen Blazer Platform Set: TMALL INK GALLERY
+### No. 84: Fashion — Clay Linen Blazer Platform Set: TMALL INK GALLERY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -6727,7 +7112,7 @@ Avoid: No visible hanger, model, floating sleeve, gold prop, smoke, text, trouse
 
 <a id="prompt-ec-0042-pinterest-cobalt-chair-style"></a>
 
-### No. 80: Fashion — Clay Linen Blazer Platform Set: PINTEREST COBALT CHAIR STYLE
+### No. 85: Fashion — Clay Linen Blazer Platform Set: PINTEREST COBALT CHAIR STYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -6806,7 +7191,7 @@ Avoid: No person, second garment, shoes, bag, vase, text, or blazer falling on f
 
 <a id="prompt-ec-0041-amazon-pack-clean-main"></a>
 
-### No. 81: Bags and accessories — Ember Alpine Backpack Platform Set: AMAZON PACK CLEAN MAIN
+### No. 86: Bags and accessories — Ember Alpine Backpack Platform Set: AMAZON PACK CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -6883,7 +7268,7 @@ Avoid: No person, gear, rock, bottle, packaging, detached strap, or back view. N
 
 <a id="prompt-ec-0041-outdoor-retail-rain-test"></a>
 
-### No. 82: Bags and accessories — Ember Alpine Backpack Platform Set: OUTDOOR RETAIL RAIN TEST
+### No. 87: Bags and accessories — Ember Alpine Backpack Platform Set: OUTDOOR RETAIL RAIN TEST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Outdoor retail](https://img.shields.io/badge/Platform-Outdoor_retail-6857ff)
 
@@ -6960,7 +7345,7 @@ Avoid: No lightning, waterfall, mud coating, floating arrows, icons, readable cl
 
 <a id="prompt-ec-0041-shopify-alpine-blue-hour"></a>
 
-### No. 83: Bags and accessories — Ember Alpine Backpack Platform Set: SHOPIFY ALPINE BLUE HOUR
+### No. 88: Bags and accessories — Ember Alpine Backpack Platform Set: SHOPIFY ALPINE BLUE HOUR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -7037,7 +7422,7 @@ Avoid: No tent, trekking pole, campfire, text, snow on product, or pack floating
 
 <a id="prompt-ec-0041-tiktok-adult-ridge-hike"></a>
 
-### No. 84: Bags and accessories — Ember Alpine Backpack Platform Set: TIKTOK SHOP RIDGE HIKE
+### No. 89: Bags and accessories — Ember Alpine Backpack Platform Set: TIKTOK SHOP RIDGE HIKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -7114,7 +7499,7 @@ Avoid: No child, dangerous cliff edge, extra backpack, trekking logo, distorted 
 
 <a id="prompt-ec-0041-pinterest-gear-flatlay"></a>
 
-### No. 85: Bags and accessories — Ember Alpine Backpack Platform Set: PINTEREST GEAR FLAT LAY
+### No. 90: Bags and accessories — Ember Alpine Backpack Platform Set: PINTEREST GEAR FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -7193,7 +7578,7 @@ Avoid: No text labels, map, compass branding, knife, food, excessive gear, secon
 
 <a id="prompt-ec-0040-amazon-fashion-clean-pair"></a>
 
-### No. 86: Footwear — Cypress Suede Ankle Boot Platform Set: AMAZON FASHION CLEAN PAIR
+### No. 91: Footwear — Cypress Suede Ankle Boot Platform Set: AMAZON FASHION CLEAN PAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -7270,7 +7655,7 @@ Avoid: No box, tissue, feet, model, stones, plants, floating pair, or hidden hee
 
 <a id="prompt-ec-0040-farfetch-brutalist-stone"></a>
 
-### No. 87: Footwear — Cypress Suede Ankle Boot Platform Set: FARFETCH BRUTALIST STONE
+### No. 92: Footwear — Cypress Suede Ankle Boot Platform Set: FARFETCH BRUTALIST STONE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -7347,7 +7732,7 @@ Avoid: No person, graffiti, text, extra shoe, wet suede, floating boot, or cropp
 
 <a id="prompt-ec-0040-tiktok-night-step"></a>
 
-### No. 88: Footwear — Cypress Suede Ankle Boot Platform Set: TIKTOK SHOP NIGHT STEP
+### No. 93: Footwear — Cypress Suede Ankle Boot Platform Set: TIKTOK SHOP NIGHT STEP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -7424,7 +7809,7 @@ Avoid: No child, extra feet, twisted ankle, hidden boot, logo clothing, puddle c
 
 <a id="prompt-ec-0040-shopify-suede-atelier"></a>
 
-### No. 89: Footwear — Cypress Suede Ankle Boot Platform Set: SHOPIFY SUEDE ATELIER
+### No. 94: Footwear — Cypress Suede Ankle Boot Platform Set: SHOPIFY SUEDE ATELIER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -7501,7 +7886,7 @@ Avoid: No cobbler hands, glue, loose sole, excess tools, text, damage, or extra 
 
 <a id="prompt-ec-0040-pinterest-rust-cobalt-still"></a>
 
-### No. 90: Footwear — Cypress Suede Ankle Boot Platform Set: PINTEREST RUST COBALT STILL
+### No. 95: Footwear — Cypress Suede Ankle Boot Platform Set: PINTEREST RUST COBALT STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -7578,7 +7963,7 @@ Avoid: No model, flowers, bag, text, duplicate boot, levitation, or paper edge c
 
 <a id="prompt-ec-0039-farfetch-soft-catalog"></a>
 
-### No. 91: Fashion — Sapphire Silk Scarf Platform Set: FARFETCH SOFT CATALOG
+### No. 96: Fashion — Sapphire Silk Scarf Platform Set: FARFETCH SOFT CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -7655,7 +8040,7 @@ Avoid: No person, hanger, pin, knot, props, white clipping, or cropped corner. N
 
 <a id="prompt-ec-0039-instagram-wind-portrait"></a>
 
-### No. 92: Fashion — Sapphire Silk Scarf Platform Set: INSTAGRAM WIND PORTRAIT
+### No. 97: Fashion — Sapphire Silk Scarf Platform Set: INSTAGRAM WIND PORTRAIT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -7732,7 +8117,7 @@ Avoid: No child, extra scarf, wind-obscured face, distorted fingers, branded dre
 
 <a id="prompt-ec-0039-tmall-oxblood-fold"></a>
 
-### No. 93: Fashion — Sapphire Silk Scarf Platform Set: TMALL OXBLOOD FOLD
+### No. 98: Fashion — Sapphire Silk Scarf Platform Set: TMALL OXBLOOD FOLD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -7809,7 +8194,7 @@ Avoid: No mannequin, person, smoke, gold logo, text, extra cloth, crushed folds,
 
 <a id="prompt-ec-0039-shopify-atelier-macro"></a>
 
-### No. 94: Fashion — Sapphire Silk Scarf Platform Set: SHOPIFY ATELIER MACRO
+### No. 99: Fashion — Sapphire Silk Scarf Platform Set: SHOPIFY ATELIER MACRO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -7886,7 +8271,7 @@ Avoid: No scissors touching fabric, written ruler numbers, loose damaged thread,
 
 <a id="prompt-ec-0039-pinterest-gallery-chair"></a>
 
-### No. 95: Fashion — Sapphire Silk Scarf Platform Set: PINTEREST GALLERY CHAIR
+### No. 100: Fashion — Sapphire Silk Scarf Platform Set: PINTEREST GALLERY CHAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -7965,7 +8350,7 @@ Avoid: No person, vase, book, second textile, wall art, text, or scarf pooled on
 
 <a id="prompt-ec-0038-amazon-jewelry-clean-pair"></a>
 
-### No. 96: Jewelry — Baroque Pearl Hoop Earrings Platform Set: AMAZON JEWELRY CLEAN PAIR
+### No. 101: Jewelry — Baroque Pearl Hoop Earrings Platform Set: AMAZON JEWELRY CLEAN PAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -8042,7 +8427,7 @@ Avoid: No stand, hand, ear, flowers, shell, card, packaging, harsh reflection, o
 
 <a id="prompt-ec-0038-tmall-luxury-black-lacquer"></a>
 
-### No. 97: Jewelry — Baroque Pearl Hoop Earrings Platform Set: TMALL LUXURY BLACK LACQUER
+### No. 102: Jewelry — Baroque Pearl Hoop Earrings Platform Set: TMALL LUXURY BLACK LACQUER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -8119,7 +8504,7 @@ Avoid: No smoke, glitter, text, floating pearls, red metal, extra jewelry, or th
 
 <a id="prompt-ec-0038-etsy-jeweler-bench-macro"></a>
 
-### No. 98: Jewelry — Baroque Pearl Hoop Earrings Platform Set: ETSY JEWELER BENCH MACRO
+### No. 103: Jewelry — Baroque Pearl Hoop Earrings Platform Set: ETSY JEWELER BENCH MACRO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -8196,7 +8581,7 @@ Avoid: No unfinished parts, pliers touching jewelry, glue, fingerprints, extra p
 
 <a id="prompt-ec-0038-instagram-adult-ear-portrait"></a>
 
-### No. 99: Jewelry — Baroque Pearl Hoop Earrings Platform Set: INSTAGRAM ADULT EAR PORTRAIT
+### No. 104: Jewelry — Baroque Pearl Hoop Earrings Platform Set: INSTAGRAM ADULT EAR PORTRAIT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -8273,7 +8658,7 @@ Avoid: No child, extra piercing, other jewelry, covered earring, distorted ear, 
 
 <a id="prompt-ec-0038-pinterest-shell-sculpture"></a>
 
-### No. 100: Jewelry — Baroque Pearl Hoop Earrings Platform Set: PINTEREST SHELL SCULPTURE
+### No. 105: Jewelry — Baroque Pearl Hoop Earrings Platform Set: PINTEREST SHELL SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -8350,7 +8735,7 @@ Avoid: No real shell animal, sand, ocean cliché, text, flowers, extra pearl, or
 
 <a id="prompt-ec-0037-amazon-sports-mat-main"></a>
 
-### No. 101: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: AMAZON SPORTS MAT MAIN
+### No. 106: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: AMAZON SPORTS MAT MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -8417,7 +8802,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Sports main image of exactly
 
 <a id="prompt-ec-0037-shopify-architectural-studio"></a>
 
-### No. 102: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: SHOPIFY ARCHITECTURAL STUDIO
+### No. 107: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: SHOPIFY ARCHITECTURAL STUDIO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -8484,7 +8869,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify wellness hero featuring exa
 
 <a id="prompt-ec-0037-tiktok-power-flow"></a>
 
-### No. 103: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: TIKTOK SHOP POWER FLOW
+### No. 108: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: TIKTOK SHOP POWER FLOW
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -8551,7 +8936,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop fitness frame
 
 <a id="prompt-ec-0037-xiaohongshu-sunrise-stretch"></a>
 
-### No. 104: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: XIAOHONGSHU SUNRISE STRETCH
+### No. 109: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: XIAOHONGSHU SUNRISE STRETCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -8618,7 +9003,7 @@ Create one calm ultra-photorealistic portrait 4:5 Xiaohongshu home-wellness imag
 
 <a id="prompt-ec-0037-pinterest-desert-retreat"></a>
 
-### No. 105: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: PINTEREST DESERT RETREAT
+### No. 110: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: PINTEREST DESERT RETREAT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -8685,7 +9070,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest wellness-retr
 
 <a id="prompt-ec-0036-amazon-home-candle-main"></a>
 
-### No. 106: Home and furniture — Smoky-Plum Candle Platform Set: AMAZON HOME CANDLE MAIN
+### No. 111: Home and furniture — Smoky-Plum Candle Platform Set: AMAZON HOME CANDLE MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -8752,7 +9137,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Home main image of exactly o
 
 <a id="prompt-ec-0036-etsy-hand-poured-detail"></a>
 
-### No. 107: Home and furniture — Smoky-Plum Candle Platform Set: ETSY HAND-POURED DETAIL
+### No. 112: Home and furniture — Smoky-Plum Candle Platform Set: ETSY HAND-POURED DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -8819,7 +9204,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy maker-story photograph
 
 <a id="prompt-ec-0036-shopify-midnight-spa"></a>
 
-### No. 108: Home and furniture — Smoky-Plum Candle Platform Set: SHOPIFY MIDNIGHT SPA
+### No. 113: Home and furniture — Smoky-Plum Candle Platform Set: SHOPIFY MIDNIGHT SPA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -8886,7 +9271,7 @@ Create one cinematic ultra-photorealistic portrait 5:8 Shopify home-fragrance he
 
 <a id="prompt-ec-0036-instagram-evening-table"></a>
 
-### No. 109: Home and furniture — Smoky-Plum Candle Platform Set: INSTAGRAM SHOP EVENING TABLE
+### No. 114: Home and furniture — Smoky-Plum Candle Platform Set: INSTAGRAM SHOP EVENING TABLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -8953,7 +9338,7 @@ Create one polished ultra-photorealistic portrait 4:5 Instagram Shop evening-tab
 
 <a id="prompt-ec-0036-pinterest-plum-apricot-art"></a>
 
-### No. 110: Home and furniture — Smoky-Plum Candle Platform Set: PINTEREST PLUM-APRICOT ART
+### No. 115: Home and furniture — Smoky-Plum Candle Platform Set: PINTEREST PLUM-APRICOT ART
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -9022,7 +9407,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest home-fragranc
 
 <a id="prompt-ec-0035-amazon-home-knife-main"></a>
 
-### No. 111: Cookware — Smoked-Oak Chef Knife Platform Set: AMAZON HOME KNIFE MAIN
+### No. 116: Cookware — Smoked-Oak Chef Knife Platform Set: AMAZON HOME KNIFE MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -9089,7 +9474,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Home main image of exactly o
 
 <a id="prompt-ec-0035-shopify-black-stone-hero"></a>
 
-### No. 112: Cookware — Smoked-Oak Chef Knife Platform Set: SHOPIFY BLACK-STONE HERO
+### No. 117: Cookware — Smoked-Oak Chef Knife Platform Set: SHOPIFY BLACK-STONE HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -9156,7 +9541,7 @@ Create one cinematic ultra-photorealistic portrait 5:8 Shopify kitchen hero feat
 
 <a id="prompt-ec-0035-etsy-bladesmith-provenance"></a>
 
-### No. 113: Cookware — Smoked-Oak Chef Knife Platform Set: ETSY BLADESMITH PROVENANCE
+### No. 118: Cookware — Smoked-Oak Chef Knife Platform Set: ETSY BLADESMITH PROVENANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -9223,7 +9608,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy bladesmith story featu
 
 <a id="prompt-ec-0035-pinterest-herb-prep-overhead"></a>
 
-### No. 114: Cookware — Smoked-Oak Chef Knife Platform Set: PINTEREST HERB-PREP OVERHEAD
+### No. 119: Cookware — Smoked-Oak Chef Knife Platform Set: PINTEREST HERB-PREP OVERHEAD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -9290,7 +9675,7 @@ Create one save-worthy ultra-photorealistic portrait 4:5 Pinterest culinary over
 
 <a id="prompt-ec-0035-xiaohongshu-safe-cooking"></a>
 
-### No. 115: Cookware — Smoked-Oak Chef Knife Platform Set: XIAOHONGSHU SAFE COOKING
+### No. 120: Cookware — Smoked-Oak Chef Knife Platform Set: XIAOHONGSHU SAFE COOKING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -9361,7 +9746,7 @@ Create one natural ultra-photorealistic portrait 5:8 Xiaohongshu home-cooking im
 
 <a id="prompt-ec-0034-chewy-sky-catalog"></a>
 
-### No. 116: Pet supplies — Sage Dog Harness Platform Set: CHEWY SKY CATALOG
+### No. 121: Pet supplies — Sage Dog Harness Platform Set: CHEWY SKY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
 
@@ -9428,7 +9813,7 @@ Create one ultra-photorealistic portrait 4:5 Chewy-style catalog photograph of e
 
 <a id="prompt-ec-0034-amazon-harness-main-image"></a>
 
-### No. 117: Pet supplies — Sage Dog Harness Platform Set: AMAZON HARNESS MAIN IMAGE
+### No. 122: Pet supplies — Sage Dog Harness Platform Set: AMAZON HARNESS MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -9495,7 +9880,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon main image of exactly one pr
 
 <a id="prompt-ec-0034-etsy-stitching-detail"></a>
 
-### No. 118: Pet supplies — Sage Dog Harness Platform Set: ETSY STITCHING DETAIL
+### No. 123: Pet supplies — Sage Dog Harness Platform Set: ETSY STITCHING DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -9562,7 +9947,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy maker-detail photograp
 
 <a id="prompt-ec-0034-instagram-city-dog-walk"></a>
 
-### No. 119: Pet supplies — Sage Dog Harness Platform Set: INSTAGRAM SHOP CITY WALK
+### No. 124: Pet supplies — Sage Dog Harness Platform Set: INSTAGRAM SHOP CITY WALK
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -9629,7 +10014,7 @@ Create one natural ultra-photorealistic portrait 4:5 Instagram Shop city-walk im
 
 <a id="prompt-ec-0034-pinterest-coastal-hike"></a>
 
-### No. 120: Pet supplies — Sage Dog Harness Platform Set: PINTEREST COASTAL HIKE
+### No. 125: Pet supplies — Sage Dog Harness Platform Set: PINTEREST COASTAL HIKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -9696,7 +10081,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest outdoor lifes
 
 <a id="prompt-ec-0033-amazon-sports-main-image"></a>
 
-### No. 121: Consumer electronics — Graphite Fitness Watch Platform Set: AMAZON SPORTS MAIN IMAGE
+### No. 126: Consumer electronics — Graphite Fitness Watch Platform Set: AMAZON SPORTS MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -9763,7 +10148,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Sports main image of exactly
 
 <a id="prompt-ec-0033-bestbuy-sensor-feature"></a>
 
-### No. 122: Consumer electronics — Graphite Fitness Watch Platform Set: BEST BUY SENSOR FEATURE
+### No. 127: Consumer electronics — Graphite Fitness Watch Platform Set: BEST BUY SENSOR FEATURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -9830,7 +10215,7 @@ Create one ultra-photorealistic portrait 4:5 Best Buy-style technical feature im
 
 <a id="prompt-ec-0033-tmall-night-performance"></a>
 
-### No. 123: Consumer electronics — Graphite Fitness Watch Platform Set: TMALL NIGHT PERFORMANCE
+### No. 128: Consumer electronics — Graphite Fitness Watch Platform Set: TMALL NIGHT PERFORMANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall](https://img.shields.io/badge/Platform-Tmall-6857ff)
 
@@ -9897,7 +10282,7 @@ Create one cinematic ultra-photorealistic portrait 5:8 night-performance campaig
 
 <a id="prompt-ec-0033-tiktok-runner-wrist"></a>
 
-### No. 124: Consumer electronics — Graphite Fitness Watch Platform Set: TIKTOK SHOP RUNNER WRIST
+### No. 129: Consumer electronics — Graphite Fitness Watch Platform Set: TIKTOK SHOP RUNNER WRIST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -9964,7 +10349,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop running frame
 
 <a id="prompt-ec-0033-instagram-coral-fashion"></a>
 
-### No. 125: Consumer electronics — Graphite Fitness Watch Platform Set: INSTAGRAM SHOP CORAL FASHION
+### No. 130: Consumer electronics — Graphite Fitness Watch Platform Set: INSTAGRAM SHOP CORAL FASHION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -10031,7 +10416,7 @@ Create one polished ultra-photorealistic portrait 4:5 Instagram Shop studio-fash
 
 <a id="prompt-ec-0032-amazon-home-set-catalog"></a>
 
-### No. 126: Home and furniture — Celadon Dinnerware Platform Set: AMAZON HOME SET CATALOG
+### No. 131: Home and furniture — Celadon Dinnerware Platform Set: AMAZON HOME SET CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -10098,7 +10483,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Home catalog image of exactl
 
 <a id="prompt-ec-0032-etsy-potter-provenance"></a>
 
-### No. 127: Home and furniture — Celadon Dinnerware Platform Set: ETSY POTTER PROVENANCE
+### No. 132: Home and furniture — Celadon Dinnerware Platform Set: ETSY POTTER PROVENANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -10165,7 +10550,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy maker-story photograph
 
 <a id="prompt-ec-0032-pinterest-spring-brunch"></a>
 
-### No. 128: Home and furniture — Celadon Dinnerware Platform Set: PINTEREST SPRING BRUNCH
+### No. 133: Home and furniture — Celadon Dinnerware Platform Set: PINTEREST SPRING BRUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -10232,7 +10617,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest brunch table 
 
 <a id="prompt-ec-0032-shopify-olive-dining-hero"></a>
 
-### No. 129: Home and furniture — Celadon Dinnerware Platform Set: SHOPIFY OLIVE DINING HERO
+### No. 134: Home and furniture — Celadon Dinnerware Platform Set: SHOPIFY OLIVE DINING HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -10299,7 +10684,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 Shopify dining hero with 
 
 <a id="prompt-ec-0032-xiaohongshu-breakfast-flatlay"></a>
 
-### No. 130: Home and furniture — Celadon Dinnerware Platform Set: XIAOHONGSHU BREAKFAST FLAT LAY
+### No. 135: Home and furniture — Celadon Dinnerware Platform Set: XIAOHONGSHU BREAKFAST FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -10366,7 +10751,7 @@ Create one bright ultra-photorealistic portrait 4:5 Xiaohongshu breakfast flat l
 
 <a id="prompt-ec-0031-amazon-grocery-main-image"></a>
 
-### No. 131: Food and beverage — Cobalt Coffee Pouch Platform Set: AMAZON GROCERY MAIN IMAGE
+### No. 136: Food and beverage — Cobalt Coffee Pouch Platform Set: AMAZON GROCERY MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -10433,7 +10818,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Grocery main image of exactl
 
 <a id="prompt-ec-0031-shopify-slow-morning-pourover"></a>
 
-### No. 132: Food and beverage — Cobalt Coffee Pouch Platform Set: SHOPIFY SLOW-MORNING POUR-OVER
+### No. 137: Food and beverage — Cobalt Coffee Pouch Platform Set: SHOPIFY SLOW-MORNING POUR-OVER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -10500,7 +10885,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify lifestyle hero featuring ex
 
 <a id="prompt-ec-0031-xiaohongshu-color-breakfast"></a>
 
-### No. 133: Food and beverage — Cobalt Coffee Pouch Platform Set: XIAOHONGSHU COLOR BREAKFAST
+### No. 138: Food and beverage — Cobalt Coffee Pouch Platform Set: XIAOHONGSHU COLOR BREAKFAST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -10567,7 +10952,7 @@ Create one bright ultra-photorealistic portrait 4:5 Xiaohongshu breakfast flat l
 
 <a id="prompt-ec-0031-tiktok-roastery-flash"></a>
 
-### No. 134: Food and beverage — Cobalt Coffee Pouch Platform Set: TIKTOK SHOP ROASTERY FLASH
+### No. 139: Food and beverage — Cobalt Coffee Pouch Platform Set: TIKTOK SHOP ROASTERY FLASH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -10634,7 +11019,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop roastery fram
 
 <a id="prompt-ec-0031-pinterest-terracotta-still-life"></a>
 
-### No. 135: Food and beverage — Cobalt Coffee Pouch Platform Set: PINTEREST TERRACOTTA STILL LIFE
+### No. 140: Food and beverage — Cobalt Coffee Pouch Platform Set: PINTEREST TERRACOTTA STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -10701,7 +11086,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest coffee still 
 
 <a id="prompt-ec-0030-wayfair-clean-room-catalog"></a>
 
-### No. 136: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: WAYFAIR CLEAN ROOM CATALOG
+### No. 141: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: WAYFAIR CLEAN ROOM CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -10768,7 +11153,7 @@ Create one ultra-photorealistic portrait 4:5 Wayfair-ready catalog photograph of
 
 <a id="prompt-ec-0030-shopify-limewash-architecture"></a>
 
-### No. 137: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: SHOPIFY LIMEWASH ARCHITECTURE
+### No. 142: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: SHOPIFY LIMEWASH ARCHITECTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -10835,7 +11220,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify architectural hero photogra
 
 <a id="prompt-ec-0030-pinterest-saffron-cobalt-set"></a>
 
-### No. 138: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: PINTEREST SAFFRON-COBALT SET
+### No. 143: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: PINTEREST SAFFRON-COBALT SET
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -10902,7 +11287,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest furniture edi
 
 <a id="prompt-ec-0030-tmall-luxury-stone-gallery"></a>
 
-### No. 139: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: TMALL LUXURY STONE GALLERY
+### No. 144: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: TMALL LUXURY STONE GALLERY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -10969,7 +11354,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 luxury furniture launch i
 
 <a id="prompt-ec-0030-instagram-reading-moment"></a>
 
-### No. 140: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: INSTAGRAM SHOP READING MOMENT
+### No. 145: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: INSTAGRAM SHOP READING MOMENT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -11036,7 +11421,7 @@ Create one natural ultra-photorealistic portrait 4:5 Instagram Shop lifestyle ph
 
 <a id="prompt-ec-0029-amazon-fashion-main-image"></a>
 
-### No. 141: Footwear — Espresso Penny Loafer Platform Set: AMAZON FASHION MAIN IMAGE
+### No. 146: Footwear — Espresso Penny Loafer Platform Set: AMAZON FASHION MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -11103,7 +11488,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Fashion main image of exactl
 
 <a id="prompt-ec-0029-farfetch-limestone-editorial"></a>
 
-### No. 142: Footwear — Espresso Penny Loafer Platform Set: FARFETCH LIMESTONE EDITORIAL
+### No. 147: Footwear — Espresso Penny Loafer Platform Set: FARFETCH LIMESTONE EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -11170,7 +11555,7 @@ Create one ultra-photorealistic portrait 4:5 Farfetch-style luxury footwear edit
 
 <a id="prompt-ec-0029-tiktok-city-step"></a>
 
-### No. 143: Footwear — Espresso Penny Loafer Platform Set: TIKTOK SHOP CITY STEP
+### No. 148: Footwear — Espresso Penny Loafer Platform Set: TIKTOK SHOP CITY STEP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -11237,7 +11622,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop street-fashio
 
 <a id="prompt-ec-0029-shopify-atelier-detail"></a>
 
-### No. 144: Footwear — Espresso Penny Loafer Platform Set: SHOPIFY ATELIER DETAIL
+### No. 149: Footwear — Espresso Penny Loafer Platform Set: SHOPIFY ATELIER DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -11304,7 +11689,7 @@ Create one ultra-photorealistic portrait 4:5 Shopify craftsmanship detail photog
 
 <a id="prompt-ec-0029-pinterest-library-still-life"></a>
 
-### No. 145: Footwear — Espresso Penny Loafer Platform Set: PINTEREST LIBRARY STILL LIFE
+### No. 150: Footwear — Espresso Penny Loafer Platform Set: PINTEREST LIBRARY STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -11371,7 +11756,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest menswear stil
 
 <a id="prompt-ec-0028-sephora-clean-catalog"></a>
 
-### No. 146: Beauty and skincare — Smoke-Violet Fragrance Platform Set: SEPHORA CLEAN CATALOG
+### No. 151: Beauty and skincare — Smoke-Violet Fragrance Platform Set: SEPHORA CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -11438,7 +11823,7 @@ Create one ultra-photorealistic portrait 4:5 Sephora-style clean catalog photogr
 
 <a id="prompt-ec-0028-tmall-luxury-obsidian-launch"></a>
 
-### No. 147: Beauty and skincare — Smoke-Violet Fragrance Platform Set: TMALL LUXURY OBSIDIAN LAUNCH
+### No. 152: Beauty and skincare — Smoke-Violet Fragrance Platform Set: TMALL LUXURY OBSIDIAN LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -11505,7 +11890,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 luxury fragrance launch p
 
 <a id="prompt-ec-0028-shopify-wet-basalt-hero"></a>
 
-### No. 148: Beauty and skincare — Smoke-Violet Fragrance Platform Set: SHOPIFY WET-BASALT HERO
+### No. 153: Beauty and skincare — Smoke-Violet Fragrance Platform Set: SHOPIFY WET-BASALT HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -11572,7 +11957,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify fragrance hero photograph o
 
 <a id="prompt-ec-0028-instagram-evening-beauty"></a>
 
-### No. 149: Beauty and skincare — Smoke-Violet Fragrance Platform Set: INSTAGRAM EVENING BEAUTY
+### No. 154: Beauty and skincare — Smoke-Violet Fragrance Platform Set: INSTAGRAM EVENING BEAUTY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -11639,7 +12024,7 @@ Create one polished portrait 4:5 Instagram Shop beauty editorial featuring exact
 
 <a id="prompt-ec-0028-pinterest-scent-still-life"></a>
 
-### No. 150: Beauty and skincare — Smoke-Violet Fragrance Platform Set: PINTEREST SCENT STILL LIFE
+### No. 155: Beauty and skincare — Smoke-Violet Fragrance Platform Set: PINTEREST SCENT STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -11706,7 +12091,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest fragrance sti
 
 <a id="prompt-ec-0027-amazon-home-clean-catalog"></a>
 
-### No. 151: Home and furniture — Oxblood Portable Lamp Platform Set: AMAZON HOME CLEAN CATALOG
+### No. 156: Home and furniture — Oxblood Portable Lamp Platform Set: AMAZON HOME CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -11773,7 +12158,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of one fictional
 
 <a id="prompt-ec-0027-shopify-blue-hour-hero"></a>
 
-### No. 152: Home and furniture — Oxblood Portable Lamp Platform Set: SHOPIFY BLUE-HOUR HERO
+### No. 157: Home and furniture — Oxblood Portable Lamp Platform Set: SHOPIFY BLUE-HOUR HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -11840,7 +12225,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 Shopify hero photograph o
 
 <a id="prompt-ec-0027-pinterest-midcentury-still-life"></a>
 
-### No. 153: Home and furniture — Oxblood Portable Lamp Platform Set: PINTEREST MID-CENTURY STILL LIFE
+### No. 158: Home and furniture — Oxblood Portable Lamp Platform Set: PINTEREST MID-CENTURY STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -11907,7 +12292,7 @@ Create one ultra-photorealistic portrait 5:8 Pinterest interior-editorial still 
 
 <a id="prompt-ec-0026-amazon-fashion-clean-catalog"></a>
 
-### No. 154: Bags and accessories — Tortoiseshell Sunglasses Platform Set: AMAZON FASHION CLEAN CATALOG
+### No. 159: Bags and accessories — Tortoiseshell Sunglasses Platform Set: AMAZON FASHION CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -11974,7 +12359,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of one fictional
 
 <a id="prompt-ec-0026-xiaohongshu-sunlit-fashion"></a>
 
-### No. 155: Bags and accessories — Tortoiseshell Sunglasses Platform Set: XIAOHONGSHU SUNLIT FASHION
+### No. 160: Bags and accessories — Tortoiseshell Sunglasses Platform Set: XIAOHONGSHU SUNLIT FASHION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -12041,7 +12426,7 @@ Create one ultra-photorealistic portrait 4:5 social-commerce fashion photograph 
 
 <a id="prompt-ec-0026-pinterest-poolside-editorial"></a>
 
-### No. 156: Bags and accessories — Tortoiseshell Sunglasses Platform Set: PINTEREST POOLSIDE EDITORIAL
+### No. 161: Bags and accessories — Tortoiseshell Sunglasses Platform Set: PINTEREST POOLSIDE EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -12110,7 +12495,7 @@ Create one ultra-photorealistic portrait 5:8 Pinterest editorial still life of o
 
 <a id="prompt-ec-0025-tmall-luxury-catalog"></a>
 
-### No. 157: Stationery and office — Faceted Jade Fountain Pen Set: TMALL LUXURY CATALOG
+### No. 162: Stationery and office — Faceted Jade Fountain Pen Set: TMALL LUXURY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall](https://img.shields.io/badge/Platform-Tmall-6857ff)
 
@@ -12176,7 +12561,7 @@ Create one ultra-photorealistic portrait 4:5 product photograph of a fictional u
 
 <a id="prompt-ec-0025-etsy-maker-provenance"></a>
 
-### No. 158: Stationery and office — Faceted Jade Fountain Pen Set: ETSY MAKER PROVENANCE
+### No. 163: Stationery and office — Faceted Jade Fountain Pen Set: ETSY MAKER PROVENANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -12242,7 +12627,7 @@ Create one tactile portrait 5:8 editorial photograph of the same fictional fount
 
 <a id="prompt-ec-0025-xiaohongshu-rain-day-writing"></a>
 
-### No. 159: Stationery and office — Faceted Jade Fountain Pen Set: XIAOHONGSHU RAIN-DAY WRITING
+### No. 164: Stationery and office — Faceted Jade Fountain Pen Set: XIAOHONGSHU RAIN-DAY WRITING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -12310,7 +12695,7 @@ Create one intimate portrait 5:8 photorealistic desk scene showing the same fict
 
 <a id="prompt-ec-0024-amazon-carryon-main-image"></a>
 
-### No. 160: Travel and luggage — Sand Carry-On Travel Set: AMAZON CARRY-ON MAIN IMAGE
+### No. 165: Travel and luggage — Sand Carry-On Travel Set: AMAZON CARRY-ON MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -12376,7 +12761,7 @@ Create one ultra-photorealistic portrait 5:8 catalog photograph of a fictional u
 
 <a id="prompt-ec-0024-shopify-airport-hero"></a>
 
-### No. 161: Travel and luggage — Sand Carry-On Travel Set: SHOPIFY AIRPORT HERO
+### No. 166: Travel and luggage — Sand Carry-On Travel Set: SHOPIFY AIRPORT HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -12442,7 +12827,7 @@ Create one cinematic portrait 4:5 architectural campaign photograph of the same 
 
 <a id="prompt-ec-0024-pinterest-packing-organization"></a>
 
-### No. 162: Travel and luggage — Sand Carry-On Travel Set: PINTEREST PACKING ORGANIZATION
+### No. 167: Travel and luggage — Sand Carry-On Travel Set: PINTEREST PACKING ORGANIZATION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -12508,7 +12893,7 @@ Create one photorealistic portrait 4:5 overhead packing story featuring the same
 
 <a id="prompt-ec-0023-amazon-claim-free-main-image"></a>
 
-### No. 163: Fitness and wellness — Cobalt Plant Protein Commerce Set: AMAZON CLAIM-FREE MAIN IMAGE
+### No. 168: Fitness and wellness — Cobalt Plant Protein Commerce Set: AMAZON CLAIM-FREE MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -12574,7 +12959,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of a fictional u
 
 <a id="prompt-ec-0023-tiktok-training-energy"></a>
 
-### No. 164: Fitness and wellness — Cobalt Plant Protein Commerce Set: TIKTOK TRAINING ENERGY
+### No. 169: Fitness and wellness — Cobalt Plant Protein Commerce Set: TIKTOK TRAINING ENERGY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -12640,7 +13025,7 @@ Create one kinetic portrait 5:8 social-native photograph featuring the same fict
 
 <a id="prompt-ec-0023-xiaohongshu-breakfast-flatlay"></a>
 
-### No. 165: Fitness and wellness — Cobalt Plant Protein Commerce Set: XIAOHONGSHU BREAKFAST FLAT LAY
+### No. 170: Fitness and wellness — Cobalt Plant Protein Commerce Set: XIAOHONGSHU BREAKFAST FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -12706,7 +13091,7 @@ Create one refined portrait 4:5 social-commerce breakfast flat lay centered on t
 
 <a id="prompt-ec-0022-amazon-home-main-image"></a>
 
-### No. 166: Cookware — Forest Cocotte Cookware Set: AMAZON HOME MAIN IMAGE
+### No. 171: Cookware — Forest Cocotte Cookware Set: AMAZON HOME MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -12772,7 +13157,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of a fictional u
 
 <a id="prompt-ec-0022-pinterest-mediterranean-still-life"></a>
 
-### No. 167: Cookware — Forest Cocotte Cookware Set: PINTEREST MEDITERRANEAN STILL LIFE
+### No. 172: Cookware — Forest Cocotte Cookware Set: PINTEREST MEDITERRANEAN STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -12838,7 +13223,7 @@ Create one portrait 5:8 photorealistic editorial image of the same fictional for
 
 <a id="prompt-ec-0022-xiaohongshu-cooking-ritual"></a>
 
-### No. 168: Cookware — Forest Cocotte Cookware Set: XIAOHONGSHU COOKING RITUAL
+### No. 173: Cookware — Forest Cocotte Cookware Set: XIAOHONGSHU COOKING RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -12904,7 +13289,7 @@ Create one portrait 4:5 appetizing social-commerce lifestyle photograph of the s
 
 <a id="prompt-ec-0021-amazon-clean-main-image"></a>
 
-### No. 169: Consumer electronics — Midnight Headphones Platform Set: AMAZON CLEAN MAIN IMAGE
+### No. 174: Consumer electronics — Midnight Headphones Platform Set: AMAZON CLEAN MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -12970,7 +13355,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of a fictional u
 
 <a id="prompt-ec-0021-best-buy-acoustic-feature"></a>
 
-### No. 170: Consumer electronics — Midnight Headphones Platform Set: BEST BUY ACOUSTIC FEATURE
+### No. 175: Consumer electronics — Midnight Headphones Platform Set: BEST BUY ACOUSTIC FEATURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -13036,7 +13421,7 @@ Create one dramatic ultra-photorealistic portrait 4:5 feature image of the same 
 
 <a id="prompt-ec-0021-tiktok-creator-session"></a>
 
-### No. 171: Consumer electronics — Midnight Headphones Platform Set: TIKTOK CREATOR SESSION
+### No. 176: Consumer electronics — Midnight Headphones Platform Set: TIKTOK CREATOR SESSION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -13102,7 +13487,7 @@ Create one portrait 4:5 social-native photorealistic campaign frame of one adult
 
 <a id="prompt-ec-0020-sephora-clean-catalog"></a>
 
-### No. 172: Beauty and skincare — Sculptural Garnet Lipstick Commerce Set: SEPHORA CLEAN CATALOG
+### No. 177: Beauty and skincare — Sculptural Garnet Lipstick Commerce Set: SEPHORA CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -13168,7 +13553,7 @@ Create a single ultra-photorealistic portrait 4:5 product photograph of one fict
 
 <a id="prompt-ec-0020-tmall-oxblood-launch"></a>
 
-### No. 173: Beauty and skincare — Sculptural Garnet Lipstick Commerce Set: TMALL OXBLOOD LAUNCH
+### No. 178: Beauty and skincare — Sculptural Garnet Lipstick Commerce Set: TMALL OXBLOOD LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -13234,7 +13619,7 @@ Create a single ultra-photorealistic portrait 4:5 campaign still of the same fic
 
 <a id="prompt-ec-0020-instagram-flash-editorial"></a>
 
-### No. 174: Beauty and skincare — Sculptural Garnet Lipstick Commerce Set: INSTAGRAM FLASH EDITORIAL
+### No. 179: Beauty and skincare — Sculptural Garnet Lipstick Commerce Set: INSTAGRAM FLASH EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -13300,7 +13685,7 @@ Create a single photorealistic portrait 5:8 social-commerce beauty photograph fe
 
 <a id="prompt-ec-0019-shopify-travertine-hero"></a>
 
-### No. 175: Beauty and skincare — Product-Faithful Serum Background Edit Workflow: SHOPIFY TRAVERTINE HERO
+### No. 180: Beauty and skincare — Product-Faithful Serum Background Edit Workflow: SHOPIFY TRAVERTINE HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -13371,7 +13756,7 @@ Edit the supplied serum product image into one standalone premium Shopify produc
 
 <a id="prompt-ec-0019-instagram-night-launch"></a>
 
-### No. 176: Beauty and skincare — Product-Faithful Serum Background Edit Workflow: INSTAGRAM NIGHT LAUNCH
+### No. 181: Beauty and skincare — Product-Faithful Serum Background Edit Workflow: INSTAGRAM NIGHT LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -13442,7 +13827,7 @@ Edit the supplied serum product image into one standalone premium Instagram Shop
 
 <a id="prompt-ec-0018-variant-1"></a>
 
-### No. 177: Cycling — Aero Road Helmet Triptych: AMAZON SPORTS CATALOG
+### No. 182: Cycling — Aero Road Helmet Triptych: AMAZON SPORTS CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -13510,7 +13895,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0018-variant-2"></a>
 
-### No. 178: Cycling — Aero Road Helmet Triptych: FEATURE AIRFLOW VISUAL
+### No. 183: Cycling — Aero Road Helmet Triptych: FEATURE AIRFLOW VISUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
 
@@ -13578,7 +13963,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0018-variant-3"></a>
 
-### No. 179: Cycling — Aero Road Helmet Triptych: INSTAGRAM ACTION CAMPAIGN
+### No. 184: Cycling — Aero Road Helmet Triptych: INSTAGRAM ACTION CAMPAIGN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -13646,7 +14031,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0017-variant-1"></a>
 
-### No. 180: Garden and planters — Cobalt Ceramic Planter Triptych: ETSY MAKER STORY
+### No. 185: Garden and planters — Cobalt Ceramic Planter Triptych: ETSY MAKER STORY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -13714,7 +14099,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0017-variant-2"></a>
 
-### No. 181: Garden and planters — Cobalt Ceramic Planter Triptych: WAYFAIR CATALOG
+### No. 186: Garden and planters — Cobalt Ceramic Planter Triptych: WAYFAIR CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -13782,7 +14167,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0017-variant-3"></a>
 
-### No. 182: Garden and planters — Cobalt Ceramic Planter Triptych: PINTEREST INTERIOR EDITORIAL
+### No. 187: Garden and planters — Cobalt Ceramic Planter Triptych: PINTEREST INTERIOR EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -13852,7 +14237,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0016-variant-1"></a>
 
-### No. 183: Tea and grocery — Ceremonial Matcha Tin Triptych: AMAZON GROCERY CATALOG
+### No. 188: Tea and grocery — Ceremonial Matcha Tin Triptych: AMAZON GROCERY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -13920,7 +14305,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0016-variant-2"></a>
 
-### No. 184: Tea and grocery — Ceremonial Matcha Tin Triptych: SHOPIFY TEA RITUAL
+### No. 189: Tea and grocery — Ceremonial Matcha Tin Triptych: SHOPIFY TEA RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -13988,7 +14373,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0016-variant-3"></a>
 
-### No. 185: Tea and grocery — Ceremonial Matcha Tin Triptych: XIAOHONGSHU ICED MATCHA
+### No. 190: Tea and grocery — Ceremonial Matcha Tin Triptych: XIAOHONGSHU ICED MATCHA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -14058,7 +14443,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0015-variant-1"></a>
 
-### No. 186: Bedding and textiles — Sage Linen Bedding Triptych: AMAZON HOME CATALOG
+### No. 191: Bedding and textiles — Sage Linen Bedding Triptych: AMAZON HOME CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -14126,7 +14511,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0015-variant-2"></a>
 
-### No. 187: Bedding and textiles — Sage Linen Bedding Triptych: SHOPIFY BEDROOM LIFESTYLE
+### No. 192: Bedding and textiles — Sage Linen Bedding Triptych: SHOPIFY BEDROOM LIFESTYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -14194,7 +14579,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0015-variant-3"></a>
 
-### No. 188: Bedding and textiles — Sage Linen Bedding Triptych: PINTEREST SLOW-LIVING EDITORIAL
+### No. 193: Bedding and textiles — Sage Linen Bedding Triptych: PINTEREST SLOW-LIVING EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -14262,7 +14647,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0014-variant-1"></a>
 
-### No. 189: Bags and accessories — Oxblood Shoulder Bag Triptych: FARFETCH CATALOG
+### No. 194: Bags and accessories — Oxblood Shoulder Bag Triptych: FARFETCH CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -14330,7 +14715,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0014-variant-2"></a>
 
-### No. 190: Bags and accessories — Oxblood Shoulder Bag Triptych: TIKTOK SHOP STREET STYLE
+### No. 195: Bags and accessories — Oxblood Shoulder Bag Triptych: TIKTOK SHOP STREET STYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -14398,7 +14783,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0014-variant-3"></a>
 
-### No. 191: Bags and accessories — Oxblood Shoulder Bag Triptych: PINTEREST ARCHITECTURAL STILL LIFE
+### No. 196: Bags and accessories — Oxblood Shoulder Bag Triptych: PINTEREST ARCHITECTURAL STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -14470,7 +14855,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0013-variant-1"></a>
 
-### No. 192: Watches — Bronze Mechanical Watch Triptych: CHRONO24 CATALOG
+### No. 197: Watches — Bronze Mechanical Watch Triptych: CHRONO24 CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Chrono24](https://img.shields.io/badge/Platform-Chrono24-6857ff)
 
@@ -14538,7 +14923,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no extr
 
 <a id="prompt-ec-0013-variant-2"></a>
 
-### No. 193: Watches — Bronze Mechanical Watch Triptych: TMALL LUXURY LAUNCH
+### No. 198: Watches — Bronze Mechanical Watch Triptych: TMALL LUXURY LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -14606,7 +14991,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no extr
 
 <a id="prompt-ec-0013-variant-3"></a>
 
-### No. 194: Watches — Bronze Mechanical Watch Triptych: INSTAGRAM EDITORIAL
+### No. 199: Watches — Bronze Mechanical Watch Triptych: INSTAGRAM EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -14674,7 +15059,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no extr
 
 <a id="prompt-ec-0012-variant-1"></a>
 
-### No. 195: Toys and kids — Wooden Stacking Arch Triptych: ETSY HANDMADE STORY
+### No. 200: Toys and kids — Wooden Stacking Arch Triptych: ETSY HANDMADE STORY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -14742,7 +15127,7 @@ Quality and safety constraints: exactly seven arch pieces, no readable text, no 
 
 <a id="prompt-ec-0012-variant-2"></a>
 
-### No. 196: Toys and kids — Wooden Stacking Arch Triptych: AMAZON CATALOG
+### No. 201: Toys and kids — Wooden Stacking Arch Triptych: AMAZON CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -14810,7 +15195,7 @@ Quality and safety constraints: exactly seven arch pieces, no readable text, no 
 
 <a id="prompt-ec-0012-variant-3"></a>
 
-### No. 197: Toys and kids — Wooden Stacking Arch Triptych: PINTEREST PLAYROOM EDITORIAL
+### No. 202: Toys and kids — Wooden Stacking Arch Triptych: PINTEREST PLAYROOM EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -14882,7 +15267,7 @@ Quality and safety constraints: exactly seven arch pieces, no readable text, no 
 
 <a id="prompt-ec-0011-variant-1"></a>
 
-### No. 198: Automotive accessories — Cordless Car Vacuum Triptych: AMAZON CATALOG
+### No. 203: Automotive accessories — Cordless Car Vacuum Triptych: AMAZON CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -14950,7 +15335,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0011-variant-2"></a>
 
-### No. 199: Automotive accessories — Cordless Car Vacuum Triptych: EBAY PRACTICAL USE
+### No. 204: Automotive accessories — Cordless Car Vacuum Triptych: EBAY PRACTICAL USE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-eBay](https://img.shields.io/badge/Platform-eBay-6857ff)
 
@@ -15018,7 +15403,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0011-variant-3"></a>
 
-### No. 200: Automotive accessories — Cordless Car Vacuum Triptych: TMALL TECHNOLOGY HERO
+### No. 205: Automotive accessories — Cordless Car Vacuum Triptych: TMALL TECHNOLOGY HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall](https://img.shields.io/badge/Platform-Tmall-6857ff)
 
@@ -15086,7 +15471,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0010-variant-1"></a>
 
-### No. 201: Outdoor gear — Trekking Tent Weather Triptych: OUTDOOR RETAIL CATALOG
+### No. 206: Outdoor gear — Trekking Tent Weather Triptych: OUTDOOR RETAIL CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Outdoor retail](https://img.shields.io/badge/Platform-Outdoor_retail-6857ff)
 
@@ -15154,7 +15539,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0010-variant-2"></a>
 
-### No. 202: Outdoor gear — Trekking Tent Weather Triptych: AMAZON WEATHER FEATURE
+### No. 207: Outdoor gear — Trekking Tent Weather Triptych: AMAZON WEATHER FEATURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -15222,7 +15607,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0010-variant-3"></a>
 
-### No. 203: Outdoor gear — Trekking Tent Weather Triptych: PINTEREST ADVENTURE EDITORIAL
+### No. 208: Outdoor gear — Trekking Tent Weather Triptych: PINTEREST ADVENTURE EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -15290,7 +15675,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0009-variant-1"></a>
 
-### No. 204: Pet supplies — Design-Led Cat Carrier Triptych: CHEWY CATALOG
+### No. 209: Pet supplies — Design-Led Cat Carrier Triptych: CHEWY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
 
@@ -15358,7 +15743,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0009-variant-2"></a>
 
-### No. 205: Pet supplies — Design-Led Cat Carrier Triptych: INSTAGRAM SHOP LIFESTYLE
+### No. 210: Pet supplies — Design-Led Cat Carrier Triptych: INSTAGRAM SHOP LIFESTYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -15426,7 +15811,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0009-variant-3"></a>
 
-### No. 206: Pet supplies — Design-Led Cat Carrier Triptych: AMAZON FEATURE DETAIL
+### No. 211: Pet supplies — Design-Led Cat Carrier Triptych: AMAZON FEATURE DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -15494,7 +15879,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0008-variant-1"></a>
 
-### No. 207: Kitchen appliances — Espresso Machine Commerce Triptych: AMAZON LISTING HERO
+### No. 212: Kitchen appliances — Espresso Machine Commerce Triptych: AMAZON LISTING HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -15562,7 +15947,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0008-variant-2"></a>
 
-### No. 208: Kitchen appliances — Espresso Machine Commerce Triptych: SHOPIFY MORNING LIFESTYLE
+### No. 213: Kitchen appliances — Espresso Machine Commerce Triptych: SHOPIFY MORNING LIFESTYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -15630,7 +16015,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0008-variant-3"></a>
 
-### No. 209: Kitchen appliances — Espresso Machine Commerce Triptych: XIAOHONGSHU COFFEE RITUAL
+### No. 214: Kitchen appliances — Espresso Machine Commerce Triptych: XIAOHONGSHU COFFEE RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -15698,7 +16083,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0007-variant-1"></a>
 
-### No. 210: Footwear — Platform-Native Trail Shoe Triptych: AMAZON FASHION CATALOG
+### No. 215: Footwear — Platform-Native Trail Shoe Triptych: AMAZON FASHION CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -15766,7 +16151,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0007-variant-2"></a>
 
-### No. 211: Footwear — Platform-Native Trail Shoe Triptych: TIKTOK SHOP ACTION
+### No. 216: Footwear — Platform-Native Trail Shoe Triptych: TIKTOK SHOP ACTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -15834,7 +16219,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0007-variant-3"></a>
 
-### No. 212: Footwear — Platform-Native Trail Shoe Triptych: PINTEREST MATERIAL EDITORIAL
+### No. 217: Footwear — Platform-Native Trail Shoe Triptych: PINTEREST MATERIAL EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -15902,7 +16287,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0006-variant-1"></a>
 
-### No. 213: Jewelry — Museum-Grade Emerald Ring Triptych: TMALL LUXURY LAUNCH
+### No. 218: Jewelry — Museum-Grade Emerald Ring Triptych: TMALL LUXURY LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -15970,7 +16355,7 @@ Quality and safety constraints: pristine clean jewelry surfaces; no smudges or f
 
 <a id="prompt-ec-0006-variant-2"></a>
 
-### No. 214: Jewelry — Museum-Grade Emerald Ring Triptych: SHOPIFY ATELIER DETAIL
+### No. 219: Jewelry — Museum-Grade Emerald Ring Triptych: SHOPIFY ATELIER DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -16038,7 +16423,7 @@ Quality and safety constraints: pristine clean jewelry surfaces; no smudges or f
 
 <a id="prompt-ec-0006-variant-3"></a>
 
-### No. 215: Jewelry — Museum-Grade Emerald Ring Triptych: EDITORIAL WATER CAUSTIC
+### No. 220: Jewelry — Museum-Grade Emerald Ring Triptych: EDITORIAL WATER CAUSTIC
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -16106,7 +16491,7 @@ Quality and safety constraints: pristine clean jewelry surfaces; no smudges or f
 
 <a id="prompt-ec-0005-variant-1"></a>
 
-### No. 216: Home and furniture — Architectural Modular Sofa Triptych: WAYFAIR CONVERSION ROOM
+### No. 221: Home and furniture — Architectural Modular Sofa Triptych: WAYFAIR CONVERSION ROOM
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -16174,7 +16559,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0005-variant-2"></a>
 
-### No. 217: Home and furniture — Architectural Modular Sofa Triptych: PINTEREST ARCHITECTURAL EDITORIAL
+### No. 222: Home and furniture — Architectural Modular Sofa Triptych: PINTEREST ARCHITECTURAL EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -16242,7 +16627,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0005-variant-3"></a>
 
-### No. 218: Home and furniture — Architectural Modular Sofa Triptych: SHOPIFY MATERIAL STORY
+### No. 223: Home and furniture — Architectural Modular Sofa Triptych: SHOPIFY MATERIAL STORY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -16318,7 +16703,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0004-variant-1"></a>
 
-### No. 219: Food and beverage — Appetite-Led Rigatoni Delivery Triptych: DELIVERY APP THUMB-STOPPER
+### No. 224: Food and beverage — Appetite-Led Rigatoni Delivery Triptych: DELIVERY APP THUMB-STOPPER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
 
@@ -16386,7 +16771,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0004-variant-2"></a>
 
-### No. 220: Food and beverage — Appetite-Led Rigatoni Delivery Triptych: DELIVEROO EDITORIAL TABLE
+### No. 225: Food and beverage — Appetite-Led Rigatoni Delivery Triptych: DELIVEROO EDITORIAL TABLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Deliveroo](https://img.shields.io/badge/Platform-Deliveroo-6857ff)
 
@@ -16454,7 +16839,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0004-variant-3"></a>
 
-### No. 221: Food and beverage — Appetite-Led Rigatoni Delivery Triptych: MEITUAN SOCIAL PROMO
+### No. 226: Food and beverage — Appetite-Led Rigatoni Delivery Triptych: MEITUAN SOCIAL PROMO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Meituan](https://img.shields.io/badge/Platform-Meituan-6857ff)
 
@@ -16526,7 +16911,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0003-variant-1"></a>
 
-### No. 222: Consumer electronics — Marketplace Smartphone Conversion Triptych: AMAZON-STYLE PRODUCT-ONLY HERO
+### No. 227: Consumer electronics — Marketplace Smartphone Conversion Triptych: AMAZON-STYLE PRODUCT-ONLY HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -16594,7 +16979,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0003-variant-2"></a>
 
-### No. 223: Consumer electronics — Marketplace Smartphone Conversion Triptych: AMAZON A+ CAMERA ENGINEERING
+### No. 228: Consumer electronics — Marketplace Smartphone Conversion Triptych: AMAZON A+ CAMERA ENGINEERING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon +1](https://img.shields.io/badge/Platform-Amazon_%2B1-6857ff)
 
@@ -16662,7 +17047,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0003-variant-3"></a>
 
-### No. 224: Consumer electronics — Marketplace Smartphone Conversion Triptych: JD/TMALL WATER-RESISTANCE HERO
+### No. 229: Consumer electronics — Marketplace Smartphone Conversion Triptych: JD/TMALL WATER-RESISTANCE HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-JD +1](https://img.shields.io/badge/Platform-JD_%2B1-6857ff)
 
@@ -16730,7 +17115,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0002-variant-1"></a>
 
-### No. 225: Fashion — Social-Native Technical Jacket Triptych: TIKTOK STREET ENERGY
+### No. 230: Fashion — Social-Native Technical Jacket Triptych: TIKTOK STREET ENERGY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -16798,7 +17183,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0002-variant-2"></a>
 
-### No. 226: Fashion — Social-Native Technical Jacket Triptych: DROP CULTURE CLOSE-UP
+### No. 231: Fashion — Social-Native Technical Jacket Triptych: DROP CULTURE CLOSE-UP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -16866,7 +17251,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0002-variant-3"></a>
 
-### No. 227: Fashion — Social-Native Technical Jacket Triptych: SHOPIFY EDITORIAL
+### No. 232: Fashion — Social-Native Technical Jacket Triptych: SHOPIFY EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -16936,7 +17321,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0001-variant-1"></a>
 
-### No. 228: Beauty and skincare — Platform-Native Serum Art Direction Triptych: WATER SCULPTURE
+### No. 233: Beauty and skincare — Platform-Native Serum Art Direction Triptych: WATER SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -17004,7 +17389,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0001-variant-2"></a>
 
-### No. 229: Beauty and skincare — Platform-Native Serum Art Direction Triptych: BOTANICAL LAB
+### No. 234: Beauty and skincare — Platform-Native Serum Art Direction Triptych: BOTANICAL LAB
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall](https://img.shields.io/badge/Platform-Tmall-6857ff)
 
@@ -17072,7 +17457,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0001-variant-3"></a>
 
-### No. 230: Beauty and skincare — Platform-Native Serum Art Direction Triptych: NIGHT REPAIR
+### No. 235: Beauty and skincare — Platform-Native Serum Art Direction Triptych: NIGHT REPAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -17187,4 +17572,4 @@ Repository-authored content is licensed under [CC BY 4.0](LICENSE). Individual e
 
 **[🚀 Thử trên PixPix](https://www.pixpix.com/)** • **[Submit a New Prompt](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ Star this repo](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
 
-This README is automatically generated. Last updated: 2026-07-23T00:00:00.000Z
+This README is automatically generated. Last updated: 2026-07-27T00:00:00.000Z

@@ -40,7 +40,7 @@
 - **使用情境**
   - [品牌首图](#usecases-branded-hero) · [生活方式场景](#usecases-lifestyle-scene) · [平台主图](#usecases-main-image) · [社交电商广告](#usecases-social-ad) · [模特上身](#usecases-on-model) · [功能卖点图](#usecases-feature-callout) · [目录商品图](#usecases-catalog-image) · [细节与微距](#usecases-detail-macro)
 - **電商平台**
-  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [小红书](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [天猫奢品](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [天猫](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Best Buy](#platforms-best-buy) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [迪卡侬](#platforms-decathlon) · [户外零售](#platforms-outdoor-retail) · [Chewy](#platforms-chewy) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [eBay](#platforms-ebay) · [京东](#platforms-jd) · [美团](#platforms-meituan) · [Shopee](#platforms-shopee) · [Uber Eats](#platforms-uber-eats)
+  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [小红书](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [天猫奢品](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [天猫](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [迪卡侬](#platforms-decathlon) · [户外零售](#platforms-outdoor-retail) · [Chewy](#platforms-chewy) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [eBay](#platforms-ebay) · [京东](#platforms-jd) · [美团](#platforms-meituan) · [Shopee](#platforms-shopee) · [Uber Eats](#platforms-uber-eats)
 
 ---
 
@@ -82,13 +82,13 @@ This repository collects reproducible e-commerce image prompts with structured m
 
 | 指標 | 數量 |
 |---|---:|
-| 提示詞總數 | **230** |
-| 商品系列 | **57** |
+| 提示詞總數 | **235** |
+| 商品系列 | **58** |
 | ⭐ 精選提示詞 | **6** |
-| 生成預覽圖 | **230** |
+| 生成預覽圖 | **235** |
 | 商品產業 | **22** |
 | Platforms | **29** |
-| Last updated | **2026-07-23** |
+| Last updated | **2026-07-27** |
 
 ---
 
@@ -554,13 +554,13 @@ Avoid: No child, extra scarf, wind-obscured face, distorted fingers, branded dre
 
 > 按發布日期由新到舊排列。
 
-<a id="categories-garden-and-planters"></a>
+<a id="categories-consumer-electronics"></a>
 
 <a id="usecases-main-image"></a>
 
 <a id="platforms-amazon"></a>
 
-<a id="platforms-etsy"></a>
+<a id="platforms-best-buy"></a>
 
 <a id="platforms-shopify"></a>
 
@@ -568,9 +568,396 @@ Avoid: No child, extra scarf, wind-obscured face, distorted fingers, branded dre
 
 <a id="platforms-pinterest"></a>
 
+<a id="prompt-ec-0058-amazon-instant-camera-main"></a>
+
+### No. 1: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: AMAZON INSTANT CAMERA MAIN
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
+
+#### 說明
+
+让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
+
+**平台主图 · Amazon · 4:5**
+
+#### 提示詞
+
+```text
+Use case: product-mockup.
+Asset type: main image for amazon.
+Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Place the camera at a slight three-quarter angle on seamless pure #FFFFFF, with the strap resting in one neat loose curve beside the right edge.
+Composition/framing: Center the complete camera at about 76% frame fill; show the full body, lens, viewfinder, shutter button, print slot, strap attachment, and a restrained contact shadow.
+Lighting/mood: Broad high-key electronics softboxes, clean ivory color, controlled silver and optical-glass highlights, and neutral white balance.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
+Avoid: No instant print, packaging, hand, prop, reflection pool, colored backdrop, cropped strap, extra button, or tilted horizon. No brand, text, logo, fake display, extra camera, extra lens, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped geometry, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成預覽圖
+
+##### 圖片 1
+
+![Ivory and coral instant camera on pure white](assets/prompts/electronics-ivory-coral-instant-camera/preview-1.png)
+
+#### 詳細資料
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **來源:** 本倉庫原創內容
+- **發布日期:** 2026-07-27
+- **語言:** en
+- **適用平台:** Amazon
+- **授權:** CC-BY-4.0
+
+<details>
+<summary><strong>生產參數、商品保真項與溯源資訊</strong></summary>
+
+| 生成模式 | 商品產業 | 使用情境 | 寬高比 |
+|---|---|---|---|
+| `text-to-image` | 消费电子 | 平台主图 | 4:5 |
+
+- **視覺風格:** 明亮活泼, 编辑大片, 社交原生
+- **背景類型:** 纯白背景
+- **素材用途:** 平台主图
+- **輸入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **商品保真項:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **負面約束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**來源與版權**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **平台規則狀態:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 立即體驗 →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-detail-macro"></a>
+
+<a id="prompt-ec-0058-best-buy-lens-detail"></a>
+
+### No. 2: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: BEST BUY LENS DETAIL
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
+
+#### 說明
+
+让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
+
+**细节与微距 · Best Buy · 4:5**
+
+#### 提示詞
+
+```text
+Use case: product-mockup.
+Asset type: secondary image for best buy.
+Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Stand the camera on a dark midnight-blue studio plinth with a cobalt-to-charcoal gradient and no other object.
+Composition/framing: Use a close low three-quarter electronics portrait while keeping the complete camera and strap attachment visible; make the lens, silver ring, viewfinder glass, coral texture, and front slot the visual hierarchy.
+Lighting/mood: Precise cobalt rim light, one soft coral reflection, crisp controlled specular highlights, rich shadow detail, and premium electronics merchandising.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep the image photographic and product-led; show no technical claim, interface, annotation, or unverified feature.
+Avoid: No text callout, fake screen, exploded view, glowing lens, second camera, loose component, print, hand, colored button change, or cropped body. No brand, text, logo, extra lens, changed viewfinder position, missing strap, duplicate strap, impossible reflection, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成預覽圖
+
+##### 圖片 1
+
+![Instant camera lens and coral leatherette in a dark electronics studio](assets/prompts/electronics-ivory-coral-instant-camera/preview-2.png)
+
+#### 詳細資料
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **來源:** 本倉庫原創內容
+- **發布日期:** 2026-07-27
+- **語言:** en
+- **適用平台:** Best Buy
+- **授權:** CC-BY-4.0
+
+<details>
+<summary><strong>生產參數、商品保真項與溯源資訊</strong></summary>
+
+| 生成模式 | 商品產業 | 使用情境 | 寬高比 |
+|---|---|---|---|
+| `text-to-image` | 消费电子 | 细节与微距 | 4:5 |
+
+- **視覺風格:** 明亮活泼, 编辑大片, 社交原生
+- **背景類型:** 暗调影棚
+- **素材用途:** 商品副图
+- **輸入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **商品保真項:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **負面約束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**來源與版權**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **平台規則狀態:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 立即體驗 →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-branded-hero"></a>
+
+<a id="prompt-ec-0058-shopify-riviera-travel-hero"></a>
+
+### No. 3: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: SHOPIFY RIVIERA TRAVEL HERO
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
+
+#### 說明
+
+让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
+
+**品牌首图 · Shopify · 5:8**
+
+#### 提示詞
+
+```text
+Use case: product-mockup.
+Asset type: branded hero for shopify.
+Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Rest the camera on a sun-warmed pale travertine ledge above a turquoise Mediterranean cove, beside one folded coral linen ribbon and one small natural seashell.
+Composition/framing: Build a vertical editorial hero with the complete camera in sharp focus in the lower-middle frame, the strap falling naturally along the stone, and clean sea-and-sky negative space above.
+Lighting/mood: Bright late-morning coastal sun, crisp graphic shadows, turquoise bounce, coral warmth, and polished travel-editorial energy.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, porous travertine, linen, shell, sea, and skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep the product dominant and complete, with an original fictional design and no implied travel or durability claim.
+Avoid: No person, hand, drink, sunglasses, second shell, instant print, readable signage, boat logo, extra camera, lens cap, open compartment, or strap knot. No brand, text, logo, changed color, missing strap, duplicate strap, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成預覽圖
+
+##### 圖片 1
+
+![Ivory and coral instant camera on a Mediterranean travertine ledge](assets/prompts/electronics-ivory-coral-instant-camera/preview-3.png)
+
+#### 詳細資料
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **來源:** 本倉庫原創內容
+- **發布日期:** 2026-07-27
+- **語言:** en
+- **適用平台:** Shopify
+- **授權:** CC-BY-4.0
+
+<details>
+<summary><strong>生產參數、商品保真項與溯源資訊</strong></summary>
+
+| 生成模式 | 商品產業 | 使用情境 | 寬高比 |
+|---|---|---|---|
+| `text-to-image` | 消费电子 | 品牌首图 | 5:8 |
+
+- **視覺風格:** 明亮活泼, 编辑大片, 社交原生
+- **背景類型:** 户外实景
+- **素材用途:** 品牌首图
+- **輸入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **商品保真項:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **負面約束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**來源與版權**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **平台規則狀態:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 立即體驗 →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-on-model"></a>
+
+<a id="prompt-ec-0058-tiktok-adult-street-creator"></a>
+
+### No. 4: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: TIKTOK SHOP ADULT STREET CREATOR
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
+
+#### 說明
+
+让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
+
+**模特上身 · TikTok Shop · 5:8**
+
+#### 提示詞
+
+```text
+Use case: photorealistic-natural.
+Asset type: social creative for tiktok shop.
+Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera in safe adult use.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: A stylish adult creator stands safely on a wide pedestrian plaza at blue hour, holding the camera at chest height while looking through the upper-right viewfinder; the cream strap is secured around the right wrist.
+Composition/framing: Use a dynamic close vertical creator frame showing the adult from shoulders to waist, both complete hands, natural grip, unobstructed lens and coral panel, and soft city lights behind.
+Lighting/mood: Direct on-camera flash mixed with cobalt evening ambience, lively coral accents, authentic skin texture, and confident social-native energy.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, fabric, pavement, and natural adult skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Show only one adult, exactly two anatomically correct hands, a safe stationary pose away from traffic, fingers clear of the lens and print slot, and no fake social interface.
+Avoid: No child, roadway, moving vehicle, extra finger, missing finger, face distortion, unsafe grip, second camera, instant print, fake UI, engagement icons, text, brand, logo, changed product color, missing strap, floating strap, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成預覽圖
+
+##### 圖片 1
+
+![Adult street creator safely using an ivory and coral instant camera](assets/prompts/electronics-ivory-coral-instant-camera/preview-4.png)
+
+#### 詳細資料
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **來源:** 本倉庫原創內容
+- **發布日期:** 2026-07-27
+- **語言:** en
+- **適用平台:** TikTok Shop
+- **授權:** CC-BY-4.0
+
+<details>
+<summary><strong>生產參數、商品保真項與溯源資訊</strong></summary>
+
+| 生成模式 | 商品產業 | 使用情境 | 寬高比 |
+|---|---|---|---|
+| `text-to-image` | 消费电子 | 模特上身 | 5:8 |
+
+- **視覺風格:** 明亮活泼, 编辑大片, 社交原生
+- **背景類型:** 生活方式实景
+- **素材用途:** 社交创意
+- **輸入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **商品保真項:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **負面約束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**來源與版權**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **平台規則狀態:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 立即體驗 →](https://www.pixpix.com/)**
+
+---
+
+<a id="usecases-lifestyle-scene"></a>
+
+<a id="prompt-ec-0058-pinterest-scrapbook-flatlay"></a>
+
+### No. 5: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: PINTEREST SCRAPBOOK FLAT LAY
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+
+#### 說明
+
+让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
+
+**生活方式场景 · Pinterest · 4:5**
+
+#### 提示詞
+
+```text
+Use case: product-mockup.
+Asset type: social creative for pinterest.
+Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
+Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
+Scene/backdrop: Arrange the camera on a pale birch tabletop beside exactly two blank white instant-photo cards, one loose coral linen ribbon, one small natural seashell, and three tiny dried blue flowers.
+Composition/framing: Use an organized overhead editorial flat lay with the complete camera as the largest object, its strap forming one graceful curve, the two blank cards offset below, and balanced negative space.
+Lighting/mood: Hard diagonal window sunlight, graphic plant-free shadows, warm birch bounce, vivid coral and powder-blue accents, and tactile saved-memory storytelling.
+Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, uncoated paper, birch grain, linen, shell, and dried petals with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
+Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
+Constraints: Keep both instant-photo cards completely blank and use only the listed prop counts; maintain an original fictional, unbranded product design.
+Avoid: No handwriting, printed photo, scrapbook text, sticker, tape, pen, hand, extra flower, second shell, second camera, cropped strap, fake brand, logo, watermark, changed product color, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成預覽圖
+
+##### 圖片 1
+
+![Instant camera with blank photo cards in a bright scrapbook flat lay](assets/prompts/electronics-ivory-coral-instant-camera/preview-5.png)
+
+#### 詳細資料
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **來源:** 本倉庫原創內容
+- **發布日期:** 2026-07-27
+- **語言:** en
+- **適用平台:** Pinterest
+- **授權:** CC-BY-4.0
+
+<details>
+<summary><strong>生產參數、商品保真項與溯源資訊</strong></summary>
+
+| 生成模式 | 商品產業 | 使用情境 | 寬高比 |
+|---|---|---|---|
+| `text-to-image` | 消费电子 | 生活方式场景 | 4:5 |
+
+- **視覺風格:** 明亮活泼, 编辑大片, 社交原生
+- **背景類型:** 天然材质
+- **素材用途:** 社交创意
+- **輸入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **商品保真項:**
+  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
+  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
+- **負面約束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+
+**來源與版權**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
+- [visual-research](https://github.com/motiful/product-shots)
+- **平台規則狀態:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+
+</details>
+
+**[🚀 立即體驗 →](https://www.pixpix.com/)**
+
+---
+
+<a id="categories-garden-and-planters"></a>
+
+<a id="platforms-etsy"></a>
+
 <a id="prompt-ec-0057-amazon-garden-shears-main"></a>
 
-### No. 1: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: AMAZON GARDEN SHEARS MAIN
+### No. 6: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: AMAZON GARDEN SHEARS MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -643,11 +1030,9 @@ Avoid: No branch, glove, packaging, oil, extra tool, open blade, hand, or croppe
 
 ---
 
-<a id="usecases-lifestyle-scene"></a>
-
 <a id="prompt-ec-0057-etsy-blacksmith-bench"></a>
 
-### No. 2: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: ETSY BLACKSMITH BENCH
+### No. 7: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: ETSY BLACKSMITH BENCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -720,11 +1105,9 @@ Avoid: No active flame touching tool, person, text, extra shears, loose blade, r
 
 ---
 
-<a id="usecases-detail-macro"></a>
-
 <a id="prompt-ec-0057-shopify-rose-garden-detail"></a>
 
-### No. 3: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: SHOPIFY ROSE GARDEN DETAIL
+### No. 8: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: SHOPIFY ROSE GARDEN DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -797,11 +1180,9 @@ Avoid: No human hand, blood, thorn touching handle, extra tool, open blade beyon
 
 ---
 
-<a id="usecases-on-model"></a>
-
 <a id="prompt-ec-0057-tiktok-adult-gardener"></a>
 
-### No. 4: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: TIKTOK SHOP ADULT GARDENER
+### No. 9: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: TIKTOK SHOP ADULT GARDENER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -876,7 +1257,7 @@ Avoid: No child, bare fingers near blade, extra fingers, severed thick branch, l
 
 <a id="prompt-ec-0057-pinterest-tool-flatlay"></a>
 
-### No. 5: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: PINTEREST TOOL FLAT LAY
+### No. 10: 园艺与花器 — 黑化钢园艺修枝剪多平台套图: PINTEREST TOOL FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -957,7 +1338,7 @@ Avoid: No text tag, extra tool, soil covering blade, gloves, flowers, duplicate 
 
 <a id="prompt-ec-0056-amazon-cooler-clean-main"></a>
 
-### No. 6: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: AMAZON COOLER CLEAN MAIN
+### No. 11: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: AMAZON COOLER CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -1034,7 +1415,7 @@ Avoid: No ice, food, hand, packaging, open lid, extra accessory, or cropped foot
 
 <a id="prompt-ec-0056-outdoor-retail-ice-detail"></a>
 
-### No. 7: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: OUTDOOR RETAIL ICE DETAIL
+### No. 12: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: OUTDOOR RETAIL ICE DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-户外零售](https://img.shields.io/badge/Platform-%E6%88%B7%E5%A4%96%E9%9B%B6%E5%94%AE-6857ff)
 
@@ -1107,11 +1488,9 @@ Avoid: No brand, alcohol, loose food, extra cooler, detached lid, more than thre
 
 ---
 
-<a id="usecases-branded-hero"></a>
-
 <a id="prompt-ec-0056-shopify-rocky-shore"></a>
 
-### No. 8: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: SHOPIFY ROCKY SHORE
+### No. 13: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: SHOPIFY ROCKY SHORE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -1186,7 +1565,7 @@ Avoid: No person, waves touching cooler, fish, boat, extra gear, text, open lid,
 
 <a id="prompt-ec-0056-instagram-adult-camp"></a>
 
-### No. 9: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: INSTAGRAM ADULT CAMP
+### No. 14: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: INSTAGRAM ADULT CAMP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -1261,7 +1640,7 @@ Avoid: No child, alcohol, logo clothing, extra cooler, campfire near product, di
 
 <a id="prompt-ec-0056-pinterest-tailgate-color"></a>
 
-### No. 10: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: PINTEREST TAILGATE COLOR
+### No. 15: 户外装备 — 海军蓝珊瑚扣户外保温箱多平台套图: PINTEREST TAILGATE COLOR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -1338,7 +1717,7 @@ Avoid: No vehicle logo, license plate, alcohol, extra cooler, food, text, open l
 
 <a id="prompt-ec-0055-amazon-stroller-clean-main"></a>
 
-### No. 11: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: AMAZON STROLLER CLEAN MAIN
+### No. 16: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: AMAZON STROLLER CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -1413,7 +1792,7 @@ Avoid: No baby, parent, bag, blanket, packaging, extra wheel, folded frame, or c
 
 <a id="prompt-ec-0055-shopify-curved-arcade"></a>
 
-### No. 12: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: SHOPIFY CURVED ARCADE
+### No. 17: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: SHOPIFY CURVED ARCADE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -1488,7 +1867,7 @@ Avoid: No person, baby, stairs, bag, plants, text, extra stroller, or wheel clip
 
 <a id="prompt-ec-0055-instagram-adult-parent-walk"></a>
 
-### No. 13: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: INSTAGRAM ADULT PARENT WALK
+### No. 18: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: INSTAGRAM ADULT PARENT WALK
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -1563,7 +1942,7 @@ Avoid: No visible child face, extra stroller, phone use, stairs, traffic, distor
 
 <a id="prompt-ec-0055-tiktok-safe-fold-demo"></a>
 
-### No. 14: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: TIKTOK SHOP SAFE FOLD DEMO
+### No. 19: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: TIKTOK SHOP SAFE FOLD DEMO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -1638,7 +2017,7 @@ Avoid: No child, extra fingers, unsafe pinch, detached parts, floating arrows, l
 
 <a id="prompt-ec-0055-pinterest-park-still"></a>
 
-### No. 15: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: PINTEREST PARK STILL
+### No. 20: 玩具与儿童用品 — 燕麦色模块化婴儿车多平台套图: PINTEREST PARK STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -1717,7 +2096,7 @@ Avoid: No child, parent, picnic props, extra stroller, flowers in basket, text, 
 
 <a id="prompt-ec-0054-wayfair-vase-clean-main"></a>
 
-### No. 16: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: WAYFAIR VASE CLEAN MAIN
+### No. 21: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: WAYFAIR VASE CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -1792,7 +2171,7 @@ Avoid: No flower, water, hand, packaging, second vase, harsh clipping, or hidden
 
 <a id="prompt-ec-0054-shopify-architectural-sunset"></a>
 
-### No. 17: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: SHOPIFY ARCHITECTURAL SUNSET
+### No. 22: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: SHOPIFY ARCHITECTURAL SUNSET
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精選](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%81%B8-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -1867,7 +2246,7 @@ Avoid: No flowers, person, second vase, wall art, text, clutter, or sun flare ob
 
 <a id="prompt-ec-0054-pinterest-cobalt-apricot-room"></a>
 
-### No. 18: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: PINTEREST COBALT APRICOT ROOM
+### No. 23: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: PINTEREST COBALT APRICOT ROOM
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -1942,7 +2321,7 @@ Avoid: No flowers, books, extra vase, text, clutter, chair overlapping vase, or 
 
 <a id="prompt-ec-0054-instagram-adult-florist"></a>
 
-### No. 19: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: INSTAGRAM ADULT FLORIST
+### No. 24: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: INSTAGRAM ADULT FLORIST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -2017,7 +2396,7 @@ Avoid: No child, extra fingers, extra vase, water spill, logo apron, flowers hid
 
 <a id="prompt-ec-0054-etsy-glassmaker-bench"></a>
 
-### No. 20: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: ETSY GLASSMAKER BENCH
+### No. 25: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: ETSY GLASSMAKER BENCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -2098,7 +2477,7 @@ Avoid: No active molten glass, person, fire touching vase, written tools, extra 
 
 <a id="prompt-ec-0053-amazon-grocery-can-trio"></a>
 
-### No. 21: 食品与饮料 — 柑橘植物气泡水多平台套图: AMAZON GROCERY CAN TRIO
+### No. 26: 食品与饮料 — 柑橘植物气泡水多平台套图: AMAZON GROCERY CAN TRIO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -2173,7 +2552,7 @@ Avoid: No fruit, ice, water, hand, packaging, extra can, open tab, or cropped ba
 
 <a id="prompt-ec-0053-shopify-citrus-splash"></a>
 
-### No. 22: 食品与饮料 — 柑橘植物气泡水多平台套图: SHOPIFY CITRUS SPLASH
+### No. 27: 食品与饮料 — 柑橘植物气泡水多平台套图: SHOPIFY CITRUS SPLASH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -2248,7 +2627,7 @@ Avoid: No fruit slice covering panel, extra can, colored liquid, straw, floating
 
 <a id="prompt-ec-0053-tiktok-adult-beach-cooler"></a>
 
-### No. 23: 食品与饮料 — 柑橘植物气泡水多平台套图: TIKTOK SHOP BEACH COOLER
+### No. 28: 食品与饮料 — 柑橘植物气泡水多平台套图: TIKTOK SHOP BEACH COOLER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -2323,7 +2702,7 @@ Avoid: No child, alcohol, drinking action, logo swimwear, extra can, distorted f
 
 <a id="prompt-ec-0053-xiaohongshu-citrus-picnic"></a>
 
-### No. 24: 食品与饮料 — 柑橘植物气泡水多平台套图: XIAOHONGSHU CITRUS PICNIC
+### No. 29: 食品与饮料 — 柑橘植物气泡水多平台套图: XIAOHONGSHU CITRUS PICNIC
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -2400,7 +2779,7 @@ Avoid: No person, readable napkin, extra beverage, straw, snack branding, extra 
 
 <a id="prompt-ec-0053-pinterest-gradient-packaging"></a>
 
-### No. 25: 食品与饮料 — 柑橘植物气泡水多平台套图: PINTEREST GRADIENT PACKAGING
+### No. 30: 食品与饮料 — 柑橘植物气泡水多平台套图: PINTEREST GRADIENT PACKAGING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -2475,7 +2854,7 @@ Avoid: No fruit, people, water, text, extra can, floating product, duplicate col
 
 <a id="prompt-ec-0052-amazon-grocery-box-main"></a>
 
-### No. 26: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: AMAZON GROCERY BOX MAIN
+### No. 31: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: AMAZON GROCERY BOX MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -2550,7 +2929,7 @@ Avoid: No hand, ribbon, loose chocolate, crumbs, packaging sleeve, extra lid, or
 
 <a id="prompt-ec-0052-shopify-dark-reveal"></a>
 
-### No. 27: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: SHOPIFY DARK REVEAL
+### No. 32: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: SHOPIFY DARK REVEAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -2625,7 +3004,7 @@ Avoid: No smoke, gold text, extra chocolate, floating lid, fruit, flowers, or me
 
 <a id="prompt-ec-0052-instagram-adult-gift"></a>
 
-### No. 28: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: INSTAGRAM ADULT GIFT
+### No. 33: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: INSTAGRAM ADULT GIFT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -2700,7 +3079,7 @@ Avoid: No child, extra box, ribbon, logo clothing, distorted fingers, readable c
 
 <a id="prompt-ec-0052-tiktok-chocolatier-finish"></a>
 
-### No. 29: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: TIKTOK SHOP CHOCOLATIER FINISH
+### No. 34: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: TIKTOK SHOP CHOCOLATIER FINISH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -2775,7 +3154,7 @@ Avoid: No child, bare hand touching food, extra fingers, more than twelve pieces
 
 <a id="prompt-ec-0052-pinterest-cobalt-cocoa"></a>
 
-### No. 30: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: PINTEREST COBALT COCOA
+### No. 35: 食品与饮料 — 午夜蓝植物纹夹心巧克力礼盒多平台套图: PINTEREST COBALT COCOA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -2850,7 +3229,7 @@ Avoid: No loose chocolate, fruit, flowers, text, extra box, cropped grid, or sca
 
 <a id="prompt-ec-0051-amazon-grocery-bottle-main"></a>
 
-### No. 31: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: AMAZON GROCERY BOTTLE MAIN
+### No. 36: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: AMAZON GROCERY BOTTLE MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -2925,7 +3304,7 @@ Avoid: No olives, dish, hand, packaging, extra stopper, reflection, or label tex
 
 <a id="prompt-ec-0051-shopify-orchard-stone"></a>
 
-### No. 32: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: SHOPIFY ORCHARD STONE
+### No. 37: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: SHOPIFY ORCHARD STONE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -3000,7 +3379,7 @@ Avoid: No person, basket, text, second bottle, branch touching bottle, floating 
 
 <a id="prompt-ec-0051-pinterest-sunlit-table"></a>
 
-### No. 33: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: PINTEREST SUNLIT TABLE
+### No. 38: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: PINTEREST SUNLIT TABLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精選](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%81%B8-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -3075,7 +3454,7 @@ Avoid: No people, second bottle, wine, readable menu, excessive food, flowers, o
 
 <a id="prompt-ec-0051-instagram-adult-chef-drizzle"></a>
 
-### No. 34: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: INSTAGRAM CHEF DRIZZLE
+### No. 39: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: INSTAGRAM CHEF DRIZZLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -3150,7 +3529,7 @@ Avoid: No child, extra fingers, logo apron, excessive pour, hot flame, second bo
 
 <a id="prompt-ec-0051-etsy-harvest-maker"></a>
 
-### No. 35: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: ETSY HARVEST MAKER
+### No. 40: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: ETSY HARVEST MAKER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -3229,7 +3608,7 @@ Avoid: No person, handwritten tag, extra bottle, pottery tools, logo stamp, exce
 
 <a id="prompt-ec-0050-amazon-home-mixer-main"></a>
 
-### No. 36: 厨房电器 — 奶油黄抬头式厨师机多平台套图: AMAZON HOME MIXER MAIN
+### No. 41: 厨房电器 — 奶油黄抬头式厨师机多平台套图: AMAZON HOME MIXER MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -3304,7 +3683,7 @@ Avoid: No ingredients, cord, packaging, extra attachment, hand, countertop, or o
 
 <a id="prompt-ec-0050-shopify-travertine-kitchen"></a>
 
-### No. 37: 厨房电器 — 奶油黄抬头式厨师机多平台套图: SHOPIFY TRAVERTINE KITCHEN
+### No. 42: 厨房电器 — 奶油黄抬头式厨师机多平台套图: SHOPIFY TRAVERTINE KITCHEN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -3379,7 +3758,7 @@ Avoid: No person, clutter, text, extra appliance, food inside mixer, flowers, or
 
 <a id="prompt-ec-0050-tiktok-adult-baker"></a>
 
-### No. 38: 厨房电器 — 奶油黄抬头式厨师机多平台套图: TIKTOK SHOP ADULT BAKER
+### No. 43: 厨房电器 — 奶油黄抬头式厨师机多平台套图: TIKTOK SHOP ADULT BAKER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -3454,7 +3833,7 @@ Avoid: No child, moving whisk, hand inside bowl, extra fingers, logo apron, text
 
 <a id="prompt-ec-0050-xiaohongshu-strawberry-bake"></a>
 
-### No. 39: 厨房电器 — 奶油黄抬头式厨师机多平台套图: XIAOHONGSHU STRAWBERRY BAKE
+### No. 44: 厨房电器 — 奶油黄抬头式厨师机多平台套图: XIAOHONGSHU STRAWBERRY BAKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -3529,7 +3908,7 @@ Avoid: No readable recipe, human hand, extra mixer, splashing cream, unsafe open
 
 <a id="prompt-ec-0050-pinterest-cobalt-sun"></a>
 
-### No. 40: 厨房电器 — 奶油黄抬头式厨师机多平台套图: PINTEREST COBALT SUN
+### No. 45: 厨房电器 — 奶油黄抬头式厨师机多平台套图: PINTEREST COBALT SUN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -3610,7 +3989,7 @@ Avoid: No food, person, text, extra attachment, levitation, floral prop, or crop
 
 <a id="prompt-ec-0049-amazon-sports-racket-main"></a>
 
-### No. 41: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: AMAZON SPORTS RACKET MAIN
+### No. 46: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: AMAZON SPORTS RACKET MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -3685,7 +4064,7 @@ Avoid: No ball, hand, case, packaging, court, second racket, or cropped cord. No
 
 <a id="prompt-ec-0049-decathlon-carbon-detail"></a>
 
-### No. 42: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: DECATHLON CARBON DETAIL
+### No. 47: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: DECATHLON CARBON DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-迪卡侬](https://img.shields.io/badge/Platform-%E8%BF%AA%E5%8D%A1%E4%BE%AC-6857ff)
 
@@ -3760,7 +4139,7 @@ Avoid: No text, arrows, cutaway, exploded face, extra ball, extra racket, or flo
 
 <a id="prompt-ec-0049-tiktok-adult-court-action"></a>
 
-### No. 43: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: TIKTOK SHOP COURT ACTION
+### No. 48: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: TIKTOK SHOP COURT ACTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -3835,7 +4214,7 @@ Avoid: No child, extra player, multiple balls, distorted arm, unsafe wrist, logo
 
 <a id="prompt-ec-0049-instagram-flash-tunnel"></a>
 
-### No. 44: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: INSTAGRAM FLASH TUNNEL
+### No. 49: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: INSTAGRAM FLASH TUNNEL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -3910,7 +4289,7 @@ Avoid: No child, extra racket, distorted fingers, brand clothing, text signage, 
 
 <a id="prompt-ec-0049-pinterest-terrazzo-still"></a>
 
-### No. 45: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: PINTEREST TERRAZZO STILL
+### No. 50: 健身与健康生活 — 梅子紫碳纤维板式网球拍多平台套图: PINTEREST TERRAZZO STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -3987,7 +4366,7 @@ Avoid: No person, extra ball, text, floating racket, second racket, or prop cove
 
 <a id="prompt-ec-0048-amazon-sports-bike-side"></a>
 
-### No. 46: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: AMAZON SPORTS BIKE SIDE
+### No. 51: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: AMAZON SPORTS BIKE SIDE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -4062,7 +4441,7 @@ Avoid: No rider, helmet, bottle, rack, bag, mud, visible stand, turned front whe
 
 <a id="prompt-ec-0048-decathlon-technical-angle"></a>
 
-### No. 47: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: DECATHLON TECHNICAL ANGLE
+### No. 52: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: DECATHLON TECHNICAL ANGLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-迪卡侬](https://img.shields.io/badge/Platform-%E8%BF%AA%E5%8D%A1%E4%BE%AC-6857ff)
 
@@ -4137,7 +4516,7 @@ Avoid: No measurements, arrows, exploded parts, text, rider, extra wheel, smoke,
 
 <a id="prompt-ec-0048-instagram-gravel-sprint"></a>
 
-### No. 48: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: INSTAGRAM GRAVEL SPRINT
+### No. 53: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: INSTAGRAM GRAVEL SPRINT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精選](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%81%B8-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -4212,7 +4591,7 @@ Avoid: No child, missing helmet, extra cyclist, distorted limbs, warped wheel, l
 
 <a id="prompt-ec-0048-shopify-mist-forest"></a>
 
-### No. 49: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: SHOPIFY MIST FOREST
+### No. 54: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: SHOPIFY MIST FOREST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -4287,7 +4666,7 @@ Avoid: No visible support, luggage, bottle, mud covering frame, extra bike, fog 
 
 <a id="prompt-ec-0048-pinterest-desert-sculpture"></a>
 
-### No. 50: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: PINTEREST DESERT SCULPTURE
+### No. 55: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: PINTEREST DESERT SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -4360,13 +4739,9 @@ Avoid: No rider, cactus touching bicycle, text, extra bike, water bottle, floati
 
 ---
 
-<a id="categories-consumer-electronics"></a>
-
-<a id="platforms-best-buy"></a>
-
 <a id="prompt-ec-0047-amazon-projector-clean-main"></a>
 
-### No. 51: 消费电子 — 砂岩色便携投影仪多平台套图: AMAZON PROJECTOR CLEAN MAIN
+### No. 56: 消费电子 — 砂岩色便携投影仪多平台套图: AMAZON PROJECTOR CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -4441,7 +4816,7 @@ Avoid: No beam, screen, cable, hand, packaging, extra remote, or lens cap. No br
 
 <a id="prompt-ec-0047-bestbuy-light-path"></a>
 
-### No. 52: 消费电子 — 砂岩色便携投影仪多平台套图: BEST BUY LIGHT PATH
+### No. 57: 消费电子 — 砂岩色便携投影仪多平台套图: BEST BUY LIGHT PATH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -4516,7 +4891,7 @@ Avoid: No movie image, floating diagram, text, icons, visible fan, extra project
 
 <a id="prompt-ec-0047-shopify-limewash-living"></a>
 
-### No. 53: 消费电子 — 砂岩色便携投影仪多平台套图: SHOPIFY LIMEWASH LIVING
+### No. 58: 消费电子 — 砂岩色便携投影仪多平台套图: SHOPIFY LIMEWASH LIVING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -4591,7 +4966,7 @@ Avoid: No people, television, readable screen, sofa clutter, candles, extra remo
 
 <a id="prompt-ec-0047-tiktok-adult-movie-night"></a>
 
-### No. 54: 消费电子 — 砂岩色便携投影仪多平台套图: TIKTOK SHOP MOVIE NIGHT
+### No. 59: 消费电子 — 砂岩色便携投影仪多平台套图: TIKTOK SHOP MOVIE NIGHT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -4666,7 +5041,7 @@ Avoid: No children, copyrighted film, readable subtitles, alcohol, phone screens
 
 <a id="prompt-ec-0047-pinterest-desert-cinema"></a>
 
-### No. 55: 消费电子 — 砂岩色便携投影仪多平台套图: PINTEREST DESERT CINEMA
+### No. 60: 消费电子 — 砂岩色便携投影仪多平台套图: PINTEREST DESERT CINEMA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -4743,7 +5118,7 @@ Avoid: No lens facing the viewer, no beam behind the projector, no sideways scre
 
 <a id="prompt-ec-0046-amazon-electronics-open-case"></a>
 
-### No. 56: 消费电子 — 烟灰透明真无线耳机多平台套图: AMAZON ELECTRONICS OPEN CASE
+### No. 61: 消费电子 — 烟灰透明真无线耳机多平台套图: AMAZON ELECTRONICS OPEN CASE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -4818,7 +5193,7 @@ Avoid: No cable, hand, packaging, floating bud, closed lid, extra component, or 
 
 <a id="prompt-ec-0046-bestbuy-acoustic-detail"></a>
 
-### No. 57: 消费电子 — 烟灰透明真无线耳机多平台套图: BEST BUY ACOUSTIC DETAIL
+### No. 62: 消费电子 — 烟灰透明真无线耳机多平台套图: BEST BUY ACOUSTIC DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -4893,7 +5268,7 @@ Avoid: No floating sound-wave graphic, labels, exploded parts, extra bud, visibl
 
 <a id="prompt-ec-0046-tmall-obsidian-launch"></a>
 
-### No. 58: 消费电子 — 烟灰透明真无线耳机多平台套图: TMALL OBSIDIAN LAUNCH
+### No. 63: 消费电子 — 烟灰透明真无线耳机多平台套图: TMALL OBSIDIAN LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -4968,7 +5343,7 @@ Avoid: No neon text, smoke cloud, extra case, floating product, gemstones, gold 
 
 <a id="prompt-ec-0046-instagram-adult-subway"></a>
 
-### No. 59: 消费电子 — 烟灰透明真无线耳机多平台套图: INSTAGRAM ADULT SUBWAY
+### No. 64: 消费电子 — 烟灰透明真无线耳机多平台套图: INSTAGRAM ADULT SUBWAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -5043,7 +5418,7 @@ Avoid: No second earbud inside the case, no third earbud, no two occupied cradle
 
 <a id="prompt-ec-0046-pinterest-ice-refraction"></a>
 
-### No. 60: 消费电子 — 烟灰透明真无线耳机多平台套图: PINTEREST ICE REFRACTION
+### No. 65: 消费电子 — 烟灰透明真无线耳机多平台套图: PINTEREST ICE REFRACTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -5120,7 +5495,7 @@ Avoid: No real melting ice, water on electronics, extra bud, text, floating case
 
 <a id="prompt-ec-0045-bestbuy-clean-keyboard"></a>
 
-### No. 61: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: BEST BUY CLEAN KEYBOARD
+### No. 66: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: BEST BUY CLEAN KEYBOARD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -5195,7 +5570,7 @@ Avoid: No hands, computer, mouse, desk mat, packaging, floating keys, or cropped
 
 <a id="prompt-ec-0045-shopify-midnight-desk"></a>
 
-### No. 62: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: SHOPIFY MIDNIGHT DESK
+### No. 67: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: SHOPIFY MIDNIGHT DESK
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -5270,7 +5645,7 @@ Avoid: No visible UI, readable screen, mouse, headphones, cup, extra cable, mess
 
 <a id="prompt-ec-0045-tmall-technical-grid"></a>
 
-### No. 63: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: TMALL TECHNICAL GRID
+### No. 68: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: TMALL TECHNICAL GRID
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB-6857ff)
 
@@ -5345,7 +5720,7 @@ Avoid: No exploded parts, arrows, measurements, interface labels, extra keyboard
 
 <a id="prompt-ec-0045-tiktok-creator-hands"></a>
 
-### No. 64: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: TIKTOK SHOP CREATOR HANDS
+### No. 69: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: TIKTOK SHOP CREATOR HANDS
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -5420,7 +5795,7 @@ Avoid: No child, extra fingers, long nails obscuring keys, rings, logo clothing,
 
 <a id="prompt-ec-0045-pinterest-coral-cobalt-workspace"></a>
 
-### No. 65: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: PINTEREST CORAL COBALT WORKSPACE
+### No. 70: 消费电子 — 石墨灰珊瑚轴机械键盘多平台套图: PINTEREST CORAL COBALT WORKSPACE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -5499,7 +5874,7 @@ Avoid: No monitor, notebook text, mouse, plant, extra keyboard, letters on keys,
 
 <a id="prompt-ec-0044-sephora-clean-jar"></a>
 
-### No. 66: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: SEPHORA CLEAN JAR
+### No. 71: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: SEPHORA CLEAN JAR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -5574,7 +5949,7 @@ Avoid: No spatula, flowers, water, packaging, extra refill, hand, or cropped lid
 
 <a id="prompt-ec-0044-shopify-wet-river-stone"></a>
 
-### No. 67: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: SHOPIFY WET RIVER STONE
+### No. 72: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: SHOPIFY WET RIVER STONE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -5649,7 +6024,7 @@ Avoid: No leaves, flowers, splashing over open cream, extra jar, floating stone,
 
 <a id="prompt-ec-0044-tmall-jade-portal"></a>
 
-### No. 68: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: TMALL JADE PORTAL
+### No. 73: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: TMALL JADE PORTAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -5724,7 +6099,7 @@ Avoid: No Chinese characters, gold dragon motif, smoke, extra lid, floating jar,
 
 <a id="prompt-ec-0044-instagram-adult-skin-ritual"></a>
 
-### No. 69: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: INSTAGRAM ADULT SKIN RITUAL
+### No. 74: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: INSTAGRAM ADULT SKIN RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -5799,7 +6174,7 @@ Avoid: No third hand, extra hand, extra fingers, child, cream near eye, distorte
 
 <a id="prompt-ec-0044-pinterest-fern-apricot"></a>
 
-### No. 70: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: PINTEREST FERN APRICOT
+### No. 75: 美妆与护肤 — 玉石绿替换芯面霜多平台套图: PINTEREST FERN APRICOT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -5874,7 +6249,7 @@ Avoid: No leaf touching product, botanical ingredient claim, extra refill, model
 
 <a id="prompt-ec-0043-amazon-beauty-clean-main"></a>
 
-### No. 71: 美妆与护肤 — 石榴红高速吹风机多平台套图: AMAZON BEAUTY CLEAN MAIN
+### No. 76: 美妆与护肤 — 石榴红高速吹风机多平台套图: AMAZON BEAUTY CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -5949,7 +6324,7 @@ Avoid: No person, stand, packaging, extra nozzle, floating cord, wall outlet, wa
 
 <a id="prompt-ec-0043-sephora-chrome-launch"></a>
 
-### No. 72: 美妆与护肤 — 石榴红高速吹风机多平台套图: SEPHORA CHROME LAUNCH
+### No. 77: 美妆与护肤 — 石榴红高速吹风机多平台套图: SEPHORA CHROME LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -6024,7 +6399,7 @@ Avoid: No model, smoke, glitter, text, extra attachment, levitating device, liqu
 
 <a id="prompt-ec-0043-xiaohongshu-evening-style"></a>
 
-### No. 73: 美妆与护肤 — 石榴红高速吹风机多平台套图: XIAOHONGSHU EVENING STYLE
+### No. 78: 美妆与护肤 — 石榴红高速吹风机多平台套图: XIAOHONGSHU EVENING STYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精選](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%81%B8-gold) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -6099,7 +6474,7 @@ Avoid: No child, wet counter, sink, bath, distorted fingers, extra dryer in refl
 
 <a id="prompt-ec-0043-tiktok-salon-motion"></a>
 
-### No. 74: 美妆与护肤 — 石榴红高速吹风机多平台套图: TIKTOK SHOP SALON MOTION
+### No. 79: 美妆与护肤 — 石榴红高速吹风机多平台套图: TIKTOK SHOP SALON MOTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -6174,7 +6549,7 @@ Avoid: No child, face distortion, extra hands, second dryer, hair entering intak
 
 <a id="prompt-ec-0043-pinterest-ice-cherry-still"></a>
 
-### No. 75: 美妆与护肤 — 石榴红高速吹风机多平台套图: PINTEREST ICE CHERRY STILL
+### No. 80: 美妆与护肤 — 石榴红高速吹风机多平台套图: PINTEREST ICE CHERRY STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -6257,7 +6632,7 @@ Avoid: No ice touching electronics, water drops, model, extra attachment, text, 
 
 <a id="prompt-ec-0042-amazon-fashion-ghost-form"></a>
 
-### No. 76: 服装 — 陶土色亚麻西装多平台套图: AMAZON FASHION GHOST FORM
+### No. 81: 服装 — 陶土色亚麻西装多平台套图: AMAZON FASHION GHOST FORM
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -6332,7 +6707,7 @@ Avoid: No model, visible mannequin, trousers, shirt, hanger, accessories, wrinkl
 
 <a id="prompt-ec-0042-farfetch-courtyard-model"></a>
 
-### No. 77: 服装 — 陶土色亚麻西装多平台套图: FARFETCH COURTYARD MODEL
+### No. 82: 服装 — 陶土色亚麻西装多平台套图: FARFETCH COURTYARD MODEL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精選](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%81%B8-gold) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -6407,7 +6782,7 @@ Avoid: No child, extra blazer, bag, jewelry distraction, branded clothing, disto
 
 <a id="prompt-ec-0042-shopify-linen-detail"></a>
 
-### No. 78: 服装 — 陶土色亚麻西装多平台套图: SHOPIFY LINEN DETAIL
+### No. 83: 服装 — 陶土色亚麻西装多平台套图: SHOPIFY LINEN DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -6482,7 +6857,7 @@ Avoid: No scissors, written labels, tailor chalk, extra fabric swatches, loose b
 
 <a id="prompt-ec-0042-tmall-ink-gallery"></a>
 
-### No. 79: 服装 — 陶土色亚麻西装多平台套图: TMALL INK GALLERY
+### No. 84: 服装 — 陶土色亚麻西装多平台套图: TMALL INK GALLERY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -6557,7 +6932,7 @@ Avoid: No visible hanger, model, floating sleeve, gold prop, smoke, text, trouse
 
 <a id="prompt-ec-0042-pinterest-cobalt-chair-style"></a>
 
-### No. 80: 服装 — 陶土色亚麻西装多平台套图: PINTEREST COBALT CHAIR STYLE
+### No. 85: 服装 — 陶土色亚麻西装多平台套图: PINTEREST COBALT CHAIR STYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -6634,7 +7009,7 @@ Avoid: No person, second garment, shoes, bag, vase, text, or blazer falling on f
 
 <a id="prompt-ec-0041-amazon-pack-clean-main"></a>
 
-### No. 81: 箱包与配饰 — 余烬橙高山背包多平台套图: AMAZON PACK CLEAN MAIN
+### No. 86: 箱包与配饰 — 余烬橙高山背包多平台套图: AMAZON PACK CLEAN MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -6709,7 +7084,7 @@ Avoid: No person, gear, rock, bottle, packaging, detached strap, or back view. N
 
 <a id="prompt-ec-0041-outdoor-retail-rain-test"></a>
 
-### No. 82: 箱包与配饰 — 余烬橙高山背包多平台套图: OUTDOOR RETAIL RAIN TEST
+### No. 87: 箱包与配饰 — 余烬橙高山背包多平台套图: OUTDOOR RETAIL RAIN TEST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-户外零售](https://img.shields.io/badge/Platform-%E6%88%B7%E5%A4%96%E9%9B%B6%E5%94%AE-6857ff)
 
@@ -6784,7 +7159,7 @@ Avoid: No lightning, waterfall, mud coating, floating arrows, icons, readable cl
 
 <a id="prompt-ec-0041-shopify-alpine-blue-hour"></a>
 
-### No. 83: 箱包与配饰 — 余烬橙高山背包多平台套图: SHOPIFY ALPINE BLUE HOUR
+### No. 88: 箱包与配饰 — 余烬橙高山背包多平台套图: SHOPIFY ALPINE BLUE HOUR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -6859,7 +7234,7 @@ Avoid: No tent, trekking pole, campfire, text, snow on product, or pack floating
 
 <a id="prompt-ec-0041-tiktok-adult-ridge-hike"></a>
 
-### No. 84: 箱包与配饰 — 余烬橙高山背包多平台套图: TIKTOK SHOP RIDGE HIKE
+### No. 89: 箱包与配饰 — 余烬橙高山背包多平台套图: TIKTOK SHOP RIDGE HIKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -6934,7 +7309,7 @@ Avoid: No child, dangerous cliff edge, extra backpack, trekking logo, distorted 
 
 <a id="prompt-ec-0041-pinterest-gear-flatlay"></a>
 
-### No. 85: 箱包与配饰 — 余烬橙高山背包多平台套图: PINTEREST GEAR FLAT LAY
+### No. 90: 箱包与配饰 — 余烬橙高山背包多平台套图: PINTEREST GEAR FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -7011,7 +7386,7 @@ Avoid: No text labels, map, compass branding, knife, food, excessive gear, secon
 
 <a id="prompt-ec-0040-amazon-fashion-clean-pair"></a>
 
-### No. 86: 鞋履 — 柏树绿麂皮踝靴多平台套图: AMAZON FASHION CLEAN PAIR
+### No. 91: 鞋履 — 柏树绿麂皮踝靴多平台套图: AMAZON FASHION CLEAN PAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -7086,7 +7461,7 @@ Avoid: No box, tissue, feet, model, stones, plants, floating pair, or hidden hee
 
 <a id="prompt-ec-0040-farfetch-brutalist-stone"></a>
 
-### No. 87: 鞋履 — 柏树绿麂皮踝靴多平台套图: FARFETCH BRUTALIST STONE
+### No. 92: 鞋履 — 柏树绿麂皮踝靴多平台套图: FARFETCH BRUTALIST STONE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -7161,7 +7536,7 @@ Avoid: No person, graffiti, text, extra shoe, wet suede, floating boot, or cropp
 
 <a id="prompt-ec-0040-tiktok-night-step"></a>
 
-### No. 88: 鞋履 — 柏树绿麂皮踝靴多平台套图: TIKTOK SHOP NIGHT STEP
+### No. 93: 鞋履 — 柏树绿麂皮踝靴多平台套图: TIKTOK SHOP NIGHT STEP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -7236,7 +7611,7 @@ Avoid: No child, extra feet, twisted ankle, hidden boot, logo clothing, puddle c
 
 <a id="prompt-ec-0040-shopify-suede-atelier"></a>
 
-### No. 89: 鞋履 — 柏树绿麂皮踝靴多平台套图: SHOPIFY SUEDE ATELIER
+### No. 94: 鞋履 — 柏树绿麂皮踝靴多平台套图: SHOPIFY SUEDE ATELIER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -7311,7 +7686,7 @@ Avoid: No cobbler hands, glue, loose sole, excess tools, text, damage, or extra 
 
 <a id="prompt-ec-0040-pinterest-rust-cobalt-still"></a>
 
-### No. 90: 鞋履 — 柏树绿麂皮踝靴多平台套图: PINTEREST RUST COBALT STILL
+### No. 95: 鞋履 — 柏树绿麂皮踝靴多平台套图: PINTEREST RUST COBALT STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -7386,7 +7761,7 @@ Avoid: No model, flowers, bag, text, duplicate boot, levitation, or paper edge c
 
 <a id="prompt-ec-0039-farfetch-soft-catalog"></a>
 
-### No. 91: 服装 — 宝石蓝真丝方巾多平台套图: FARFETCH SOFT CATALOG
+### No. 96: 服装 — 宝石蓝真丝方巾多平台套图: FARFETCH SOFT CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -7461,7 +7836,7 @@ Avoid: No person, hanger, pin, knot, props, white clipping, or cropped corner. N
 
 <a id="prompt-ec-0039-instagram-wind-portrait"></a>
 
-### No. 92: 服装 — 宝石蓝真丝方巾多平台套图: INSTAGRAM WIND PORTRAIT
+### No. 97: 服装 — 宝石蓝真丝方巾多平台套图: INSTAGRAM WIND PORTRAIT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精選](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%81%B8-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -7536,7 +7911,7 @@ Avoid: No child, extra scarf, wind-obscured face, distorted fingers, branded dre
 
 <a id="prompt-ec-0039-tmall-oxblood-fold"></a>
 
-### No. 93: 服装 — 宝石蓝真丝方巾多平台套图: TMALL OXBLOOD FOLD
+### No. 98: 服装 — 宝石蓝真丝方巾多平台套图: TMALL OXBLOOD FOLD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -7611,7 +7986,7 @@ Avoid: No mannequin, person, smoke, gold logo, text, extra cloth, crushed folds,
 
 <a id="prompt-ec-0039-shopify-atelier-macro"></a>
 
-### No. 94: 服装 — 宝石蓝真丝方巾多平台套图: SHOPIFY ATELIER MACRO
+### No. 99: 服装 — 宝石蓝真丝方巾多平台套图: SHOPIFY ATELIER MACRO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -7686,7 +8061,7 @@ Avoid: No scissors touching fabric, written ruler numbers, loose damaged thread,
 
 <a id="prompt-ec-0039-pinterest-gallery-chair"></a>
 
-### No. 95: 服装 — 宝石蓝真丝方巾多平台套图: PINTEREST GALLERY CHAIR
+### No. 100: 服装 — 宝石蓝真丝方巾多平台套图: PINTEREST GALLERY CHAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -7763,7 +8138,7 @@ Avoid: No person, vase, book, second textile, wall art, text, or scarf pooled on
 
 <a id="prompt-ec-0038-amazon-jewelry-clean-pair"></a>
 
-### No. 96: 珠宝 — 巴洛克珍珠圈耳环多平台套图: AMAZON JEWELRY CLEAN PAIR
+### No. 101: 珠宝 — 巴洛克珍珠圈耳环多平台套图: AMAZON JEWELRY CLEAN PAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -7838,7 +8213,7 @@ Avoid: No stand, hand, ear, flowers, shell, card, packaging, harsh reflection, o
 
 <a id="prompt-ec-0038-tmall-luxury-black-lacquer"></a>
 
-### No. 97: 珠宝 — 巴洛克珍珠圈耳环多平台套图: TMALL LUXURY BLACK LACQUER
+### No. 102: 珠宝 — 巴洛克珍珠圈耳环多平台套图: TMALL LUXURY BLACK LACQUER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -7913,7 +8288,7 @@ Avoid: No smoke, glitter, text, floating pearls, red metal, extra jewelry, or th
 
 <a id="prompt-ec-0038-etsy-jeweler-bench-macro"></a>
 
-### No. 98: 珠宝 — 巴洛克珍珠圈耳环多平台套图: ETSY JEWELER BENCH MACRO
+### No. 103: 珠宝 — 巴洛克珍珠圈耳环多平台套图: ETSY JEWELER BENCH MACRO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -7988,7 +8363,7 @@ Avoid: No unfinished parts, pliers touching jewelry, glue, fingerprints, extra p
 
 <a id="prompt-ec-0038-instagram-adult-ear-portrait"></a>
 
-### No. 99: 珠宝 — 巴洛克珍珠圈耳环多平台套图: INSTAGRAM ADULT EAR PORTRAIT
+### No. 104: 珠宝 — 巴洛克珍珠圈耳环多平台套图: INSTAGRAM ADULT EAR PORTRAIT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -8063,7 +8438,7 @@ Avoid: No child, extra piercing, other jewelry, covered earring, distorted ear, 
 
 <a id="prompt-ec-0038-pinterest-shell-sculpture"></a>
 
-### No. 100: 珠宝 — 巴洛克珍珠圈耳环多平台套图: PINTEREST SHELL SCULPTURE
+### No. 105: 珠宝 — 巴洛克珍珠圈耳环多平台套图: PINTEREST SHELL SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -8138,7 +8513,7 @@ Avoid: No real shell animal, sand, ocean cliché, text, flowers, extra pearl, or
 
 <a id="prompt-ec-0037-amazon-sports-mat-main"></a>
 
-### No. 101: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: AMAZON SPORTS MAT MAIN
+### No. 106: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: AMAZON SPORTS MAT MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -8203,7 +8578,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Sports main image of exactly
 
 <a id="prompt-ec-0037-shopify-architectural-studio"></a>
 
-### No. 102: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: SHOPIFY ARCHITECTURAL STUDIO
+### No. 107: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: SHOPIFY ARCHITECTURAL STUDIO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -8268,7 +8643,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify wellness hero featuring exa
 
 <a id="prompt-ec-0037-tiktok-power-flow"></a>
 
-### No. 103: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: TIKTOK SHOP POWER FLOW
+### No. 108: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: TIKTOK SHOP POWER FLOW
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -8333,7 +8708,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop fitness frame
 
 <a id="prompt-ec-0037-xiaohongshu-sunrise-stretch"></a>
 
-### No. 104: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: XIAOHONGSHU SUNRISE STRETCH
+### No. 109: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: XIAOHONGSHU SUNRISE STRETCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -8398,7 +8773,7 @@ Create one calm ultra-photorealistic portrait 4:5 Xiaohongshu home-wellness imag
 
 <a id="prompt-ec-0037-pinterest-desert-retreat"></a>
 
-### No. 105: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: PINTEREST DESERT RETREAT
+### No. 110: 健身与健康生活 — 云杉绿软木瑜伽垫多平台套图: PINTEREST DESERT RETREAT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -8463,7 +8838,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest wellness-retr
 
 <a id="prompt-ec-0036-amazon-home-candle-main"></a>
 
-### No. 106: 家居与家具 — 烟梅色香薰蜡烛多平台套图: AMAZON HOME CANDLE MAIN
+### No. 111: 家居与家具 — 烟梅色香薰蜡烛多平台套图: AMAZON HOME CANDLE MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -8528,7 +8903,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Home main image of exactly o
 
 <a id="prompt-ec-0036-etsy-hand-poured-detail"></a>
 
-### No. 107: 家居与家具 — 烟梅色香薰蜡烛多平台套图: ETSY HAND-POURED DETAIL
+### No. 112: 家居与家具 — 烟梅色香薰蜡烛多平台套图: ETSY HAND-POURED DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -8593,7 +8968,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy maker-story photograph
 
 <a id="prompt-ec-0036-shopify-midnight-spa"></a>
 
-### No. 108: 家居与家具 — 烟梅色香薰蜡烛多平台套图: SHOPIFY MIDNIGHT SPA
+### No. 113: 家居与家具 — 烟梅色香薰蜡烛多平台套图: SHOPIFY MIDNIGHT SPA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -8658,7 +9033,7 @@ Create one cinematic ultra-photorealistic portrait 5:8 Shopify home-fragrance he
 
 <a id="prompt-ec-0036-instagram-evening-table"></a>
 
-### No. 109: 家居与家具 — 烟梅色香薰蜡烛多平台套图: INSTAGRAM SHOP EVENING TABLE
+### No. 114: 家居与家具 — 烟梅色香薰蜡烛多平台套图: INSTAGRAM SHOP EVENING TABLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -8723,7 +9098,7 @@ Create one polished ultra-photorealistic portrait 4:5 Instagram Shop evening-tab
 
 <a id="prompt-ec-0036-pinterest-plum-apricot-art"></a>
 
-### No. 110: 家居与家具 — 烟梅色香薰蜡烛多平台套图: PINTEREST PLUM-APRICOT ART
+### No. 115: 家居与家具 — 烟梅色香薰蜡烛多平台套图: PINTEREST PLUM-APRICOT ART
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -8790,7 +9165,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest home-fragranc
 
 <a id="prompt-ec-0035-amazon-home-knife-main"></a>
 
-### No. 111: 炊具 — 烟熏橡木柄主厨刀多平台套图: AMAZON HOME KNIFE MAIN
+### No. 116: 炊具 — 烟熏橡木柄主厨刀多平台套图: AMAZON HOME KNIFE MAIN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -8855,7 +9230,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Home main image of exactly o
 
 <a id="prompt-ec-0035-shopify-black-stone-hero"></a>
 
-### No. 112: 炊具 — 烟熏橡木柄主厨刀多平台套图: SHOPIFY BLACK-STONE HERO
+### No. 117: 炊具 — 烟熏橡木柄主厨刀多平台套图: SHOPIFY BLACK-STONE HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -8920,7 +9295,7 @@ Create one cinematic ultra-photorealistic portrait 5:8 Shopify kitchen hero feat
 
 <a id="prompt-ec-0035-etsy-bladesmith-provenance"></a>
 
-### No. 113: 炊具 — 烟熏橡木柄主厨刀多平台套图: ETSY BLADESMITH PROVENANCE
+### No. 118: 炊具 — 烟熏橡木柄主厨刀多平台套图: ETSY BLADESMITH PROVENANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -8985,7 +9360,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy bladesmith story featu
 
 <a id="prompt-ec-0035-pinterest-herb-prep-overhead"></a>
 
-### No. 114: 炊具 — 烟熏橡木柄主厨刀多平台套图: PINTEREST HERB-PREP OVERHEAD
+### No. 119: 炊具 — 烟熏橡木柄主厨刀多平台套图: PINTEREST HERB-PREP OVERHEAD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -9050,7 +9425,7 @@ Create one save-worthy ultra-photorealistic portrait 4:5 Pinterest culinary over
 
 <a id="prompt-ec-0035-xiaohongshu-safe-cooking"></a>
 
-### No. 115: 炊具 — 烟熏橡木柄主厨刀多平台套图: XIAOHONGSHU SAFE COOKING
+### No. 120: 炊具 — 烟熏橡木柄主厨刀多平台套图: XIAOHONGSHU SAFE COOKING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -9119,7 +9494,7 @@ Create one natural ultra-photorealistic portrait 5:8 Xiaohongshu home-cooking im
 
 <a id="prompt-ec-0034-chewy-sky-catalog"></a>
 
-### No. 116: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: CHEWY SKY CATALOG
+### No. 121: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: CHEWY SKY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
 
@@ -9184,7 +9559,7 @@ Create one ultra-photorealistic portrait 4:5 Chewy-style catalog photograph of e
 
 <a id="prompt-ec-0034-amazon-harness-main-image"></a>
 
-### No. 117: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: AMAZON HARNESS MAIN IMAGE
+### No. 122: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: AMAZON HARNESS MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -9249,7 +9624,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon main image of exactly one pr
 
 <a id="prompt-ec-0034-etsy-stitching-detail"></a>
 
-### No. 118: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: ETSY STITCHING DETAIL
+### No. 123: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: ETSY STITCHING DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -9314,7 +9689,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy maker-detail photograp
 
 <a id="prompt-ec-0034-instagram-city-dog-walk"></a>
 
-### No. 119: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: INSTAGRAM SHOP CITY WALK
+### No. 124: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: INSTAGRAM SHOP CITY WALK
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -9379,7 +9754,7 @@ Create one natural ultra-photorealistic portrait 4:5 Instagram Shop city-walk im
 
 <a id="prompt-ec-0034-pinterest-coastal-hike"></a>
 
-### No. 120: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: PINTEREST COASTAL HIKE
+### No. 125: 宠物用品 — 鼠尾草绿犬用胸背多平台套图: PINTEREST COASTAL HIKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -9444,7 +9819,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest outdoor lifes
 
 <a id="prompt-ec-0033-amazon-sports-main-image"></a>
 
-### No. 121: 消费电子 — 石墨色运动智能表多平台套图: AMAZON SPORTS MAIN IMAGE
+### No. 126: 消费电子 — 石墨色运动智能表多平台套图: AMAZON SPORTS MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -9509,7 +9884,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Sports main image of exactly
 
 <a id="prompt-ec-0033-bestbuy-sensor-feature"></a>
 
-### No. 122: 消费电子 — 石墨色运动智能表多平台套图: BEST BUY SENSOR FEATURE
+### No. 127: 消费电子 — 石墨色运动智能表多平台套图: BEST BUY SENSOR FEATURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -9574,7 +9949,7 @@ Create one ultra-photorealistic portrait 4:5 Best Buy-style technical feature im
 
 <a id="prompt-ec-0033-tmall-night-performance"></a>
 
-### No. 123: 消费电子 — 石墨色运动智能表多平台套图: TMALL NIGHT PERFORMANCE
+### No. 128: 消费电子 — 石墨色运动智能表多平台套图: TMALL NIGHT PERFORMANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB-6857ff)
 
@@ -9639,7 +10014,7 @@ Create one cinematic ultra-photorealistic portrait 5:8 night-performance campaig
 
 <a id="prompt-ec-0033-tiktok-runner-wrist"></a>
 
-### No. 124: 消费电子 — 石墨色运动智能表多平台套图: TIKTOK SHOP RUNNER WRIST
+### No. 129: 消费电子 — 石墨色运动智能表多平台套图: TIKTOK SHOP RUNNER WRIST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -9704,7 +10079,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop running frame
 
 <a id="prompt-ec-0033-instagram-coral-fashion"></a>
 
-### No. 125: 消费电子 — 石墨色运动智能表多平台套图: INSTAGRAM SHOP CORAL FASHION
+### No. 130: 消费电子 — 石墨色运动智能表多平台套图: INSTAGRAM SHOP CORAL FASHION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -9769,7 +10144,7 @@ Create one polished ultra-photorealistic portrait 4:5 Instagram Shop studio-fash
 
 <a id="prompt-ec-0032-amazon-home-set-catalog"></a>
 
-### No. 126: 家居与家具 — 青瓷餐具多平台套图: AMAZON HOME SET CATALOG
+### No. 131: 家居与家具 — 青瓷餐具多平台套图: AMAZON HOME SET CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -9834,7 +10209,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Home catalog image of exactl
 
 <a id="prompt-ec-0032-etsy-potter-provenance"></a>
 
-### No. 127: 家居与家具 — 青瓷餐具多平台套图: ETSY POTTER PROVENANCE
+### No. 132: 家居与家具 — 青瓷餐具多平台套图: ETSY POTTER PROVENANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -9899,7 +10274,7 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy maker-story photograph
 
 <a id="prompt-ec-0032-pinterest-spring-brunch"></a>
 
-### No. 128: 家居与家具 — 青瓷餐具多平台套图: PINTEREST SPRING BRUNCH
+### No. 133: 家居与家具 — 青瓷餐具多平台套图: PINTEREST SPRING BRUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -9964,7 +10339,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest brunch table 
 
 <a id="prompt-ec-0032-shopify-olive-dining-hero"></a>
 
-### No. 129: 家居与家具 — 青瓷餐具多平台套图: SHOPIFY OLIVE DINING HERO
+### No. 134: 家居与家具 — 青瓷餐具多平台套图: SHOPIFY OLIVE DINING HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -10029,7 +10404,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 Shopify dining hero with 
 
 <a id="prompt-ec-0032-xiaohongshu-breakfast-flatlay"></a>
 
-### No. 130: 家居与家具 — 青瓷餐具多平台套图: XIAOHONGSHU BREAKFAST FLAT LAY
+### No. 135: 家居与家具 — 青瓷餐具多平台套图: XIAOHONGSHU BREAKFAST FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -10094,7 +10469,7 @@ Create one bright ultra-photorealistic portrait 4:5 Xiaohongshu breakfast flat l
 
 <a id="prompt-ec-0031-amazon-grocery-main-image"></a>
 
-### No. 131: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: AMAZON GROCERY MAIN IMAGE
+### No. 136: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: AMAZON GROCERY MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -10159,7 +10534,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Grocery main image of exactl
 
 <a id="prompt-ec-0031-shopify-slow-morning-pourover"></a>
 
-### No. 132: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: SHOPIFY SLOW-MORNING POUR-OVER
+### No. 137: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: SHOPIFY SLOW-MORNING POUR-OVER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -10224,7 +10599,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify lifestyle hero featuring ex
 
 <a id="prompt-ec-0031-xiaohongshu-color-breakfast"></a>
 
-### No. 133: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: XIAOHONGSHU COLOR BREAKFAST
+### No. 138: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: XIAOHONGSHU COLOR BREAKFAST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -10289,7 +10664,7 @@ Create one bright ultra-photorealistic portrait 4:5 Xiaohongshu breakfast flat l
 
 <a id="prompt-ec-0031-tiktok-roastery-flash"></a>
 
-### No. 134: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: TIKTOK SHOP ROASTERY FLASH
+### No. 139: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: TIKTOK SHOP ROASTERY FLASH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -10354,7 +10729,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop roastery fram
 
 <a id="prompt-ec-0031-pinterest-terracotta-still-life"></a>
 
-### No. 135: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: PINTEREST TERRACOTTA STILL LIFE
+### No. 140: 食品与饮料 — 钴蓝咖啡豆包装多平台套图: PINTEREST TERRACOTTA STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -10419,7 +10794,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest coffee still 
 
 <a id="prompt-ec-0030-wayfair-clean-room-catalog"></a>
 
-### No. 136: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: WAYFAIR CLEAN ROOM CATALOG
+### No. 141: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: WAYFAIR CLEAN ROOM CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -10484,7 +10859,7 @@ Create one ultra-photorealistic portrait 4:5 Wayfair-ready catalog photograph of
 
 <a id="prompt-ec-0030-shopify-limewash-architecture"></a>
 
-### No. 137: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: SHOPIFY LIMEWASH ARCHITECTURE
+### No. 142: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: SHOPIFY LIMEWASH ARCHITECTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -10549,7 +10924,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify architectural hero photogra
 
 <a id="prompt-ec-0030-pinterest-saffron-cobalt-set"></a>
 
-### No. 138: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: PINTEREST SAFFRON-COBALT SET
+### No. 143: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: PINTEREST SAFFRON-COBALT SET
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -10614,7 +10989,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest furniture edi
 
 <a id="prompt-ec-0030-tmall-luxury-stone-gallery"></a>
 
-### No. 139: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: TMALL LUXURY STONE GALLERY
+### No. 144: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: TMALL LUXURY STONE GALLERY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -10679,7 +11054,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 luxury furniture launch i
 
 <a id="prompt-ec-0030-instagram-reading-moment"></a>
 
-### No. 140: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: INSTAGRAM SHOP READING MOMENT
+### No. 145: 家居与家具 — 象牙白圈圈绒休闲椅多平台套图: INSTAGRAM SHOP READING MOMENT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -10744,7 +11119,7 @@ Create one natural ultra-photorealistic portrait 4:5 Instagram Shop lifestyle ph
 
 <a id="prompt-ec-0029-amazon-fashion-main-image"></a>
 
-### No. 141: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: AMAZON FASHION MAIN IMAGE
+### No. 146: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: AMAZON FASHION MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -10809,7 +11184,7 @@ Create one ultra-photorealistic portrait 4:5 Amazon Fashion main image of exactl
 
 <a id="prompt-ec-0029-farfetch-limestone-editorial"></a>
 
-### No. 142: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: FARFETCH LIMESTONE EDITORIAL
+### No. 147: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: FARFETCH LIMESTONE EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -10874,7 +11249,7 @@ Create one ultra-photorealistic portrait 4:5 Farfetch-style luxury footwear edit
 
 <a id="prompt-ec-0029-tiktok-city-step"></a>
 
-### No. 143: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: TIKTOK SHOP CITY STEP
+### No. 148: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: TIKTOK SHOP CITY STEP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -10939,7 +11314,7 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop street-fashio
 
 <a id="prompt-ec-0029-shopify-atelier-detail"></a>
 
-### No. 144: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: SHOPIFY ATELIER DETAIL
+### No. 149: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: SHOPIFY ATELIER DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -11004,7 +11379,7 @@ Create one ultra-photorealistic portrait 4:5 Shopify craftsmanship detail photog
 
 <a id="prompt-ec-0029-pinterest-library-still-life"></a>
 
-### No. 145: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: PINTEREST LIBRARY STILL LIFE
+### No. 150: 鞋履 — 浓缩咖啡色便士乐福鞋多平台套图: PINTEREST LIBRARY STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -11069,7 +11444,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest menswear stil
 
 <a id="prompt-ec-0028-sephora-clean-catalog"></a>
 
-### No. 146: 美妆与护肤 — 烟紫色香水多平台套图: SEPHORA CLEAN CATALOG
+### No. 151: 美妆与护肤 — 烟紫色香水多平台套图: SEPHORA CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -11134,7 +11509,7 @@ Create one ultra-photorealistic portrait 4:5 Sephora-style clean catalog photogr
 
 <a id="prompt-ec-0028-tmall-luxury-obsidian-launch"></a>
 
-### No. 147: 美妆与护肤 — 烟紫色香水多平台套图: TMALL LUXURY OBSIDIAN LAUNCH
+### No. 152: 美妆与护肤 — 烟紫色香水多平台套图: TMALL LUXURY OBSIDIAN LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -11199,7 +11574,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 luxury fragrance launch p
 
 <a id="prompt-ec-0028-shopify-wet-basalt-hero"></a>
 
-### No. 148: 美妆与护肤 — 烟紫色香水多平台套图: SHOPIFY WET-BASALT HERO
+### No. 153: 美妆与护肤 — 烟紫色香水多平台套图: SHOPIFY WET-BASALT HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -11264,7 +11639,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify fragrance hero photograph o
 
 <a id="prompt-ec-0028-instagram-evening-beauty"></a>
 
-### No. 149: 美妆与护肤 — 烟紫色香水多平台套图: INSTAGRAM EVENING BEAUTY
+### No. 154: 美妆与护肤 — 烟紫色香水多平台套图: INSTAGRAM EVENING BEAUTY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -11329,7 +11704,7 @@ Create one polished portrait 4:5 Instagram Shop beauty editorial featuring exact
 
 <a id="prompt-ec-0028-pinterest-scent-still-life"></a>
 
-### No. 150: 美妆与护肤 — 烟紫色香水多平台套图: PINTEREST SCENT STILL LIFE
+### No. 155: 美妆与护肤 — 烟紫色香水多平台套图: PINTEREST SCENT STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -11394,7 +11769,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest fragrance sti
 
 <a id="prompt-ec-0027-amazon-home-clean-catalog"></a>
 
-### No. 151: 家居与家具 — 牛血红便携台灯多平台套图: AMAZON HOME CLEAN CATALOG
+### No. 156: 家居与家具 — 牛血红便携台灯多平台套图: AMAZON HOME CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -11459,7 +11834,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of one fictional
 
 <a id="prompt-ec-0027-shopify-blue-hour-hero"></a>
 
-### No. 152: 家居与家具 — 牛血红便携台灯多平台套图: SHOPIFY BLUE-HOUR HERO
+### No. 157: 家居与家具 — 牛血红便携台灯多平台套图: SHOPIFY BLUE-HOUR HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -11524,7 +11899,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 Shopify hero photograph o
 
 <a id="prompt-ec-0027-pinterest-midcentury-still-life"></a>
 
-### No. 153: 家居与家具 — 牛血红便携台灯多平台套图: PINTEREST MID-CENTURY STILL LIFE
+### No. 158: 家居与家具 — 牛血红便携台灯多平台套图: PINTEREST MID-CENTURY STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -11589,7 +11964,7 @@ Create one ultra-photorealistic portrait 5:8 Pinterest interior-editorial still 
 
 <a id="prompt-ec-0026-amazon-fashion-clean-catalog"></a>
 
-### No. 154: 箱包与配饰 — 玳瑁太阳镜多平台套图: AMAZON FASHION CLEAN CATALOG
+### No. 159: 箱包与配饰 — 玳瑁太阳镜多平台套图: AMAZON FASHION CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -11654,7 +12029,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of one fictional
 
 <a id="prompt-ec-0026-xiaohongshu-sunlit-fashion"></a>
 
-### No. 155: 箱包与配饰 — 玳瑁太阳镜多平台套图: XIAOHONGSHU SUNLIT FASHION
+### No. 160: 箱包与配饰 — 玳瑁太阳镜多平台套图: XIAOHONGSHU SUNLIT FASHION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -11719,7 +12094,7 @@ Create one ultra-photorealistic portrait 4:5 social-commerce fashion photograph 
 
 <a id="prompt-ec-0026-pinterest-poolside-editorial"></a>
 
-### No. 156: 箱包与配饰 — 玳瑁太阳镜多平台套图: PINTEREST POOLSIDE EDITORIAL
+### No. 161: 箱包与配饰 — 玳瑁太阳镜多平台套图: PINTEREST POOLSIDE EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -11786,7 +12161,7 @@ Create one ultra-photorealistic portrait 5:8 Pinterest editorial still life of o
 
 <a id="prompt-ec-0025-tmall-luxury-catalog"></a>
 
-### No. 157: 文具与办公 — 切面玉绿色钢笔电商套图: TMALL LUXURY CATALOG
+### No. 162: 文具与办公 — 切面玉绿色钢笔电商套图: TMALL LUXURY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB-6857ff)
 
@@ -11850,7 +12225,7 @@ Create one ultra-photorealistic portrait 4:5 product photograph of a fictional u
 
 <a id="prompt-ec-0025-etsy-maker-provenance"></a>
 
-### No. 158: 文具与办公 — 切面玉绿色钢笔电商套图: ETSY MAKER PROVENANCE
+### No. 163: 文具与办公 — 切面玉绿色钢笔电商套图: ETSY MAKER PROVENANCE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -11914,7 +12289,7 @@ Create one tactile portrait 5:8 editorial photograph of the same fictional fount
 
 <a id="prompt-ec-0025-xiaohongshu-rain-day-writing"></a>
 
-### No. 159: 文具与办公 — 切面玉绿色钢笔电商套图: XIAOHONGSHU RAIN-DAY WRITING
+### No. 164: 文具与办公 — 切面玉绿色钢笔电商套图: XIAOHONGSHU RAIN-DAY WRITING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -11980,7 +12355,7 @@ Create one intimate portrait 5:8 photorealistic desk scene showing the same fict
 
 <a id="prompt-ec-0024-amazon-carryon-main-image"></a>
 
-### No. 160: 旅行与箱包 — 沙色登机箱旅行电商套图: AMAZON CARRY-ON MAIN IMAGE
+### No. 165: 旅行与箱包 — 沙色登机箱旅行电商套图: AMAZON CARRY-ON MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -12044,7 +12419,7 @@ Create one ultra-photorealistic portrait 5:8 catalog photograph of a fictional u
 
 <a id="prompt-ec-0024-shopify-airport-hero"></a>
 
-### No. 161: 旅行与箱包 — 沙色登机箱旅行电商套图: SHOPIFY AIRPORT HERO
+### No. 166: 旅行与箱包 — 沙色登机箱旅行电商套图: SHOPIFY AIRPORT HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -12108,7 +12483,7 @@ Create one cinematic portrait 4:5 architectural campaign photograph of the same 
 
 <a id="prompt-ec-0024-pinterest-packing-organization"></a>
 
-### No. 162: 旅行与箱包 — 沙色登机箱旅行电商套图: PINTEREST PACKING ORGANIZATION
+### No. 167: 旅行与箱包 — 沙色登机箱旅行电商套图: PINTEREST PACKING ORGANIZATION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -12172,7 +12547,7 @@ Create one photorealistic portrait 4:5 overhead packing story featuring the same
 
 <a id="prompt-ec-0023-amazon-claim-free-main-image"></a>
 
-### No. 163: 健身与健康生活 — 钴蓝植物蛋白粉电商套图: AMAZON CLAIM-FREE MAIN IMAGE
+### No. 168: 健身与健康生活 — 钴蓝植物蛋白粉电商套图: AMAZON CLAIM-FREE MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -12236,7 +12611,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of a fictional u
 
 <a id="prompt-ec-0023-tiktok-training-energy"></a>
 
-### No. 164: 健身与健康生活 — 钴蓝植物蛋白粉电商套图: TIKTOK TRAINING ENERGY
+### No. 169: 健身与健康生活 — 钴蓝植物蛋白粉电商套图: TIKTOK TRAINING ENERGY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -12300,7 +12675,7 @@ Create one kinetic portrait 5:8 social-native photograph featuring the same fict
 
 <a id="prompt-ec-0023-xiaohongshu-breakfast-flatlay"></a>
 
-### No. 165: 健身与健康生活 — 钴蓝植物蛋白粉电商套图: XIAOHONGSHU BREAKFAST FLAT LAY
+### No. 170: 健身与健康生活 — 钴蓝植物蛋白粉电商套图: XIAOHONGSHU BREAKFAST FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -12364,7 +12739,7 @@ Create one refined portrait 4:5 social-commerce breakfast flat lay centered on t
 
 <a id="prompt-ec-0022-amazon-home-main-image"></a>
 
-### No. 166: 炊具 — 森林绿珐琅铸铁锅电商套图: AMAZON HOME MAIN IMAGE
+### No. 171: 炊具 — 森林绿珐琅铸铁锅电商套图: AMAZON HOME MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -12428,7 +12803,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of a fictional u
 
 <a id="prompt-ec-0022-pinterest-mediterranean-still-life"></a>
 
-### No. 167: 炊具 — 森林绿珐琅铸铁锅电商套图: PINTEREST MEDITERRANEAN STILL LIFE
+### No. 172: 炊具 — 森林绿珐琅铸铁锅电商套图: PINTEREST MEDITERRANEAN STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -12492,7 +12867,7 @@ Create one portrait 5:8 photorealistic editorial image of the same fictional for
 
 <a id="prompt-ec-0022-xiaohongshu-cooking-ritual"></a>
 
-### No. 168: 炊具 — 森林绿珐琅铸铁锅电商套图: XIAOHONGSHU COOKING RITUAL
+### No. 173: 炊具 — 森林绿珐琅铸铁锅电商套图: XIAOHONGSHU COOKING RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -12556,7 +12931,7 @@ Create one portrait 4:5 appetizing social-commerce lifestyle photograph of the s
 
 <a id="prompt-ec-0021-amazon-clean-main-image"></a>
 
-### No. 169: 消费电子 — 午夜蓝无线耳机平台套图: AMAZON CLEAN MAIN IMAGE
+### No. 174: 消费电子 — 午夜蓝无线耳机平台套图: AMAZON CLEAN MAIN IMAGE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -12620,7 +12995,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of a fictional u
 
 <a id="prompt-ec-0021-best-buy-acoustic-feature"></a>
 
-### No. 170: 消费电子 — 午夜蓝无线耳机平台套图: BEST BUY ACOUSTIC FEATURE
+### No. 175: 消费电子 — 午夜蓝无线耳机平台套图: BEST BUY ACOUSTIC FEATURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
 
@@ -12684,7 +13059,7 @@ Create one dramatic ultra-photorealistic portrait 4:5 feature image of the same 
 
 <a id="prompt-ec-0021-tiktok-creator-session"></a>
 
-### No. 171: 消费电子 — 午夜蓝无线耳机平台套图: TIKTOK CREATOR SESSION
+### No. 176: 消费电子 — 午夜蓝无线耳机平台套图: TIKTOK CREATOR SESSION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -12748,7 +13123,7 @@ Create one portrait 4:5 social-native photorealistic campaign frame of one adult
 
 <a id="prompt-ec-0020-sephora-clean-catalog"></a>
 
-### No. 172: 美妆与护肤 — 雕塑感石榴红唇膏电商套图: SEPHORA CLEAN CATALOG
+### No. 177: 美妆与护肤 — 雕塑感石榴红唇膏电商套图: SEPHORA CLEAN CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
@@ -12812,7 +13187,7 @@ Create a single ultra-photorealistic portrait 4:5 product photograph of one fict
 
 <a id="prompt-ec-0020-tmall-oxblood-launch"></a>
 
-### No. 173: 美妆与护肤 — 雕塑感石榴红唇膏电商套图: TMALL OXBLOOD LAUNCH
+### No. 178: 美妆与护肤 — 雕塑感石榴红唇膏电商套图: TMALL OXBLOOD LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -12876,7 +13251,7 @@ Create a single ultra-photorealistic portrait 4:5 campaign still of the same fic
 
 <a id="prompt-ec-0020-instagram-flash-editorial"></a>
 
-### No. 174: 美妆与护肤 — 雕塑感石榴红唇膏电商套图: INSTAGRAM FLASH EDITORIAL
+### No. 179: 美妆与护肤 — 雕塑感石榴红唇膏电商套图: INSTAGRAM FLASH EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -12940,7 +13315,7 @@ Create a single photorealistic portrait 5:8 social-commerce beauty photograph fe
 
 <a id="prompt-ec-0019-shopify-travertine-hero"></a>
 
-### No. 175: 美妆与护肤 — 商品保真精華液背景改圖工作流程: SHOPIFY TRAVERTINE HERO
+### No. 180: 美妆与护肤 — 商品保真精華液背景改圖工作流程: SHOPIFY TRAVERTINE HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -13009,7 +13384,7 @@ Edit the supplied serum product image into one standalone premium Shopify produc
 
 <a id="prompt-ec-0019-instagram-night-launch"></a>
 
-### No. 176: 美妆与护肤 — 商品保真精華液背景改圖工作流程: INSTAGRAM NIGHT LAUNCH
+### No. 181: 美妆与护肤 — 商品保真精華液背景改圖工作流程: INSTAGRAM NIGHT LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -13078,7 +13453,7 @@ Edit the supplied serum product image into one standalone premium Instagram Shop
 
 <a id="prompt-ec-0018-variant-1"></a>
 
-### No. 177: 骑行 — 空气动力公路头盔三场景: AMAZON SPORTS CATALOG
+### No. 182: 骑行 — 空气动力公路头盔三场景: AMAZON SPORTS CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Sports](https://img.shields.io/badge/Platform-Amazon_Sports-6857ff)
 
@@ -13144,7 +13519,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0018-variant-2"></a>
 
-### No. 178: 骑行 — 空气动力公路头盔三场景: FEATURE AIRFLOW VISUAL
+### No. 183: 骑行 — 空气动力公路头盔三场景: FEATURE AIRFLOW VISUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-迪卡侬](https://img.shields.io/badge/Platform-%E8%BF%AA%E5%8D%A1%E4%BE%AC-6857ff)
 
@@ -13210,7 +13585,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0018-variant-3"></a>
 
-### No. 179: 骑行 — 空气动力公路头盔三场景: INSTAGRAM ACTION CAMPAIGN
+### No. 184: 骑行 — 空气动力公路头盔三场景: INSTAGRAM ACTION CAMPAIGN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -13276,7 +13651,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0017-variant-1"></a>
 
-### No. 180: 园艺与花器 — 钴蓝陶瓷花盆三场景: ETSY MAKER STORY
+### No. 185: 园艺与花器 — 钴蓝陶瓷花盆三场景: ETSY MAKER STORY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -13342,7 +13717,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0017-variant-2"></a>
 
-### No. 181: 园艺与花器 — 钴蓝陶瓷花盆三场景: WAYFAIR CATALOG
+### No. 186: 园艺与花器 — 钴蓝陶瓷花盆三场景: WAYFAIR CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -13408,7 +13783,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0017-variant-3"></a>
 
-### No. 182: 园艺与花器 — 钴蓝陶瓷花盆三场景: PINTEREST INTERIOR EDITORIAL
+### No. 187: 园艺与花器 — 钴蓝陶瓷花盆三场景: PINTEREST INTERIOR EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -13476,7 +13851,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0016-variant-1"></a>
 
-### No. 183: 茶饮与杂货 — 典礼级抹茶罐三场景: AMAZON GROCERY CATALOG
+### No. 188: 茶饮与杂货 — 典礼级抹茶罐三场景: AMAZON GROCERY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Grocery](https://img.shields.io/badge/Platform-Amazon_Grocery-6857ff)
 
@@ -13542,7 +13917,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0016-variant-2"></a>
 
-### No. 184: 茶饮与杂货 — 典礼级抹茶罐三场景: SHOPIFY TEA RITUAL
+### No. 189: 茶饮与杂货 — 典礼级抹茶罐三场景: SHOPIFY TEA RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -13608,7 +13983,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0016-variant-3"></a>
 
-### No. 185: 茶饮与杂货 — 典礼级抹茶罐三场景: XIAOHONGSHU ICED MATCHA
+### No. 190: 茶饮与杂货 — 典礼级抹茶罐三场景: XIAOHONGSHU ICED MATCHA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -13676,7 +14051,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0015-variant-1"></a>
 
-### No. 186: 床品与家纺 — 鼠尾草亚麻床品三场景: AMAZON HOME CATALOG
+### No. 191: 床品与家纺 — 鼠尾草亚麻床品三场景: AMAZON HOME CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
 
@@ -13742,7 +14117,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0015-variant-2"></a>
 
-### No. 187: 床品与家纺 — 鼠尾草亚麻床品三场景: SHOPIFY BEDROOM LIFESTYLE
+### No. 192: 床品与家纺 — 鼠尾草亚麻床品三场景: SHOPIFY BEDROOM LIFESTYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -13808,7 +14183,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0015-variant-3"></a>
 
-### No. 188: 床品与家纺 — 鼠尾草亚麻床品三场景: PINTEREST SLOW-LIVING EDITORIAL
+### No. 193: 床品与家纺 — 鼠尾草亚麻床品三场景: PINTEREST SLOW-LIVING EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -13874,7 +14249,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0014-variant-1"></a>
 
-### No. 189: 箱包与配饰 — 牛血红肩背包三场景: FARFETCH CATALOG
+### No. 194: 箱包与配饰 — 牛血红肩背包三场景: FARFETCH CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
@@ -13940,7 +14315,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0014-variant-2"></a>
 
-### No. 190: 箱包与配饰 — 牛血红肩背包三场景: TIKTOK SHOP STREET STYLE
+### No. 195: 箱包与配饰 — 牛血红肩背包三场景: TIKTOK SHOP STREET STYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -14006,7 +14381,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0014-variant-3"></a>
 
-### No. 191: 箱包与配饰 — 牛血红肩背包三场景: PINTEREST ARCHITECTURAL STILL LIFE
+### No. 196: 箱包与配饰 — 牛血红肩背包三场景: PINTEREST ARCHITECTURAL STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -14076,7 +14451,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0013-variant-1"></a>
 
-### No. 192: 腕表 — 青铜机械腕表三场景: CHRONO24 CATALOG
+### No. 197: 腕表 — 青铜机械腕表三场景: CHRONO24 CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Chrono24](https://img.shields.io/badge/Platform-Chrono24-6857ff)
 
@@ -14142,7 +14517,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no extr
 
 <a id="prompt-ec-0013-variant-2"></a>
 
-### No. 193: 腕表 — 青铜机械腕表三场景: TMALL LUXURY LAUNCH
+### No. 198: 腕表 — 青铜机械腕表三场景: TMALL LUXURY LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -14208,7 +14583,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no extr
 
 <a id="prompt-ec-0013-variant-3"></a>
 
-### No. 194: 腕表 — 青铜机械腕表三场景: INSTAGRAM EDITORIAL
+### No. 199: 腕表 — 青铜机械腕表三场景: INSTAGRAM EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -14274,7 +14649,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no extr
 
 <a id="prompt-ec-0012-variant-1"></a>
 
-### No. 195: 玩具与儿童用品 — 木质叠叠拱门玩具三场景: ETSY HANDMADE STORY
+### No. 200: 玩具与儿童用品 — 木质叠叠拱门玩具三场景: ETSY HANDMADE STORY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -14340,7 +14715,7 @@ Quality and safety constraints: exactly seven arch pieces, no readable text, no 
 
 <a id="prompt-ec-0012-variant-2"></a>
 
-### No. 196: 玩具与儿童用品 — 木质叠叠拱门玩具三场景: AMAZON CATALOG
+### No. 201: 玩具与儿童用品 — 木质叠叠拱门玩具三场景: AMAZON CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -14406,7 +14781,7 @@ Quality and safety constraints: exactly seven arch pieces, no readable text, no 
 
 <a id="prompt-ec-0012-variant-3"></a>
 
-### No. 197: 玩具与儿童用品 — 木质叠叠拱门玩具三场景: PINTEREST PLAYROOM EDITORIAL
+### No. 202: 玩具与儿童用品 — 木质叠叠拱门玩具三场景: PINTEREST PLAYROOM EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -14476,7 +14851,7 @@ Quality and safety constraints: exactly seven arch pieces, no readable text, no 
 
 <a id="prompt-ec-0011-variant-1"></a>
 
-### No. 198: 汽车配件 — 无线车载吸尘器三场景: AMAZON CATALOG
+### No. 203: 汽车配件 — 无线车载吸尘器三场景: AMAZON CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -14542,7 +14917,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0011-variant-2"></a>
 
-### No. 199: 汽车配件 — 无线车载吸尘器三场景: EBAY PRACTICAL USE
+### No. 204: 汽车配件 — 无线车载吸尘器三场景: EBAY PRACTICAL USE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-eBay](https://img.shields.io/badge/Platform-eBay-6857ff)
 
@@ -14608,7 +14983,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0011-variant-3"></a>
 
-### No. 200: 汽车配件 — 无线车载吸尘器三场景: TMALL TECHNOLOGY HERO
+### No. 205: 汽车配件 — 无线车载吸尘器三场景: TMALL TECHNOLOGY HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB-6857ff)
 
@@ -14674,7 +15049,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0010-variant-1"></a>
 
-### No. 201: 户外装备 — 徒步帐篷天气表现三场景: OUTDOOR RETAIL CATALOG
+### No. 206: 户外装备 — 徒步帐篷天气表现三场景: OUTDOOR RETAIL CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-户外零售](https://img.shields.io/badge/Platform-%E6%88%B7%E5%A4%96%E9%9B%B6%E5%94%AE-6857ff)
 
@@ -14740,7 +15115,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0010-variant-2"></a>
 
-### No. 202: 户外装备 — 徒步帐篷天气表现三场景: AMAZON WEATHER FEATURE
+### No. 207: 户外装备 — 徒步帐篷天气表现三场景: AMAZON WEATHER FEATURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -14806,7 +15181,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0010-variant-3"></a>
 
-### No. 203: 户外装备 — 徒步帐篷天气表现三场景: PINTEREST ADVENTURE EDITORIAL
+### No. 208: 户外装备 — 徒步帐篷天气表现三场景: PINTEREST ADVENTURE EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -14872,7 +15247,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0009-variant-1"></a>
 
-### No. 204: 宠物用品 — 设计感猫咪旅行包三场景: CHEWY CATALOG
+### No. 209: 宠物用品 — 设计感猫咪旅行包三场景: CHEWY CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
 
@@ -14938,7 +15313,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0009-variant-2"></a>
 
-### No. 205: 宠物用品 — 设计感猫咪旅行包三场景: INSTAGRAM SHOP LIFESTYLE
+### No. 210: 宠物用品 — 设计感猫咪旅行包三场景: INSTAGRAM SHOP LIFESTYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -15004,7 +15379,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0009-variant-3"></a>
 
-### No. 206: 宠物用品 — 设计感猫咪旅行包三场景: AMAZON FEATURE DETAIL
+### No. 211: 宠物用品 — 设计感猫咪旅行包三场景: AMAZON FEATURE DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -15070,7 +15445,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0008-variant-1"></a>
 
-### No. 207: 厨房电器 — 精品咖啡机电商三场景: AMAZON LISTING HERO
+### No. 212: 厨房电器 — 精品咖啡机电商三场景: AMAZON LISTING HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -15136,7 +15511,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0008-variant-2"></a>
 
-### No. 208: 厨房电器 — 精品咖啡机电商三场景: SHOPIFY MORNING LIFESTYLE
+### No. 213: 厨房电器 — 精品咖啡机电商三场景: SHOPIFY MORNING LIFESTYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -15202,7 +15577,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0008-variant-3"></a>
 
-### No. 209: 厨房电器 — 精品咖啡机电商三场景: XIAOHONGSHU COFFEE RITUAL
+### No. 214: 厨房电器 — 精品咖啡机电商三场景: XIAOHONGSHU COFFEE RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
 
@@ -15268,7 +15643,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0007-variant-1"></a>
 
-### No. 210: 鞋履 — 平台原生越野跑鞋三场景: AMAZON FASHION CATALOG
+### No. 215: 鞋履 — 平台原生越野跑鞋三场景: AMAZON FASHION CATALOG
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -15334,7 +15709,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0007-variant-2"></a>
 
-### No. 211: 鞋履 — 平台原生越野跑鞋三场景: TIKTOK SHOP ACTION
+### No. 216: 鞋履 — 平台原生越野跑鞋三场景: TIKTOK SHOP ACTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -15400,7 +15775,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0007-variant-3"></a>
 
-### No. 212: 鞋履 — 平台原生越野跑鞋三场景: PINTEREST MATERIAL EDITORIAL
+### No. 217: 鞋履 — 平台原生越野跑鞋三场景: PINTEREST MATERIAL EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -15466,7 +15841,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0006-variant-1"></a>
 
-### No. 213: 珠宝 — 博物馆级祖母绿戒指三场景: TMALL LUXURY LAUNCH
+### No. 218: 珠宝 — 博物馆级祖母绿戒指三场景: TMALL LUXURY LAUNCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -15532,7 +15907,7 @@ Quality and safety constraints: pristine clean jewelry surfaces; no smudges or f
 
 <a id="prompt-ec-0006-variant-2"></a>
 
-### No. 214: 珠宝 — 博物馆级祖母绿戒指三场景: SHOPIFY ATELIER DETAIL
+### No. 219: 珠宝 — 博物馆级祖母绿戒指三场景: SHOPIFY ATELIER DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -15598,7 +15973,7 @@ Quality and safety constraints: pristine clean jewelry surfaces; no smudges or f
 
 <a id="prompt-ec-0006-variant-3"></a>
 
-### No. 215: 珠宝 — 博物馆级祖母绿戒指三场景: EDITORIAL WATER CAUSTIC
+### No. 220: 珠宝 — 博物馆级祖母绿戒指三场景: EDITORIAL WATER CAUSTIC
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -15664,7 +16039,7 @@ Quality and safety constraints: pristine clean jewelry surfaces; no smudges or f
 
 <a id="prompt-ec-0005-variant-1"></a>
 
-### No. 216: 家居与家具 — 建筑感模块沙发三场景: WAYFAIR CONVERSION ROOM
+### No. 221: 家居与家具 — 建筑感模块沙发三场景: WAYFAIR CONVERSION ROOM
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
@@ -15730,7 +16105,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0005-variant-2"></a>
 
-### No. 217: 家居与家具 — 建筑感模块沙发三场景: PINTEREST ARCHITECTURAL EDITORIAL
+### No. 222: 家居与家具 — 建筑感模块沙发三场景: PINTEREST ARCHITECTURAL EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -15796,7 +16171,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0005-variant-3"></a>
 
-### No. 218: 家居与家具 — 建筑感模块沙发三场景: SHOPIFY MATERIAL STORY
+### No. 223: 家居与家具 — 建筑感模块沙发三场景: SHOPIFY MATERIAL STORY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -15870,7 +16245,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 
 <a id="prompt-ec-0004-variant-1"></a>
 
-### No. 219: 食品与饮料 — 高食欲感通心粉外卖三场景: DELIVERY APP THUMB-STOPPER
+### No. 224: 食品与饮料 — 高食欲感通心粉外卖三场景: DELIVERY APP THUMB-STOPPER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
 
@@ -15936,7 +16311,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0004-variant-2"></a>
 
-### No. 220: 食品与饮料 — 高食欲感通心粉外卖三场景: DELIVEROO EDITORIAL TABLE
+### No. 225: 食品与饮料 — 高食欲感通心粉外卖三场景: DELIVEROO EDITORIAL TABLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Deliveroo](https://img.shields.io/badge/Platform-Deliveroo-6857ff)
 
@@ -16002,7 +16377,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0004-variant-3"></a>
 
-### No. 221: 食品与饮料 — 高食欲感通心粉外卖三场景: MEITUAN SOCIAL PROMO
+### No. 226: 食品与饮料 — 高食欲感通心粉外卖三场景: MEITUAN SOCIAL PROMO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-美团](https://img.shields.io/badge/Platform-%E7%BE%8E%E5%9B%A2-6857ff)
 
@@ -16072,7 +16447,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0003-variant-1"></a>
 
-### No. 222: 消费电子 — 多平台手机转化三场景: AMAZON-STYLE PRODUCT-ONLY HERO
+### No. 227: 消费电子 — 多平台手机转化三场景: AMAZON-STYLE PRODUCT-ONLY HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
@@ -16138,7 +16513,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0003-variant-2"></a>
 
-### No. 223: 消费电子 — 多平台手机转化三场景: AMAZON A+ CAMERA ENGINEERING
+### No. 228: 消费电子 — 多平台手机转化三场景: AMAZON A+ CAMERA ENGINEERING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon +1](https://img.shields.io/badge/Platform-Amazon_%2B1-6857ff)
 
@@ -16204,7 +16579,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0003-variant-3"></a>
 
-### No. 224: 消费电子 — 多平台手机转化三场景: JD/TMALL WATER-RESISTANCE HERO
+### No. 229: 消费电子 — 多平台手机转化三场景: JD/TMALL WATER-RESISTANCE HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-京东 +1](https://img.shields.io/badge/Platform-%E4%BA%AC%E4%B8%9C_%2B1-6857ff)
 
@@ -16270,7 +16645,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0002-variant-1"></a>
 
-### No. 225: 服装 — 社交平台原生机能夹克三场景: TIKTOK STREET ENERGY
+### No. 230: 服装 — 社交平台原生机能夹克三场景: TIKTOK STREET ENERGY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -16336,7 +16711,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0002-variant-2"></a>
 
-### No. 226: 服装 — 社交平台原生机能夹克三场景: DROP CULTURE CLOSE-UP
+### No. 231: 服装 — 社交平台原生机能夹克三场景: DROP CULTURE CLOSE-UP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -16402,7 +16777,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0002-variant-3"></a>
 
-### No. 227: 服装 — 社交平台原生机能夹克三场景: SHOPIFY EDITORIAL
+### No. 232: 服装 — 社交平台原生机能夹克三场景: SHOPIFY EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -16470,7 +16845,7 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 
 <a id="prompt-ec-0001-variant-1"></a>
 
-### No. 228: 美妆与护肤 — 平台原生精华液三场景艺术指导: WATER SCULPTURE
+### No. 233: 美妆与护肤 — 平台原生精华液三场景艺术指导: WATER SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -16536,7 +16911,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0001-variant-2"></a>
 
-### No. 229: 美妆与护肤 — 平台原生精华液三场景艺术指导: BOTANICAL LAB
+### No. 234: 美妆与护肤 — 平台原生精华液三场景艺术指导: BOTANICAL LAB
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-天猫](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB-6857ff)
 
@@ -16602,7 +16977,7 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 
 <a id="prompt-ec-0001-variant-3"></a>
 
-### No. 230: 美妆与护肤 — 平台原生精华液三场景艺术指导: NIGHT REPAIR
+### No. 235: 美妆与护肤 — 平台原生精华液三场景艺术指导: NIGHT REPAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -16715,4 +17090,4 @@ Submit a prompt through the GitHub Issue form. Maintainers review attribution, r
 
 **[🚀 在 PixPix 中體驗](https://www.pixpix.com/)** • **[提交新提示詞](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ 為倉庫加 Star](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
 
-本 README 由程式自動生成。最後更新： 2026-07-23T00:00:00.000Z
+本 README 由程式自動生成。最後更新： 2026-07-27T00:00:00.000Z
