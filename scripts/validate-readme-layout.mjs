@@ -9,11 +9,13 @@ const pixPixUrl = "https://www.pixpix.com/";
 const prompts = approvedPrompts();
 const entryCount = prompts.reduce((sum, prompt) => sum + prompt.variants.length, 0);
 const featuredCount = Math.min(6, prompts.filter((prompt) => prompt.featured).length);
+const latestCount = Math.min(5, entryCount);
 const requiredSectionIds = [
   "try-in-pixpix",
   "table-of-contents",
   "what-is-library",
   "statistics",
+  "latest-additions",
   "featured-prompts",
   "all-prompts",
   "how-to-contribute",
@@ -42,13 +44,23 @@ for (const locale of locales) {
   }
 
   const numberedEntries = markdown.match(/^### No\. \d+:/gm)?.length ?? 0;
-  if (numberedEntries !== entryCount + featuredCount) {
-    failures.push(`${locale.file}: expected ${entryCount + featuredCount} visible prompt entries, found ${numberedEntries}`);
+  if (numberedEntries !== latestCount + featuredCount) {
+    failures.push(`${locale.file}: expected ${latestCount + featuredCount} expanded homepage prompt entries, found ${numberedEntries}`);
   }
 
   const pixPixLinks = markdown.split(pixPixUrl).length - 1;
-  if (pixPixLinks < entryCount + featuredCount + 4) {
-    failures.push(`${locale.file}: expected PixPix links for every prompt entry and page CTA, found ${pixPixLinks}`);
+  if (pixPixLinks < latestCount + featuredCount + 4) {
+    failures.push(`${locale.file}: expected PixPix links for every expanded prompt entry and page CTA, found ${pixPixLinks}`);
+  }
+
+  const collectionLinks = new Set(markdown.match(/catalog\/ec-[^)]+\.md/g) ?? []);
+  if (collectionLinks.size !== prompts.length) {
+    failures.push(`${locale.file}: expected ${prompts.length} unique catalog links, found ${collectionLinks.size}`);
+  }
+
+  const homepagePreviewRefs = markdown.match(/assets\/prompts\/[^)\s]+\.png/g) ?? [];
+  if (homepagePreviewRefs.length >= 100) {
+    failures.push(`${locale.file}: homepage contains ${homepagePreviewRefs.length} prompt preview references; keep below GitHub's 100-image rendering boundary`);
   }
 
   if (!markdown.includes(`[![ecommerce-gpt-image-prompts cover](assets/cover.png)](${pixPixUrl})`)) {
@@ -60,10 +72,24 @@ for (const locale of locales) {
 }
 
 for (const prompt of prompts) {
+  const catalogPath = path.join(root, "catalog", `${prompt.id}-${prompt.slug}.md`);
+  if (!fs.existsSync(catalogPath)) {
+    failures.push(`${prompt.id}: missing generated catalog page`);
+    continue;
+  }
+  const catalogMarkdown = fs.readFileSync(catalogPath, "utf8");
+  const catalogEntries = catalogMarkdown.match(/^### No\. \d+:/gm)?.length ?? 0;
+  if (catalogEntries !== prompt.variants.length) {
+    failures.push(`${prompt.id}: expected ${prompt.variants.length} catalog entries, found ${catalogEntries}`);
+  }
   for (const variant of prompt.variants) {
     for (const imagePath of [variant.sample?.before, variant.sample?.after].filter(Boolean)) {
       const absolutePath = path.join(root, imagePath);
       if (!fs.existsSync(absolutePath)) failures.push(`${prompt.id}/${variant.id}: missing preview ${imagePath}`);
+      const catalogImagePath = `../${imagePath}`;
+      if (!catalogMarkdown.includes(`](${catalogImagePath})`)) {
+        failures.push(`${prompt.id}/${variant.id}: catalog page does not display ${catalogImagePath}`);
+      }
     }
   }
 }
@@ -73,4 +99,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log(`Validated ${locales.length} README editions, ${entryCount} prompt entries, and PixPix experience links.`);
+console.log(`Validated ${locales.length} README editions, ${prompts.length} catalog pages, ${entryCount} prompt entries, and PixPix experience links.`);

@@ -12,6 +12,6 @@
     "validate": "node scripts/validate-data.mjs",
     "validate:readmes": "node scripts/validate-readme-layout.mjs",
     "generate": "npm run build:data && node scripts/generate-readmes.mjs",
-    "check": "npm run generate && npm run validate && npm run validate:readmes && git diff --exit-code -- data/prompts.json README*.md"
+    "check": "npm run generate && npm run validate && npm run validate:readmes && git diff --exit-code -- data/prompts.json README*.md catalog/*.md"
   }
 }

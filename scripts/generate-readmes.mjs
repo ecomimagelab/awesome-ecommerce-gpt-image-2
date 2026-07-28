@@ -13,6 +13,8 @@ const REPO_URL = "https://github.com/ecomimagelab/ecommerce-gpt-image-prompts";
 const PIXPIX_URL = "https://www.pixpix.com/";
 const SUBMIT_URL = `${REPO_URL}/issues/new?template=submit-prompt.yml`;
 const FEATURED_LIMIT = 6;
+const LATEST_LIMIT = 5;
+const CATALOG_DIR = "catalog";
 
 const escapeTable = (value) => String(value).replaceAll("|", "\\|").replaceAll("\n", " ");
 const escapeHtml = (value) => String(value)
@@ -21,6 +23,11 @@ const escapeHtml = (value) => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 const entryKey = (entry) => `${entry.prompt.id}-${entry.variant.id}`;
+const withPrefix = (value, prefix = "") => {
+  if (!value || !prefix || /^(?:[a-z]+:|#|\/)/i.test(value)) return value;
+  return `${prefix}${value}`;
+};
+const collectionFile = (prompt) => `${CATALOG_DIR}/${prompt.id}-${prompt.slug}.md`;
 
 const platformCount = new Set(prompts.flatMap((prompt) => prompt.platforms)).size;
 const variantCount = prompts.reduce((sum, prompt) => sum + prompt.variants.length, 0);
@@ -41,6 +48,7 @@ const featuredEntries = entries
   .filter((entry) => entry.prompt.featured
     && entry.variant.id === (entry.prompt.featuredVariantId ?? entry.prompt.variants[0].id))
   .slice(0, FEATURED_LIMIT);
+const latestEntries = entries.slice(0, LATEST_LIMIT);
 const featuredKeys = new Set(featuredEntries.map(entryKey));
 
 const extraStrings = {
@@ -70,6 +78,12 @@ const extraStrings = {
     aspectRatio: "Aspect ratio",
     promptCollection: "Product collection",
     negativeConstraints: "Negative constraints",
+    latestAdditions: "Latest additions",
+    latestAdditionsNote: "Every newly published prompt appears here first with its complete prompt and generated preview.",
+    openCollection: "Open full collection",
+    preview: "Preview",
+    collection: "Collection",
+    promptCount: "Prompts",
   },
   zh: {
     totalVariants: "提示词总数",
@@ -127,8 +141,29 @@ const extraStrings = {
   },
 };
 
+const latestStrings = {
+  zh: {
+    latestAdditions: "新增内容",
+    latestAdditionsNote: "每次新发布的提示词都会优先完整展示在这里，并附上准确提示词和真实生成预览图。",
+    openCollection: "查看完整系列",
+    preview: "预览图",
+    collection: "商品系列",
+    promptCount: "提示词数量",
+  },
+  "zh-TW": {
+    latestAdditions: "新增內容",
+    latestAdditionsNote: "每次新發佈的提示詞都會優先完整展示在這裡，並附上準確提示詞和真實生成預覽圖。",
+    openCollection: "查看完整系列",
+    preview: "預覽圖",
+    collection: "商品系列",
+    promptCount: "提示詞數量",
+  },
+};
+
 function stringsFor(locale) {
-  return {...locale.strings, ...(extraStrings[locale.code] ?? extraStrings[locale.code.split("-")[0]] ?? extraStrings.en)};
+  const base = extraStrings[locale.code] ?? extraStrings[locale.code.split("-")[0]] ?? extraStrings.en;
+  const additions = latestStrings[locale.code] ?? latestStrings[locale.code.split("-")[0]] ?? {};
+  return {...locale.strings, ...extraStrings.en, ...base, ...additions};
 }
 
 function shieldPart(value) {
@@ -174,7 +209,7 @@ function authorLink(prompt) {
   return prompt.author.url ? `[${prompt.author.name}](${prompt.author.url})` : prompt.author.name;
 }
 
-function renderGeneratedImages(entry, locale) {
+function renderGeneratedImages(entry, locale, pathPrefix = "") {
   const {variant} = entry;
   const s = stringsFor(locale);
   const blocks = [];
@@ -183,7 +218,7 @@ function renderGeneratedImages(entry, locale) {
     blocks.push(
       `##### ${s.before}`,
       "",
-      `![${escapeHtml(`${variant.sample.alt} before`)}](${variant.sample.before})`,
+      `![${escapeHtml(`${variant.sample.alt} before`)}](${withPrefix(variant.sample.before, pathPrefix)})`,
       "",
     );
   }
@@ -192,7 +227,7 @@ function renderGeneratedImages(entry, locale) {
     blocks.push(
       `##### ${s.image} 1`,
       "",
-      `![${escapeHtml(variant.sample.alt)}](${variant.sample.after})`,
+      `![${escapeHtml(variant.sample.alt)}](${withPrefix(variant.sample.after, pathPrefix)})`,
       "",
     );
   }
@@ -200,11 +235,11 @@ function renderGeneratedImages(entry, locale) {
   return blocks.join("\n");
 }
 
-function renderProductionDetails(entry, locale) {
+function renderProductionDetails(entry, locale, pathPrefix = "") {
   const {prompt, variant} = entry;
   const s = stringsFor(locale);
   const references = prompt.source.references ?? [];
-  const collectionFile = `data/prompts/${prompt.id}-${prompt.slug}.json`;
+  const promptDataFile = withPrefix(`data/prompts/${prompt.id}-${prompt.slug}.json`, pathPrefix);
 
   return [
     "<details>",
@@ -226,16 +261,16 @@ function renderProductionDetails(entry, locale) {
     "",
     variant.sample?.provenance ? `- ${variant.sample.provenance}` : "",
     prompt.source.notes ? `- ${prompt.source.notes}` : "",
-    ...references.map((reference) => `- [${reference.type}](${reference.url})`),
+    ...references.map((reference) => `- [${reference.type}](${withPrefix(reference.url, pathPrefix)})`),
     `- **${s.policy}:** ${prompt.platformPolicy.note}`,
-    `- **${s.promptCollection}:** [${prompt.id}](${collectionFile})`,
+    `- **${s.promptCollection}:** [${prompt.id}](${promptDataFile})`,
     "",
     "</details>",
     "",
   ].filter((line, index, all) => line !== "" || all[index - 1] !== "").join("\n");
 }
 
-function renderEntry(entry, locale, number, section) {
+function renderEntry(entry, locale, number, section, pathPrefix = "") {
   const {prompt, variant} = entry;
   const s = stringsFor(locale);
   const localized = localizedPrompt(prompt, locale);
@@ -274,7 +309,7 @@ function renderEntry(entry, locale, number, section) {
     "",
     `#### ${s.previews}`,
     "",
-    renderGeneratedImages(entry, locale),
+    renderGeneratedImages(entry, locale, pathPrefix),
     `#### ${s.details}`,
     "",
     `- **${s.author}:** ${authorLink(prompt)}`,
@@ -284,12 +319,51 @@ function renderEntry(entry, locale, number, section) {
     `- **${s.platforms}:** ${labels("platforms", variant.platforms, locale)}`,
     `- **${s.license}:** ${variant.sample?.license ?? prompt.license}`,
     "",
-    renderProductionDetails(entry, locale),
+    renderProductionDetails(entry, locale, pathPrefix),
     `**[🚀 ${s.tryItNow} →](${PIXPIX_URL})**`,
     "",
     "---",
     "",
   ].filter((line, index, all) => line !== "" || all[index - 1] !== "").join("\n");
+}
+
+function renderCatalogTable(locale) {
+  const s = stringsFor(locale);
+  const orderedPrompts = [...prompts].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id));
+  return [
+    `| ${s.preview} | ${s.collection} | ${s.category} | ${s.promptCount} |`,
+    "|---|---|---|---:|",
+    ...orderedPrompts.map((prompt) => {
+      const localized = localizedPrompt(prompt, locale);
+      const href = collectionFile(prompt);
+      const preview = prompt.variants.find((variant) => variant.sample?.after)?.sample;
+      const previewCell = preview
+        ? `[![${escapeHtml(preview.alt)}](${preview.after})](${href})`
+        : "—";
+      return `| ${previewCell} | [**${escapeTable(localized.title)}**](${href})<br>${escapeTable(prompt.publishedAt)} | ${escapeTable(label("categories", prompt.category, locale))} | **${prompt.variants.length}** |`;
+    }),
+  ].join("\n");
+}
+
+function renderCollection(prompt) {
+  const locale = locales.find((item) => item.code === "en") ?? locales[0];
+  const localized = localizedPrompt(prompt, locale);
+  const promptEntries = prompt.variants.map((variant, variantIndex) => ({prompt, variant, variantIndex}));
+  return [
+    "<!-- AUTO-GENERATED FILE. EDIT data/prompts/*.json OR scripts/generate-readmes.mjs INSTEAD. -->",
+    "",
+    `[← Back to the main library](../README.md) · [Try in PixPix](${PIXPIX_URL})`,
+    "",
+    `# ${localized.title}`,
+    "",
+    localized.description,
+    "",
+    `> ${prompt.variants.length} production-ready prompts · ${label("categories", prompt.category, locale)} · Published ${prompt.publishedAt}`,
+    "",
+    renderEntryList(promptEntries, locale, "prompt", false, "../"),
+    `[← Back to the main library](../README.md) · [Try in PixPix](${PIXPIX_URL})`,
+    "",
+  ].join("\n");
 }
 
 function countBy(values) {
@@ -303,7 +377,7 @@ function browseLinkLine(title, dimension, items, locale) {
   return [`- **${title}**`, `  - ${links.join(" · ")}`].join("\n");
 }
 
-function renderEntryList(list, locale, section, includeBrowseAnchors = false) {
+function renderEntryList(list, locale, section, includeBrowseAnchors = false, pathPrefix = "") {
   const seenCategories = new Set();
   const seenUseCases = new Set();
   const seenPlatforms = new Set();
@@ -326,7 +400,7 @@ function renderEntryList(list, locale, section, includeBrowseAnchors = false) {
         }
       }
     }
-    blocks.push(renderEntry(entry, locale, index + 1, section));
+    blocks.push(renderEntry(entry, locale, index + 1, section, pathPrefix));
   });
 
   return blocks.join("\n");
@@ -392,6 +466,7 @@ function render(locale) {
     `- [✨ ${s.tryInPixPix}](#try-in-pixpix)`,
     `- [${s.whatIsLibrary}](#what-is-library)`,
     `- [${s.statistics}](#statistics)`,
+    `- [${s.latestAdditions}](#latest-additions)`,
     `- [${s.featured}](#featured-prompts)`,
     `- [${s.allPrompts}](#all-prompts)`,
     `- [${s.howToContribute}](#how-to-contribute)`,
@@ -433,6 +508,15 @@ function render(locale) {
     "",
     "---",
     "",
+    '<a id="latest-additions"></a>',
+    "",
+    `## ${s.latestAdditions}`,
+    "",
+    `> ${s.latestAdditionsNote}`,
+    "",
+    renderEntryList(latestEntries, locale, "latest"),
+    "---",
+    "",
     '<a id="featured-prompts"></a>',
     "",
     `## ${s.featured}`,
@@ -446,7 +530,10 @@ function render(locale) {
     "",
     `> ${s.sortedNewest}`,
     "",
-    renderEntryList(entries, locale, "prompt", true),
+    renderCatalogTable(locale),
+    "",
+    `> ${s.totalVariants}: **${variantCount}** · ${s.openCollection}: click any preview or collection title.`,
+    "",
     '<a id="how-to-contribute"></a>',
     "",
     `## ${s.howToContribute}`,
@@ -505,3 +592,9 @@ for (const locale of locales) {
   fs.writeFileSync(path.join(root, locale.file), render(locale), "utf8");
   console.log(`Generated ${locale.file}`);
 }
+
+fs.mkdirSync(path.join(root, CATALOG_DIR), {recursive: true});
+for (const prompt of prompts) {
+  fs.writeFileSync(path.join(root, collectionFile(prompt)), renderCollection(prompt), "utf8");
+}
+console.log(`Generated ${prompts.length} prompt collection pages in ${CATALOG_DIR}/`);
