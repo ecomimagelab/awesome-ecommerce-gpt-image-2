@@ -89,7 +89,7 @@ Each visible entry pairs one copy-ready prompt with the preview generated from t
 | Generated preview images | **235** |
 | Industries | **22** |
 | Platforms | **29** |
-| Last updated | **2026-07-27** |
+| Last updated | **2026-07-28** |
 
 ---
 
@@ -898,13 +898,15 @@ Use case: product-mockup.
 Asset type: social creative for instagram shop.
 Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one premium silk scarf.
 Product design: one fictional unbranded 90 cm square silk-twill scarf with a deep sapphire field, a hand-drawn ivory ginkgo-leaf border, four burnt-orange corner medallions, a narrow ivory outer keyline, and hand-rolled edges.
-Scene/backdrop: An elegant adult woman in a plain ivory sleeveless column dress holds one corner while a controlled breeze lifts the scarf behind her against a muted moss-green wall.
-Composition/framing: Use a three-quarter fashion portrait with her complete head, hands, and upper body visible; the scarf forms a dynamic diagonal while its border and two orange medallions remain readable.
+Scene/backdrop: An elegant adult woman in a plain ivory sleeveless column dress stands against a muted moss-green plaster wall while a controlled breeze carries the scarf outward to camera right.
+Pose/anatomy: Use a relaxed three-quarter stance with the torso turned about 30 degrees toward camera and the face looking naturally toward camera. Keep both shoulders and both upper-arm-to-shoulder joints fully visible. Her right upper arm stays close to her side, her right elbow bends forward naturally about 90 degrees, and her right hand grips exactly one upper scarf corner in front of her right shoulder. Her left arm rests naturally along her torso with the complete left hand visible beside her hip. Show exactly two anatomically correct arms and two hands with believable wrists, elbows, fingers, and joint directions.
+Scarf placement: From the visibly gripped corner, let the scarf form one elegant wind curve entirely beside and in front of the body. Never let fabric hide a shoulder, elbow, wrist, or arm-to-torso connection, and never make a limb appear to emerge from behind the scarf.
+Composition/framing: Use a vertical three-quarter fashion portrait with the complete head, both shoulders, both elbows, both wrists, both hands, torso, and most of the scarf visible. Place the model in the left two-fifths and let the scarf flow into the right three-fifths; keep at least two orange medallions and enough border clearly readable.
 Lighting/mood: Warm directional window light with a crisp flash lift, natural adult skin, subtle film grain, and tactile moving silk.
 Materials/textures: Render lustrous silk twill, crisp hand-rolled hems, saturated ink, fluid drape, and realistic fold highlights with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
 Product invariants: Preserve the same sapphire field, ivory ginkgo border, four burnt-orange corner medallions, square proportions, and narrow ivory keyline.
 Constraints: Keep the print geometry coherent across folds and never invent lettering or a monogram. Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No child, extra scarf, wind-obscured face, distorted fingers, branded dress, hat, jewelry distraction, or flying detached fabric. No brand mark, letters, extra scarf, changed print, floral roses, fringe, polyester shine, torn hem, missing corner medallion, duplicated fabric, or impossible fold continuity. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+Avoid: No child, extra person, extra arm, extra hand, missing hand, hidden limb connection, impossible shoulder rotation, dislocated elbow, distorted or duplicated fingers, fused hand and cloth, fabric passing through the body, wind-obscured face, branded dress, hat, jewelry distraction, or flying detached fabric. No brand mark, letters, extra scarf, changed print, floral roses, fringe, polyester shine, torn hem, missing corner medallion, duplicated fabric, or impossible fold continuity. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
 ```
 
 #### Anteprime generate
@@ -1072,4 +1074,4 @@ Repository-authored content is licensed under [CC BY 4.0](LICENSE). Individual e
 
 **[🚀 Prova in PixPix](https://www.pixpix.com/)** • **[Submit a New Prompt](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ Star this repo](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
 
-This README is automatically generated. Last updated: 2026-07-27T00:00:00.000Z
+This README is automatically generated. Last updated: 2026-07-28T00:00:00.000Z
