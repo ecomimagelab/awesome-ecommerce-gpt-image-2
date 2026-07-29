@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0066",
+  "slug": "rainbow-balancing-stones-playroom",
+  "model": "gpt-image-2",
+  "title": "Rainbow Wooden Balancing Stones Playroom",
+  "description": "A bright Shopee catalog creative with exactly eleven tactile wooden stones: eight in a gravity-aware tower and three loose pieces in a colorful contemporary playroom.",
+  "prompt": "Create a sophisticated kids-toy catalog scene for one fictional eleven-piece wooden balancing-stone set, with exact piece count, stable contact points, and tactile child-safe materials.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "toys-and-kids",
+  "useCases": ["catalog-image"],
+  "styles": ["bright-playful", "handmade-tactile", "editorial"],
+  "backgrounds": ["color-studio"],
+  "platforms": ["shopee"],
+  "aspectRatios": ["4:5"],
+  "assetPurpose": "catalog-image",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded toy; use owned product photography and verify applicable toy-safety claims when adapting it."
+  },
+  "productInvariants": [
+    "Preserve exactly eleven faceted wooden stones in coral, saffron, sky blue, mint, plum, and natural beech.",
+    "Arrange exactly eight stones in one stable tower and exactly three loose stones on the floor.",
+    "Keep every piece fully visible, with softly rounded edges, visible wood grain, and physically believable contact shadows."
+  ],
+  "negativePrompt": "No child, adult, hand, letter block, extra toy, second tower, extra stone, missing stone, floating piece, impossible balance, sharp edge, damaged paint, plastic texture, face, hole, printed mark, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+  "variants": [
+    {
+      "id": "shopee-color-playroom",
+      "title": "SHOPEE COLOR PLAYROOM",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": ["shopee"],
+      "background": "color-studio",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: product-mockup.\nAsset type: Shopee kids-toy vertical catalog creative, portrait 4:5.\nPrimary request: Create a bright premium product photograph of one fictional unbranded open-ended wooden balancing-stone toy set arranged as a playful but physically stable tower.\nSubject: Show exactly eleven faceted wooden balancing stones in graduated sizes using coral, saffron, sky blue, mint, plum, and natural beech, with visible wood grain and softly rounded safe edges. Arrange eight stones into one stable asymmetrical tower and place three loose stones on the floor beside it. Every stone must be fully visible and physically plausible, with no impossible hovering.\nScene/backdrop: Use a sunny contemporary playroom with a warm cream floor, a large apricot color-block wall, one soft semicircle of aqua in the far background, no shelves, and no other toys.\nStyle/medium: Use sophisticated children's-design catalog photography, bright playful color, real tactile wood, and gentle editorial polish.\nComposition/framing: Use a portrait 4:5 child-eye-level camera. Center the full tower in the lower two-thirds, keep all eleven stones visible, preserve clean negative space above, and crop no pieces.\nLighting/mood: Use crisp soft daylight from one side, cheerful but restrained color, and natural contact shadows.\nMaterials/textures: Render matte child-safe paint, subtle beech grain, gently sanded edges, warm plaster, and a clean linoleum floor.\nProduct invariants: Preserve exactly eleven stones total, with eight in one tower and three loose beside it.\nConstraints: The tower must obey gravity with clear contact points; pieces are large enough to avoid a miniature appearance and have no holes, faces, or printed markings.\nAvoid: No child, adult, hands, blocks with letters, extra toys, second tower, floating piece, impossible balance, sharp edges, damaged paint, plastic texture, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/toys-rainbow-balancing-stones/preview-1.png",
+        "alt": "Eleven colorful wooden balancing stones arranged in a sunny playroom",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "彩虹木质平衡石游戏室目录图",
+      "description": "面向 Shopee 的明亮玩具目录创意，精确呈现十一块有木纹的平衡石：八块组成稳定塔形，三块散放在旁边。"
+    }
+  }
+}

@@ -38,9 +38,9 @@ Copy any prompt from this library into PixPix to create or edit e-commerce image
 - **Industries**
   - [Automotive accessories](#categories-automotive-accessories) · [Bags and accessories](#categories-bags-and-accessories) · [Beauty and skincare](#categories-beauty) · [Bedding and textiles](#categories-bedding-and-textiles) · [Consumer electronics](#categories-consumer-electronics) · [Cookware](#categories-cookware) · [Cycling](#categories-cycling) · [Fashion](#categories-fashion) · [Fitness and wellness](#categories-fitness-and-wellness) · [Food and beverage](#categories-food-and-beverage) · [Footwear](#categories-footwear) · [Garden and planters](#categories-garden-and-planters) · [Home and furniture](#categories-home-and-furniture) · [Jewelry](#categories-jewelry) · [Kitchen appliances](#categories-kitchen-appliances) · [Outdoor gear](#categories-outdoor-gear) · [Pet supplies](#categories-pet-supplies) · [Stationery and office](#categories-stationery-and-office) · [Tea and grocery](#categories-tea-and-grocery) · [Toys and kids](#categories-toys-and-kids) · [Travel and luggage](#categories-travel-and-luggage) · [Watches](#categories-watches)
 - **Use Cases**
-  - [Branded hero](#usecases-branded-hero) · [Lifestyle scene](#usecases-lifestyle-scene) · [Marketplace main image](#usecases-main-image) · [Social commerce ad](#usecases-social-ad) · [On-model](#usecases-on-model) · [Feature visual](#usecases-feature-callout) · [Catalog image](#usecases-catalog-image) · [Detail and macro](#usecases-detail-macro)
+  - [Lifestyle scene](#usecases-lifestyle-scene) · [Branded hero](#usecases-branded-hero) · [Marketplace main image](#usecases-main-image) · [Social commerce ad](#usecases-social-ad) · [On-model](#usecases-on-model) · [Feature visual](#usecases-feature-callout) · [Catalog image](#usecases-catalog-image) · [Detail and macro](#usecases-detail-macro)
 - **Platforms**
-  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [Xiaohongshu](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [Tmall Luxury](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [Tmall](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [Chewy](#platforms-chewy) · [Decathlon](#platforms-decathlon) · [Outdoor retail](#platforms-outdoor-retail) · [DoorDash](#platforms-doordash) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [eBay](#platforms-ebay) · [JD](#platforms-jd) · [Meituan](#platforms-meituan) · [Shopee](#platforms-shopee) · [Uber Eats](#platforms-uber-eats)
+  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [Xiaohongshu](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [Tmall Luxury](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [Tmall](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [Decathlon](#platforms-decathlon) · [Chewy](#platforms-chewy) · [Outdoor retail](#platforms-outdoor-retail) · [DoorDash](#platforms-doordash) · [Shopee](#platforms-shopee) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [eBay](#platforms-ebay) · [JD](#platforms-jd) · [Meituan](#platforms-meituan) · [Uber Eats](#platforms-uber-eats)
 
 ---
 
@@ -83,10 +83,10 @@ Each visible entry pairs one copy-ready prompt with the preview generated from t
 
 | Metric | Count |
 |---|---:|
-| Total prompts | **240** |
-| Product collections | **63** |
+| Total prompts | **245** |
+| Product collections | **68** |
 | ⭐ विशेष प्रॉम्प्ट | **6** |
-| Generated preview images | **240** |
+| Generated preview images | **245** |
 | Industries | **22** |
 | Platforms | **29** |
 | Last updated | **2026-07-29** |
@@ -99,42 +99,43 @@ Each visible entry pairs one copy-ready prompt with the preview generated from t
 
 > Every newly published prompt appears here first with its complete prompt and generated preview.
 
-<a id="latest-ec-0063-chewy-morning-lifestyle"></a>
+<a id="latest-ec-0068-shopify-colorful-bathroom"></a>
 
-### No. 1: Pet supplies — Sand Orthopedic Dog Bed Morning Lifestyle: CHEWY MORNING LIFESTYLE
+### No. 1: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: SHOPIFY COLORFUL BATHROOM
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
 #### विवरण
 
-A calm Chewy lifestyle scene that shows a sand-boucle orthopedic bed, moss quilted cushion, and healthy adult whippet with believable anatomy and cushion compression.
+A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.
 
 > This title and description use the English fallback.
 
-**Lifestyle scene · Chewy · 5:8**
+**Lifestyle scene · Shopify · 4:5**
 
 #### प्रॉम्प्ट
 
 ```text
 Use case: photorealistic-natural.
-Asset type: Chewy premium pet-supplies lifestyle image, vertical 5:8.
-Primary request: Create one ultra-photorealistic calm lifestyle photograph featuring exactly one fictional unbranded orthopedic dog bed and one healthy adult whippet resting naturally on it.
-Product design: Use one low rectangular dog bed with softly rounded corners, a substantial sand-colored oatmeal-boucle outer bolster, one recessed moss-green quilted sleeping cushion, and one narrow rust-orange piping line around the upper edge. Show no label, zipper pull, logo, pattern, or text.
-Animal: Show exactly one adult whippet with a warm fawn coat, white chest, natural slim anatomy, two ears, two eyes, one muzzle, four anatomically plausible legs, four paws, and one tail. Place the dog in a relaxed sphinx-like pose with its chest on the cushion, front legs naturally together, hindquarters resting to one side, and head raised slightly toward an unseen window. Add no clothing, collar, toy, or blanket.
-Scene/backdrop: Use a quiet contemporary living room with limewashed warm-clay walls, a cobalt-blue floor, and one pale-oak console with two plain neutral ceramic forms in soft background blur. Keep the foreground free of extra furniture and pet objects.
-Composition/framing: Use a portrait 5:8 low eye-level view. Show the complete bed from all four corners with the dog fully supported inside it. Let the bed fill the lower two-thirds and place the dog's head near the upper-left third. Preserve clean wall space and clearly show bolster thickness, cushion quilting, and rust piping.
-Lighting/mood: Use gentle early-morning side light, long soft shadows, warm natural fur, a calm premium home-editorial mood, truthful texture, and subtle film grain.
-Materials/textures: Render oatmeal boucle loops, quilted matte cotton, fine rust piping, natural short dog fur, pale oak grain, limewashed plaster, and physically believable cushion compression.
-Product invariants: Preserve one four-corner bed, one moss cushion, one rust piping line, and one anatomically correct adult whippet.
-Constraints: Dog joints, paws, neck, tail, and body weight must be natural; no body part may fuse with the cushion; keep bed geometry continuous and commercially readable.
-Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, food bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+Asset type: Shopify home-organization lifestyle hero, portrait 4:5.
+Primary request: Create one ultra-photorealistic premium interior product photograph for exactly one fictional unbranded modular rolling storage cart.
+Product design: Use one slim three-tier cart in muted olive powder-coated steel, with three identical shallow rounded trays, four straight tubular legs, two arched side handles integrated into the frame, and exactly four small burnt-orange caster wheels touching the floor. All tray-to-leg and leg-to-wheel connections must be continuous and structurally plausible.
+Contents: Arrange a restrained set of folded cream hand towels, two amber glass bottles with blank label-free surfaces, one natural-bristle brush, and three rolled sage washcloths across the trays. Show no readable packaging.
+Scene/backdrop: Use a characterful contemporary bathroom with a burgundy micro-cement floor, pale rose limewash walls, one fluted-glass partition softly out of focus, and a narrow stripe of morning sunlight. Show no toilet, bathtub, sink, or person.
+Style/medium: Use elevated colorful-interior editorial photography with design-magazine sophistication and warm lived-in realism.
+Composition/framing: Use a portrait 4:5 eye-level three-quarter view. Show the entire cart including all four wheels, the complete frame, and all three trays. Let the cart fill about 65% of the frame and use negative space with architectural color blocking.
+Lighting/mood: Use warm directional morning light, soft deep shadows, olive-and-burgundy color harmony, and polished but natural contrast.
+Materials/textures: Render powder-coated steel, matte micro-cement, fluffy cotton, amber glass, soft limewash, and fluted glass.
+Product invariants: Preserve exactly one cart, three trays, four legs, two handles, and four wheels.
+Constraints: Keep a straight vertical frame, level trays, grounded wheels, realistic load and shadows, and unobstructed structural connections.
+Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, bathroom fixtures, readable text, letters, numbers, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 ```
 
 #### जनरेट किए गए पूर्वावलोकन
 
 ##### Image 1
 
-![Adult whippet resting on a sand boucle orthopedic dog bed](assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png)
+![Olive three-tier rolling storage cart in a rose-and-burgundy bathroom](assets/prompts/home-olive-storage-cart/preview-1.png)
 
 #### विवरण
 
@@ -142,7 +143,7 @@ Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck,
 - **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
 - **प्रकाशित:** 2026-07-29
 - **Languages:** en
-- **प्लेटफ़ॉर्म:** Chewy
+- **प्लेटफ़ॉर्म:** Shopify
 - **लाइसेंस:** CC-BY-4.0
 
 <details>
@@ -150,246 +151,17 @@ Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck,
 
 | Mode | Industry | Use cases | Aspect ratio |
 |---|---|---|---|
-| `text-to-image` | Pet supplies | Lifestyle scene | 5:8 |
+| `text-to-image` | Home and furniture | Lifestyle scene | 4:5 |
 
-- **Styles:** Quiet living, Natural organic, Editorial
-- **Backgrounds:** Home interior
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing.
-- **Product invariants:**
-  - Preserve one low rectangular bed with four rounded sand-boucle bolsters, one recessed moss-green quilted cushion, and one narrow rust-orange piping line.
-  - Keep the bed continuous, correctly proportioned, and visibly compressed beneath the dog's weight.
-  - Keep exactly one healthy adult whippet with natural head, neck, torso, ears, legs, paws, and tail anatomy.
-- **Negative constraints:** No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0063](data/prompts/ec-0063-sand-orthopedic-dog-bed-lifestyle.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
-<a id="latest-ec-0062-amazon-dashboard-feature"></a>
-
-### No. 2: Automotive accessories — Graphite Magnetic Phone Mount Dashboard Feature: AMAZON DASHBOARD FEATURE
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
-
-#### विवरण
-
-A technical Amazon secondary image that clearly shows the complete magnetic face, joint, arm, base, and phone inside a stationary dawn-lit cockpit.
-
-> This title and description use the English fallback.
-
-**Feature visual · Amazon · 4:5**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: Amazon automotive-accessory feature image, portrait 4:5.
-Primary request: Create one ultra-photorealistic premium product photograph showing exactly one fictional unbranded magnetic smartphone dashboard mount in a real car interior.
-Product design: Use one compact mount with a circular matte-graphite magnetic face, one thin burnt-orange silicone grip ring, one short satin-aluminum ball-joint arm, and one low black adhesive dashboard base. Connect the circular face visibly and plausibly to the arm and base. Show no logo, letters, indicators, ports, or text.
-Supporting object: Attach exactly one fictional unbranded smartphone flat and centered on the magnetic face. Give it a plain black inactive screen and slim graphite frame, with no camera-brand detail, interface, notification, or readable text.
-Scene/backdrop: Place the mount in a clean contemporary car cockpit parked safely at dawn, with a charcoal fine-grain dashboard, one restrained strip of saddle-tan leather, blurred blue-gray windshield light, and no driver or passenger.
-Composition/framing: Use a portrait 4:5 close three-quarter product view from the passenger side. Show the complete phone, mount face, ball joint, arm, adhesive base, and every physical connection. Place the phone in the upper middle and keep the base fully visible on the dashboard. Use shallow depth of field while keeping the mount mechanism sharp.
-Lighting/mood: Balance cool dawn ambience with one precise warm rim light tracing the orange ring and aluminum joint. Maintain premium technical contrast, realistic glass reflections, and disciplined automotive retouching.
-Materials/textures: Render matte graphite polymer, soft orange silicone, satin aluminum, inactive black glass, dashboard grain, saddle leather, and physically plausible contact shadows.
-Product invariants: Preserve one phone, one circular face, one orange ring, one arm, one joint, and one base with correct scale and secure contact.
-Constraints: Keep phone edges straight, the vehicle stationary, and all geometry commercially believable; use only fictional unbranded design details.
-Avoid: No hand, person, road motion, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicated component, brand, logo, readable text, trademark, watermark, arrows, infographic labels, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Graphite magnetic phone mount installed on a dawn-lit dashboard](assets/prompts/automotive-graphite-phone-mount/preview-1.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-29
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** Amazon
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Automotive accessories | Feature visual | 4:5 |
-
-- **Styles:** Technical, Luxury premium, Dark moody
-- **Backgrounds:** Lifestyle location
-- **Asset purpose:** Secondary listing image
-- **Input requirements:** No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount.
-- **Product invariants:**
-  - Preserve one circular matte-graphite magnetic face with one thin burnt-orange silicone ring.
-  - Preserve one short satin-aluminum ball-joint arm and one low black adhesive dashboard base.
-  - Keep the phone centered on the face and show the face-to-arm, joint, and base connections clearly and plausibly.
-- **Negative constraints:** No hand, person, moving vehicle, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicate component, brand, logo, readable text, trademark, watermark, arrows, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0062](data/prompts/ec-0062-graphite-magnetic-phone-mount-feature.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
-<a id="latest-ec-0061-doordash-summer-overhead"></a>
-
-### No. 3: Food and beverage — Pistachio Gelato Tile Editorial: DOORDASH SUMMER OVERHEAD
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
-
-#### विवरण
-
-A sunny DoorDash overhead creative that makes one text-free pistachio gelato tub feel appetizing, graphic, and immediately shoppable.
-
-> This title and description use the English fallback.
-
-**Social commerce ad · DoorDash · 4:5**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: DoorDash social-commerce food creative, portrait 4:5.
-Primary request: Create one ultra-photorealistic appetite-led overhead photograph featuring exactly one fictional unbranded tub of pistachio gelato.
-Product design: Use one open round paper gelato tub with a deep-plum exterior, a thin cream rim, and no label, logo, lettering, barcode, or sticker. Fill it with exactly three generous pistachio-green gelato scoops with natural spatula ridges, fine nut flecks, and slight realistic melting at the edges.
-Scene/backdrop: Arrange the tub on handmade glossy celadon-green square tiles with irregular grout lines. Add one folded saffron-yellow linen napkin, one small brushed-steel gelato spoon, exactly six scattered shelled pistachio kernels, and one narrow slash of hard sunlight. Add no other food or packaging.
-Composition/framing: Use a portrait 4:5 top-down crop. Place the tub slightly below center as the dominant object and keep its complete circular rim visible. Let the saffron napkin enter diagonally from the upper left, rest the spoon to the right without touching the tub, and use the six pistachios as a restrained visual trail. Preserve clean tile space and do not crop the product.
-Lighting/mood: Use bright Mediterranean noon light, crisp geometric shadows, glossy tile reflections, cold creamy gelato highlights, joyful editorial color blocking, and premium delivery-app campaign polish.
-Materials/textures: Render dense creamy gelato, matte paper, softly wrinkled linen, cool brushed steel, roasted nut texture, handmade glazed ceramic, and subtle condensation with believable food-photography detail.
-Product invariants: Preserve one deep-plum text-free tub, one cream rim, three green scoops, one spoon, one napkin, and six kernels.
-Constraints: Food must look edible and physically plausible; keep the tub round, upright, and commercially readable; use only fictional unbranded packaging.
-Avoid: No lid, cone, wafer, hand, person, second tub, extra spoon, mint leaf, flowers, fruit, dripping spill, melted puddle, fake garnish, duplicated nut, warped circle, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Three scoops of pistachio gelato on sunlit celadon tiles](assets/prompts/food-pistachio-gelato/preview-1.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-29
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** DoorDash
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Food and beverage | Social commerce ad | 4:5 |
-
-- **Styles:** Food editorial, Bright playful, Social native
-- **Backgrounds:** Natural material
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item.
-- **Product invariants:**
-  - Preserve one open round deep-plum paper tub with a thin cream rim and no label or text.
-  - Keep exactly three pistachio-green gelato scoops with natural scoop ridges, fine nut flecks, and slight realistic edge melting.
-  - Keep the stated prop counts: one spoon, one saffron napkin, and six shelled pistachio kernels.
-- **Negative constraints:** No lid, cone, wafer, hand, person, second tub, extra spoon, mint, flowers, fruit, dripping spill, melted puddle, fake garnish, warped container, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0061](data/prompts/ec-0061-pistachio-gelato-tile-editorial.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
-<a id="latest-ec-0060-wayfair-dusk-interior"></a>
-
-### No. 4: Home and furniture — Caramel Arc Floor Lamp Dusk Interior: WAYFAIR DUSK INTERIOR
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
-
-#### विवरण
-
-A moody Wayfair lifestyle image built around one structurally plausible caramel-and-chrome arc lamp in a richly colored blue-hour room.
-
-> This title and description use the English fallback.
-
-**Lifestyle scene · Wayfair · 5:8**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: Wayfair premium lifestyle listing image, vertical 5:8.
-Primary request: Create one ultra-photorealistic high-end interior photograph featuring exactly one fictional unbranded arc floor lamp as the hero product.
-Product design: Use one low cylindrical pale-travertine base, one slender continuous smoked-chrome stem that rises and curves in a clean arc, and one shallow wide mushroom-dome shade in glossy burnt-caramel lacquer with a warm ivory inner reflector. Show no switch, cord, logo, or text.
-Scene/backdrop: Build a sophisticated dusk living room with matte aubergine plaster walls, one low cobalt-blue boucle lounge chair, one cream wool rug, one plain walnut side block, and a narrow blue-hour window view. Keep the set sparse and architectural.
-Composition/framing: Use a tall 5:8 composition and show the complete lamp from base to shade without cropping. Place the base in the lower-right third, sweep the arc upward across the frame, and hover the caramel shade above the cobalt chair. Make the lamp the largest and brightest design element while retaining clean negative wall space.
-Lighting/mood: Switch the lamp on and cast one physically believable warm pool of light across the chair and rug, balanced by cool blue-hour window ambience. Preserve rich shadow detail and a calm premium design-magazine mood.
-Materials/textures: Render porous pale travertine, smoked reflective chrome with controlled highlights, glossy caramel lacquer, tactile cobalt boucle, matte aubergine plaster, cream wool, and walnut grain with realistic photographic depth.
-Product invariants: Preserve exactly one base, one continuous arc stem, one dome shade, one ivory reflector, and clean structural connections.
-Constraints: Exactly one lamp, one chair, and one side block; keep the lamp stable, correctly scaled, and commercially readable; use only fictional unbranded design details.
-Avoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, severed joint, visible cord, fake flame, person, plant, book, wall art, clutter, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Caramel arc floor lamp illuminating a cobalt chair at dusk](assets/prompts/home-caramel-arc-floor-lamp/preview-1.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-29
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** Wayfair
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Home and furniture | Lifestyle scene | 5:8 |
-
-- **Styles:** Architectural, Dark moody, Quiet living
+- **Styles:** Architectural, Quiet living, Editorial
 - **Backgrounds:** Home interior
 - **Asset purpose:** Branded hero
-- **Input requirements:** No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp.
+- **Input requirements:** No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront.
 - **Product invariants:**
-  - Preserve one pale-travertine cylindrical base, one continuous smoked-chrome arc, and one glossy burnt-caramel dome shade.
-  - Keep the stem-to-shade and stem-to-base connections visible, continuous, and structurally plausible.
-  - Maintain one warm ivory inner reflector and a physically believable downward pool of light.
-- **Negative constraints:** No second lamp, floating shade, severed connection, bent stem, extra bulb, visible cord, person, plant, clutter, fake flame, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+  - Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.
+  - Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.
+  - Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous.
+- **Negative constraints:** No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 
 **Provenance and rights**
 
@@ -397,7 +169,7 @@ Avoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, seve
 - Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
 - **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0060](data/prompts/ec-0060-caramel-arc-floor-lamp-dusk-interior.json)
+- **Product collection:** [ec-0068](data/prompts/ec-0068-olive-three-tier-cart-bathroom.json)
 
 </details>
 
@@ -405,42 +177,44 @@ Avoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, seve
 
 ---
 
-<a id="latest-ec-0059-sephora-poolside-portrait"></a>
+<a id="latest-ec-0067-decathlon-studio-squat"></a>
 
-### No. 5: Beauty and skincare — Coral Sunscreen Stick Poolside Portrait: SEPHORA POOLSIDE PORTRAIT
+### No. 2: Fitness and wellness — Cobalt Adjustable Kettlebell Goblet Squat: DECATHLON STUDIO SQUAT
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
 
 #### विवरण
 
-A bright Sephora-oriented beauty portrait that keeps a fictional coral-capped sunscreen stick clear and believable beside an adult model's face.
+A dynamic Decathlon training campaign with a full-body athlete performing a controlled goblet squat while gripping one cobalt adjustable kettlebell naturally with both hands.
 
 > This title and description use the English fallback.
 
-**On-model · Sephora · 5:8**
+**Lifestyle scene · Decathlon · 5:8**
 
 #### प्रॉम्प्ट
 
 ```text
-Use case: product-mockup.
-Asset type: premium social-commerce portrait for Sephora, vertical 5:8.
-Primary request: Create one ultra-photorealistic high-end beauty campaign image featuring one fictional unbranded mineral sunscreen stick and one elegant adult woman.
-Product design: Exactly one compact sunscreen stick in a warm-ivory rounded rectangular tube with a matte coral cap, one thin brushed-silver collar, no label, no logo, and no text. Keep the cap securely closed.
-Scene/backdrop: Use a sunlit modern poolside terrace with pale travertine, a narrow band of saturated turquoise water, and one soft coral architectural plane; add no signage or loose props.
-Subject/pose: Frame one adult woman with healthy natural skin in a simple cobalt sleeveless swim top. Use a relaxed three-quarter portrait from head to waist. One complete anatomically correct hand holds the closed sunscreen stick upright beside, but not touching, her cheek with a natural five-finger grip; keep the wrist, elbow, shoulder, and arm-to-torso connection plausible and visible. Let the other arm rest naturally without duplication or impossible overlap.
-Composition/framing: Keep the face, product, holding hand, wrist, elbow, and both shoulders visible. Place the model across the left two-thirds and balance her with clean turquoise negative space on the right. Do not crop the product or holding hand.
-Lighting/mood: Bright late-morning sun with controlled beauty-flash fill, graphic but believable pool reflections, luminous skin, visible fine pores, restrained premium retouching, and an energetic coral-cobalt-turquoise palette.
-Materials/textures: Render matte ivory polymer, coral soft-touch coating, brushed silver, natural adult skin, wet hair, travertine pores, and realistic pool light with physically believable surfaces and photographic depth.
-Product invariants: Preserve the one warm-ivory tube, coral closed cap, thin silver collar, blank face, and compact proportions.
-Constraints: Exactly one adult and one product; keep anatomy, grip, product scale, and contact shadows plausible; use only fictional unbranded design details.
-Avoid: No application gesture, open cap, exposed balm, second product, floating object, child, distorted face, crossed eyes, extra arm, extra hand, detached limb, cropped wrist, fused or missing fingers, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
+Use case: ads-marketing.
+Asset type: Decathlon vertical fitness social creative, portrait 5:8.
+Primary request: Create one ultra-photorealistic dynamic training photograph featuring exactly one healthy adult athlete using exactly one fictional unbranded adjustable kettlebell.
+Subject: Show one athletic adult woman in her late twenties performing a controlled two-handed goblet squat, holding one matte cobalt kettlebell securely at chest height by its broad handle. The kettlebell has a compact rounded body, one continuous dark handle, and a narrow apricot adjustment ring, with no numbers, labels, or display.
+Pose/anatomy: Keep the full body visible from head to shoes, feet planted shoulder-width, knees aligned over toes, neutral straight spine, elbows pointing down, both hands clearly gripping the same handle, five fingers per hand where visible, balanced weight, and natural shoulder and hip alignment.
+Wardrobe: Use a simple rust-red performance tank, deep navy leggings, and plain off-white trainers with no visible logos.
+Scene/backdrop: Use a raw concrete training studio with one cobalt floor lane, tall frosted windows, faint chalk haze, and no other equipment or people.
+Style/medium: Use premium performance-campaign photography with authentic exertion and restrained commercial retouching.
+Composition/framing: Use a vertical 5:8 low three-quarter view. Keep the complete athlete and kettlebell uncropped, place the product near the central third, use strong diagonal window light, and preserve generous headroom.
+Lighting/mood: Use cool daylight with warm skin highlights, crisp sculptural shadows, and controlled energy.
+Materials/textures: Render realistic skin pores and subtle perspiration, matte powder-coated metal, a ribbed rubber ring, technical fabric, and concrete grain.
+Product invariants: Preserve one person, one kettlebell, one continuous handle, one apricot ring, two arms, two hands, two legs, and two feet.
+Constraints: Keep all joints, fingers, grip, posture, floor contact, and product geometry anatomically and mechanically plausible.
+Avoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent kettlebell handle, floating weight, impossible squat, cropped feet, other equipment, mirror reflection, readable text, brand, logo, trademark, watermark, collage, frame, or border.
 ```
 
 #### जनरेट किए गए पूर्वावलोकन
 
 ##### Image 1
 
-![Adult model holding a coral-capped sunscreen stick beside a turquoise pool](assets/prompts/beauty-coral-sunscreen-stick/preview-1.png)
+![Adult athlete performing a goblet squat with a cobalt adjustable kettlebell](assets/prompts/fitness-cobalt-kettlebell/preview-1.png)
 
 #### विवरण
 
@@ -448,7 +222,7 @@ Avoid: No application gesture, open cap, exposed balm, second product, floating 
 - **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
 - **प्रकाशित:** 2026-07-29
 - **Languages:** en
-- **प्लेटफ़ॉर्म:** Sephora
+- **प्लेटफ़ॉर्म:** Decathlon
 - **लाइसेंस:** CC-BY-4.0
 
 <details>
@@ -456,17 +230,17 @@ Avoid: No application gesture, open cap, exposed balm, second product, floating 
 
 | Mode | Industry | Use cases | Aspect ratio |
 |---|---|---|---|
-| `text-to-image` | Beauty and skincare | On-model | 5:8 |
+| `text-to-image` | Fitness and wellness | Lifestyle scene | 5:8 |
 
-- **Styles:** Editorial, Social native, Bright playful
-- **Backgrounds:** Outdoor location
+- **Styles:** Outdoor performance, Cinematic, Editorial
+- **Backgrounds:** Lifestyle location
 - **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU.
+- **Input requirements:** No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign.
 - **Product invariants:**
-  - Preserve one warm-ivory rounded rectangular tube, one matte coral cap, and one thin brushed-silver collar.
-  - Keep the cap closed and the package completely blank, with no label, logo, lettering, or added component.
-  - Keep the holding hand anatomically correct and the product separate from the face and fingers.
-- **Negative constraints:** No second product, open cap, exposed balm, application gesture, extra arm, extra hand, fused finger, missing finger, detached limb, distorted face, child, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
+  - Preserve exactly one matte cobalt kettlebell with one continuous dark handle and one narrow apricot adjustment ring.
+  - Keep exactly one adult athlete gripping the same handle securely with two natural hands.
+  - Keep the full body and both shoes visible, with aligned knees, planted feet, a neutral spine, and balanced squat posture.
+- **Negative constraints:** No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent handle, floating weight, impossible squat, cropped foot, other equipment, second person, mirror reflection, readable text, number, brand, logo, trademark, watermark, collage, frame, or border.
 
 **Provenance and rights**
 
@@ -474,7 +248,240 @@ Avoid: No application gesture, open cap, exposed balm, second product, floating 
 - Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
 - **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0059](data/prompts/ec-0059-coral-sunscreen-stick-poolside-portrait.json)
+- **Product collection:** [ec-0067](data/prompts/ec-0067-cobalt-kettlebell-goblet-squat.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
+<a id="latest-ec-0066-shopee-color-playroom"></a>
+
+### No. 3: Toys and kids — Rainbow Wooden Balancing Stones Playroom: SHOPEE COLOR PLAYROOM
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopee](https://img.shields.io/badge/Platform-Shopee-6857ff)
+
+#### विवरण
+
+A bright Shopee catalog creative with exactly eleven tactile wooden stones: eight in a gravity-aware tower and three loose pieces in a colorful contemporary playroom.
+
+> This title and description use the English fallback.
+
+**Catalog image · Shopee · 4:5**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: product-mockup.
+Asset type: Shopee kids-toy vertical catalog creative, portrait 4:5.
+Primary request: Create a bright premium product photograph of one fictional unbranded open-ended wooden balancing-stone toy set arranged as a playful but physically stable tower.
+Subject: Show exactly eleven faceted wooden balancing stones in graduated sizes using coral, saffron, sky blue, mint, plum, and natural beech, with visible wood grain and softly rounded safe edges. Arrange eight stones into one stable asymmetrical tower and place three loose stones on the floor beside it. Every stone must be fully visible and physically plausible, with no impossible hovering.
+Scene/backdrop: Use a sunny contemporary playroom with a warm cream floor, a large apricot color-block wall, one soft semicircle of aqua in the far background, no shelves, and no other toys.
+Style/medium: Use sophisticated children's-design catalog photography, bright playful color, real tactile wood, and gentle editorial polish.
+Composition/framing: Use a portrait 4:5 child-eye-level camera. Center the full tower in the lower two-thirds, keep all eleven stones visible, preserve clean negative space above, and crop no pieces.
+Lighting/mood: Use crisp soft daylight from one side, cheerful but restrained color, and natural contact shadows.
+Materials/textures: Render matte child-safe paint, subtle beech grain, gently sanded edges, warm plaster, and a clean linoleum floor.
+Product invariants: Preserve exactly eleven stones total, with eight in one tower and three loose beside it.
+Constraints: The tower must obey gravity with clear contact points; pieces are large enough to avoid a miniature appearance and have no holes, faces, or printed markings.
+Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, floating piece, impossible balance, sharp edges, damaged paint, plastic texture, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Eleven colorful wooden balancing stones arranged in a sunny playroom](assets/prompts/toys-rainbow-balancing-stones/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** Shopee
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Toys and kids | Catalog image | 4:5 |
+
+- **Styles:** Bright playful, Handmade tactile, Editorial
+- **Backgrounds:** Color studio
+- **Asset purpose:** Catalog image
+- **Input requirements:** No reference image is required for this fictional unbranded toy; use owned product photography and verify applicable toy-safety claims when adapting it.
+- **Product invariants:**
+  - Preserve exactly eleven faceted wooden stones in coral, saffron, sky blue, mint, plum, and natural beech.
+  - Arrange exactly eight stones in one stable tower and exactly three loose stones on the floor.
+  - Keep every piece fully visible, with softly rounded edges, visible wood grain, and physically believable contact shadows.
+- **Negative constraints:** No child, adult, hand, letter block, extra toy, second tower, extra stone, missing stone, floating piece, impossible balance, sharp edge, damaged paint, plastic texture, face, hole, printed mark, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0066](data/prompts/ec-0066-rainbow-balancing-stones-playroom.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
+<a id="latest-ec-0065-etsy-artisan-profile"></a>
+
+### No. 4: Jewelry — Baroque Pearl Earring Artisan Profile: ETSY ARTISAN PROFILE
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
+
+#### विवरण
+
+An intimate Etsy artisan-jewelry profile that clearly shows one hammered-gold stud and baroque pearl attached naturally through a model's visible earlobe.
+
+> This title and description use the English fallback.
+
+**On-model · Etsy · 5:8**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: photorealistic-natural.
+Asset type: Etsy artisan-jewelry listing lifestyle image, portrait 5:8.
+Primary request: Create one ultra-photorealistic refined editorial side-profile portrait that clearly showcases exactly one fictional handmade pearl-drop earring worn by one adult woman. The jewelry is sold as a pair, but the photograph intentionally displays only the near-side earring.
+Subject: Show one adult woman in her early thirties in a clean right-facing side profile. The near-side left ear is fully visible from helix to earlobe. Her far ear and far-side earring are completely outside the camera view. Short dark curly hair is tucked securely behind the visible ear. Preserve natural skin texture, a calm expression, and anatomically plausible face, jaw, neck, ear, and shoulder.
+Jewelry: Show exactly one visible earring: one tiny irregular hammered-gold stud inserted through the visible earlobe, connected by one small gold loop to one baroque freshwater pearl drop. The attachment and gravity must be physically plausible.
+Wardrobe: Use a simple square-neck charcoal linen top, with no necklace and no other jewelry.
+Scene/backdrop: Use a muted terracotta plaster wall with a soft arched window shadow and no furniture or props.
+Style/medium: Create an elevated independent-designer editorial portrait that feels tactile and intimate, with subtle film grain, realistic pores, and fine hair.
+Composition/framing: Use a vertical 5:8 shoulder-up tight side profile. The subject faces right; place the visible ear and earring near the upper central third and render them tack sharp. Keep the entire earring unobstructed and show no hands.
+Lighting/mood: Use warm late-afternoon side light with soft fill, luminous pearl nacre, a controlled gold highlight, and quiet artisanal luxury.
+Materials/textures: Render real skin, individual curly hair strands, hammered recycled-gold texture, organic pearl nacre, woven linen, and limewashed plaster.
+Product invariants: Preserve exactly one visible stud, one connector loop, one pearl, one earring, and one fully visible ear; keep the far ear and other earring completely outside the frame.
+Constraints: The earring must attach through the visible earlobe; keep facial, ear, jaw, neck, and shoulder anatomy natural; avoid plastic skin.
+Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hands, necklace, rings, headwear, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Adult model in side profile wearing one hammered-gold baroque pearl earring](assets/prompts/jewelry-baroque-pearl-profile/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** Etsy
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Jewelry | On-model | 5:8 |
+
+- **Styles:** Handmade tactile, Editorial, Luxury premium
+- **Backgrounds:** Lifestyle location
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded design; when adapting it, provide owned jewelry photography and an approved model reference.
+- **Product invariants:**
+  - Preserve exactly one visible earring composed of one irregular hammered-gold stud, one small gold connector loop, and one baroque freshwater pearl.
+  - Keep the earring physically inserted through the one fully visible earlobe and hanging naturally under gravity.
+  - Keep the far ear and far-side earring completely outside the frame so no jewelry appears to float beside the jaw.
+- **Negative constraints:** No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hand, necklace, ring, headwear, plastic skin, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0065](data/prompts/ec-0065-baroque-pearl-earring-profile.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
+<a id="latest-ec-0064-tiktok-neon-creator-desk"></a>
+
+### No. 5: Consumer electronics — Smoky Violet Earbuds Neon Creator-Desk Hero: TIKTOK SHOP NEON CREATOR DESK
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
+
+#### विवरण
+
+A high-energy TikTok Shop electronics hero with two pearl-white earbuds seated inside a translucent smoky-violet charging case on a cobalt and magenta creator desk.
+
+> This title and description use the English fallback.
+
+**Social commerce ad · TikTok Shop · 4:5**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: ads-marketing.
+Asset type: TikTok Shop vertical social-commerce hero, portrait 4:5.
+Primary request: Create one ultra-photorealistic high-end campaign photograph for exactly one fictional unbranded pair of true-wireless earbuds and its open charging case.
+Scene/backdrop: Use a dark creator desk at blue hour, a glossy cobalt acrylic surface, one soft electric-violet light ribbon in the distant background, restrained haze, and no other electronics.
+Subject: Show one open pebble-shaped charging case in translucent smoky-violet polycarbonate with a brushed-silver inner hinge and exactly two small pearl-white stemless earbuds seated correctly inside. Both earbuds must have clean mirrored geometry and physically plausible speaker openings. Add one subtle circular pool of magenta light beneath the case.
+Style/medium: Use premium consumer-electronics photography with energetic social-native styling, realistic materials, and no cheap CGI appearance.
+Composition/framing: Use a low close three-quarter hero angle. Keep the complete case fully visible, centered slightly below the middle, filling roughly 55% of the frame, with generous dark negative space above and no cropped components.
+Lighting/mood: Use cobalt edge light, magenta underglow, one precise white highlight on the lid rim, cinematic contrast, rich blacks, and commercially readable product detail.
+Materials/textures: Render translucent polycarbonate, a satin-metal hinge, soft matte earbuds, glossy acrylic reflections, and clean condensation-free surfaces.
+Product invariants: Preserve exactly one open case, one connected lid, one hinge, two charging wells, and two earbuds.
+Constraints: Both earbuds must be fully supported in their charging wells; the lid must connect through one plausible hinge; keep symmetric product geometry and no floating pieces or cables.
+Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge, melted plastic, duplicated parts, dirt, condensation, readable text, letters, numbers, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Translucent smoky-violet earbud charging case glowing on a cobalt creator desk](assets/prompts/electronics-smoky-violet-earbuds/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** TikTok Shop
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Consumer electronics | Social commerce ad | 4:5 |
+
+- **Styles:** Social native, Cinematic, Dark moody
+- **Backgrounds:** Lifestyle location
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing.
+- **Product invariants:**
+  - Preserve one open pebble-shaped translucent smoky-violet charging case with one connected lid and one plausible brushed-silver hinge.
+  - Keep exactly two pearl-white stemless earbuds seated in two distinct charging wells.
+  - Keep the complete product uncropped with clean mirrored earbud geometry and no floating or duplicated components.
+- **Negative constraints:** No hands, people, phone, laptop, extra earbud, missing earbud, second case, warped hinge, melted plastic, duplicated part, cable, dirt, condensation, readable text, letter, number, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0064](data/prompts/ec-0064-smoky-violet-earbuds-neon-hero.json)
 
 </details>
 
@@ -490,9 +497,399 @@ Avoid: No application gesture, open cap, exposed balm, second product, floating 
 
 > ⭐ Hand-picked by our team for exceptional e-commerce quality and reproducibility.
 
+<a id="featured-ec-0068-shopify-colorful-bathroom"></a>
+
+### No. 1: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: SHOPIFY COLORFUL BATHROOM
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
+
+#### विवरण
+
+A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.
+
+> This title and description use the English fallback.
+
+**Lifestyle scene · Shopify · 4:5**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: photorealistic-natural.
+Asset type: Shopify home-organization lifestyle hero, portrait 4:5.
+Primary request: Create one ultra-photorealistic premium interior product photograph for exactly one fictional unbranded modular rolling storage cart.
+Product design: Use one slim three-tier cart in muted olive powder-coated steel, with three identical shallow rounded trays, four straight tubular legs, two arched side handles integrated into the frame, and exactly four small burnt-orange caster wheels touching the floor. All tray-to-leg and leg-to-wheel connections must be continuous and structurally plausible.
+Contents: Arrange a restrained set of folded cream hand towels, two amber glass bottles with blank label-free surfaces, one natural-bristle brush, and three rolled sage washcloths across the trays. Show no readable packaging.
+Scene/backdrop: Use a characterful contemporary bathroom with a burgundy micro-cement floor, pale rose limewash walls, one fluted-glass partition softly out of focus, and a narrow stripe of morning sunlight. Show no toilet, bathtub, sink, or person.
+Style/medium: Use elevated colorful-interior editorial photography with design-magazine sophistication and warm lived-in realism.
+Composition/framing: Use a portrait 4:5 eye-level three-quarter view. Show the entire cart including all four wheels, the complete frame, and all three trays. Let the cart fill about 65% of the frame and use negative space with architectural color blocking.
+Lighting/mood: Use warm directional morning light, soft deep shadows, olive-and-burgundy color harmony, and polished but natural contrast.
+Materials/textures: Render powder-coated steel, matte micro-cement, fluffy cotton, amber glass, soft limewash, and fluted glass.
+Product invariants: Preserve exactly one cart, three trays, four legs, two handles, and four wheels.
+Constraints: Keep a straight vertical frame, level trays, grounded wheels, realistic load and shadows, and unobstructed structural connections.
+Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, bathroom fixtures, readable text, letters, numbers, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Olive three-tier rolling storage cart in a rose-and-burgundy bathroom](assets/prompts/home-olive-storage-cart/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** Shopify
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Home and furniture | Lifestyle scene | 4:5 |
+
+- **Styles:** Architectural, Quiet living, Editorial
+- **Backgrounds:** Home interior
+- **Asset purpose:** Branded hero
+- **Input requirements:** No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront.
+- **Product invariants:**
+  - Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.
+  - Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.
+  - Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous.
+- **Negative constraints:** No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0068](data/prompts/ec-0068-olive-three-tier-cart-bathroom.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0067-decathlon-studio-squat"></a>
+
+### No. 2: Fitness and wellness — Cobalt Adjustable Kettlebell Goblet Squat: DECATHLON STUDIO SQUAT
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
+
+#### विवरण
+
+A dynamic Decathlon training campaign with a full-body athlete performing a controlled goblet squat while gripping one cobalt adjustable kettlebell naturally with both hands.
+
+> This title and description use the English fallback.
+
+**Lifestyle scene · Decathlon · 5:8**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: ads-marketing.
+Asset type: Decathlon vertical fitness social creative, portrait 5:8.
+Primary request: Create one ultra-photorealistic dynamic training photograph featuring exactly one healthy adult athlete using exactly one fictional unbranded adjustable kettlebell.
+Subject: Show one athletic adult woman in her late twenties performing a controlled two-handed goblet squat, holding one matte cobalt kettlebell securely at chest height by its broad handle. The kettlebell has a compact rounded body, one continuous dark handle, and a narrow apricot adjustment ring, with no numbers, labels, or display.
+Pose/anatomy: Keep the full body visible from head to shoes, feet planted shoulder-width, knees aligned over toes, neutral straight spine, elbows pointing down, both hands clearly gripping the same handle, five fingers per hand where visible, balanced weight, and natural shoulder and hip alignment.
+Wardrobe: Use a simple rust-red performance tank, deep navy leggings, and plain off-white trainers with no visible logos.
+Scene/backdrop: Use a raw concrete training studio with one cobalt floor lane, tall frosted windows, faint chalk haze, and no other equipment or people.
+Style/medium: Use premium performance-campaign photography with authentic exertion and restrained commercial retouching.
+Composition/framing: Use a vertical 5:8 low three-quarter view. Keep the complete athlete and kettlebell uncropped, place the product near the central third, use strong diagonal window light, and preserve generous headroom.
+Lighting/mood: Use cool daylight with warm skin highlights, crisp sculptural shadows, and controlled energy.
+Materials/textures: Render realistic skin pores and subtle perspiration, matte powder-coated metal, a ribbed rubber ring, technical fabric, and concrete grain.
+Product invariants: Preserve one person, one kettlebell, one continuous handle, one apricot ring, two arms, two hands, two legs, and two feet.
+Constraints: Keep all joints, fingers, grip, posture, floor contact, and product geometry anatomically and mechanically plausible.
+Avoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent kettlebell handle, floating weight, impossible squat, cropped feet, other equipment, mirror reflection, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Adult athlete performing a goblet squat with a cobalt adjustable kettlebell](assets/prompts/fitness-cobalt-kettlebell/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** Decathlon
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Fitness and wellness | Lifestyle scene | 5:8 |
+
+- **Styles:** Outdoor performance, Cinematic, Editorial
+- **Backgrounds:** Lifestyle location
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign.
+- **Product invariants:**
+  - Preserve exactly one matte cobalt kettlebell with one continuous dark handle and one narrow apricot adjustment ring.
+  - Keep exactly one adult athlete gripping the same handle securely with two natural hands.
+  - Keep the full body and both shoes visible, with aligned knees, planted feet, a neutral spine, and balanced squat posture.
+- **Negative constraints:** No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent handle, floating weight, impossible squat, cropped foot, other equipment, second person, mirror reflection, readable text, number, brand, logo, trademark, watermark, collage, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0067](data/prompts/ec-0067-cobalt-kettlebell-goblet-squat.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0066-shopee-color-playroom"></a>
+
+### No. 3: Toys and kids — Rainbow Wooden Balancing Stones Playroom: SHOPEE COLOR PLAYROOM
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopee](https://img.shields.io/badge/Platform-Shopee-6857ff)
+
+#### विवरण
+
+A bright Shopee catalog creative with exactly eleven tactile wooden stones: eight in a gravity-aware tower and three loose pieces in a colorful contemporary playroom.
+
+> This title and description use the English fallback.
+
+**Catalog image · Shopee · 4:5**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: product-mockup.
+Asset type: Shopee kids-toy vertical catalog creative, portrait 4:5.
+Primary request: Create a bright premium product photograph of one fictional unbranded open-ended wooden balancing-stone toy set arranged as a playful but physically stable tower.
+Subject: Show exactly eleven faceted wooden balancing stones in graduated sizes using coral, saffron, sky blue, mint, plum, and natural beech, with visible wood grain and softly rounded safe edges. Arrange eight stones into one stable asymmetrical tower and place three loose stones on the floor beside it. Every stone must be fully visible and physically plausible, with no impossible hovering.
+Scene/backdrop: Use a sunny contemporary playroom with a warm cream floor, a large apricot color-block wall, one soft semicircle of aqua in the far background, no shelves, and no other toys.
+Style/medium: Use sophisticated children's-design catalog photography, bright playful color, real tactile wood, and gentle editorial polish.
+Composition/framing: Use a portrait 4:5 child-eye-level camera. Center the full tower in the lower two-thirds, keep all eleven stones visible, preserve clean negative space above, and crop no pieces.
+Lighting/mood: Use crisp soft daylight from one side, cheerful but restrained color, and natural contact shadows.
+Materials/textures: Render matte child-safe paint, subtle beech grain, gently sanded edges, warm plaster, and a clean linoleum floor.
+Product invariants: Preserve exactly eleven stones total, with eight in one tower and three loose beside it.
+Constraints: The tower must obey gravity with clear contact points; pieces are large enough to avoid a miniature appearance and have no holes, faces, or printed markings.
+Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, floating piece, impossible balance, sharp edges, damaged paint, plastic texture, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Eleven colorful wooden balancing stones arranged in a sunny playroom](assets/prompts/toys-rainbow-balancing-stones/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** Shopee
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Toys and kids | Catalog image | 4:5 |
+
+- **Styles:** Bright playful, Handmade tactile, Editorial
+- **Backgrounds:** Color studio
+- **Asset purpose:** Catalog image
+- **Input requirements:** No reference image is required for this fictional unbranded toy; use owned product photography and verify applicable toy-safety claims when adapting it.
+- **Product invariants:**
+  - Preserve exactly eleven faceted wooden stones in coral, saffron, sky blue, mint, plum, and natural beech.
+  - Arrange exactly eight stones in one stable tower and exactly three loose stones on the floor.
+  - Keep every piece fully visible, with softly rounded edges, visible wood grain, and physically believable contact shadows.
+- **Negative constraints:** No child, adult, hand, letter block, extra toy, second tower, extra stone, missing stone, floating piece, impossible balance, sharp edge, damaged paint, plastic texture, face, hole, printed mark, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0066](data/prompts/ec-0066-rainbow-balancing-stones-playroom.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0065-etsy-artisan-profile"></a>
+
+### No. 4: Jewelry — Baroque Pearl Earring Artisan Profile: ETSY ARTISAN PROFILE
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
+
+#### विवरण
+
+An intimate Etsy artisan-jewelry profile that clearly shows one hammered-gold stud and baroque pearl attached naturally through a model's visible earlobe.
+
+> This title and description use the English fallback.
+
+**On-model · Etsy · 5:8**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: photorealistic-natural.
+Asset type: Etsy artisan-jewelry listing lifestyle image, portrait 5:8.
+Primary request: Create one ultra-photorealistic refined editorial side-profile portrait that clearly showcases exactly one fictional handmade pearl-drop earring worn by one adult woman. The jewelry is sold as a pair, but the photograph intentionally displays only the near-side earring.
+Subject: Show one adult woman in her early thirties in a clean right-facing side profile. The near-side left ear is fully visible from helix to earlobe. Her far ear and far-side earring are completely outside the camera view. Short dark curly hair is tucked securely behind the visible ear. Preserve natural skin texture, a calm expression, and anatomically plausible face, jaw, neck, ear, and shoulder.
+Jewelry: Show exactly one visible earring: one tiny irregular hammered-gold stud inserted through the visible earlobe, connected by one small gold loop to one baroque freshwater pearl drop. The attachment and gravity must be physically plausible.
+Wardrobe: Use a simple square-neck charcoal linen top, with no necklace and no other jewelry.
+Scene/backdrop: Use a muted terracotta plaster wall with a soft arched window shadow and no furniture or props.
+Style/medium: Create an elevated independent-designer editorial portrait that feels tactile and intimate, with subtle film grain, realistic pores, and fine hair.
+Composition/framing: Use a vertical 5:8 shoulder-up tight side profile. The subject faces right; place the visible ear and earring near the upper central third and render them tack sharp. Keep the entire earring unobstructed and show no hands.
+Lighting/mood: Use warm late-afternoon side light with soft fill, luminous pearl nacre, a controlled gold highlight, and quiet artisanal luxury.
+Materials/textures: Render real skin, individual curly hair strands, hammered recycled-gold texture, organic pearl nacre, woven linen, and limewashed plaster.
+Product invariants: Preserve exactly one visible stud, one connector loop, one pearl, one earring, and one fully visible ear; keep the far ear and other earring completely outside the frame.
+Constraints: The earring must attach through the visible earlobe; keep facial, ear, jaw, neck, and shoulder anatomy natural; avoid plastic skin.
+Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hands, necklace, rings, headwear, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Adult model in side profile wearing one hammered-gold baroque pearl earring](assets/prompts/jewelry-baroque-pearl-profile/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** Etsy
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Jewelry | On-model | 5:8 |
+
+- **Styles:** Handmade tactile, Editorial, Luxury premium
+- **Backgrounds:** Lifestyle location
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded design; when adapting it, provide owned jewelry photography and an approved model reference.
+- **Product invariants:**
+  - Preserve exactly one visible earring composed of one irregular hammered-gold stud, one small gold connector loop, and one baroque freshwater pearl.
+  - Keep the earring physically inserted through the one fully visible earlobe and hanging naturally under gravity.
+  - Keep the far ear and far-side earring completely outside the frame so no jewelry appears to float beside the jaw.
+- **Negative constraints:** No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hand, necklace, ring, headwear, plastic skin, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0065](data/prompts/ec-0065-baroque-pearl-earring-profile.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0064-tiktok-neon-creator-desk"></a>
+
+### No. 5: Consumer electronics — Smoky Violet Earbuds Neon Creator-Desk Hero: TIKTOK SHOP NEON CREATOR DESK
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
+
+#### विवरण
+
+A high-energy TikTok Shop electronics hero with two pearl-white earbuds seated inside a translucent smoky-violet charging case on a cobalt and magenta creator desk.
+
+> This title and description use the English fallback.
+
+**Social commerce ad · TikTok Shop · 4:5**
+
+#### प्रॉम्प्ट
+
+```text
+Use case: ads-marketing.
+Asset type: TikTok Shop vertical social-commerce hero, portrait 4:5.
+Primary request: Create one ultra-photorealistic high-end campaign photograph for exactly one fictional unbranded pair of true-wireless earbuds and its open charging case.
+Scene/backdrop: Use a dark creator desk at blue hour, a glossy cobalt acrylic surface, one soft electric-violet light ribbon in the distant background, restrained haze, and no other electronics.
+Subject: Show one open pebble-shaped charging case in translucent smoky-violet polycarbonate with a brushed-silver inner hinge and exactly two small pearl-white stemless earbuds seated correctly inside. Both earbuds must have clean mirrored geometry and physically plausible speaker openings. Add one subtle circular pool of magenta light beneath the case.
+Style/medium: Use premium consumer-electronics photography with energetic social-native styling, realistic materials, and no cheap CGI appearance.
+Composition/framing: Use a low close three-quarter hero angle. Keep the complete case fully visible, centered slightly below the middle, filling roughly 55% of the frame, with generous dark negative space above and no cropped components.
+Lighting/mood: Use cobalt edge light, magenta underglow, one precise white highlight on the lid rim, cinematic contrast, rich blacks, and commercially readable product detail.
+Materials/textures: Render translucent polycarbonate, a satin-metal hinge, soft matte earbuds, glossy acrylic reflections, and clean condensation-free surfaces.
+Product invariants: Preserve exactly one open case, one connected lid, one hinge, two charging wells, and two earbuds.
+Constraints: Both earbuds must be fully supported in their charging wells; the lid must connect through one plausible hinge; keep symmetric product geometry and no floating pieces or cables.
+Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge, melted plastic, duplicated parts, dirt, condensation, readable text, letters, numbers, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### जनरेट किए गए पूर्वावलोकन
+
+##### Image 1
+
+![Translucent smoky-violet earbud charging case glowing on a cobalt creator desk](assets/prompts/electronics-smoky-violet-earbuds/preview-1.png)
+
+#### विवरण
+
+- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
+- **प्रकाशित:** 2026-07-29
+- **Languages:** en
+- **प्लेटफ़ॉर्म:** TikTok Shop
+- **लाइसेंस:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Consumer electronics | Social commerce ad | 4:5 |
+
+- **Styles:** Social native, Cinematic, Dark moody
+- **Backgrounds:** Lifestyle location
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing.
+- **Product invariants:**
+  - Preserve one open pebble-shaped translucent smoky-violet charging case with one connected lid and one plausible brushed-silver hinge.
+  - Keep exactly two pearl-white stemless earbuds seated in two distinct charging wells.
+  - Keep the complete product uncropped with clean mirrored earbud geometry and no floating or duplicated components.
+- **Negative constraints:** No hands, people, phone, laptop, extra earbud, missing earbud, second case, warped hinge, melted plastic, duplicated part, cable, dirt, condensation, readable text, letter, number, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0064](data/prompts/ec-0064-smoky-violet-earbuds-neon-hero.json)
+
+</details>
+
+**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
+
+---
+
 <a id="featured-ec-0063-chewy-morning-lifestyle"></a>
 
-### No. 1: Pet supplies — Sand Orthopedic Dog Bed Morning Lifestyle: CHEWY MORNING LIFESTYLE
+### No. 6: Pet supplies — Sand Orthopedic Dog Bed Morning Lifestyle: CHEWY MORNING LIFESTYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
 
@@ -567,389 +964,6 @@ Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck,
 
 ---
 
-<a id="featured-ec-0062-amazon-dashboard-feature"></a>
-
-### No. 2: Automotive accessories — Graphite Magnetic Phone Mount Dashboard Feature: AMAZON DASHBOARD FEATURE
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
-
-#### विवरण
-
-A technical Amazon secondary image that clearly shows the complete magnetic face, joint, arm, base, and phone inside a stationary dawn-lit cockpit.
-
-> This title and description use the English fallback.
-
-**Feature visual · Amazon · 4:5**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: Amazon automotive-accessory feature image, portrait 4:5.
-Primary request: Create one ultra-photorealistic premium product photograph showing exactly one fictional unbranded magnetic smartphone dashboard mount in a real car interior.
-Product design: Use one compact mount with a circular matte-graphite magnetic face, one thin burnt-orange silicone grip ring, one short satin-aluminum ball-joint arm, and one low black adhesive dashboard base. Connect the circular face visibly and plausibly to the arm and base. Show no logo, letters, indicators, ports, or text.
-Supporting object: Attach exactly one fictional unbranded smartphone flat and centered on the magnetic face. Give it a plain black inactive screen and slim graphite frame, with no camera-brand detail, interface, notification, or readable text.
-Scene/backdrop: Place the mount in a clean contemporary car cockpit parked safely at dawn, with a charcoal fine-grain dashboard, one restrained strip of saddle-tan leather, blurred blue-gray windshield light, and no driver or passenger.
-Composition/framing: Use a portrait 4:5 close three-quarter product view from the passenger side. Show the complete phone, mount face, ball joint, arm, adhesive base, and every physical connection. Place the phone in the upper middle and keep the base fully visible on the dashboard. Use shallow depth of field while keeping the mount mechanism sharp.
-Lighting/mood: Balance cool dawn ambience with one precise warm rim light tracing the orange ring and aluminum joint. Maintain premium technical contrast, realistic glass reflections, and disciplined automotive retouching.
-Materials/textures: Render matte graphite polymer, soft orange silicone, satin aluminum, inactive black glass, dashboard grain, saddle leather, and physically plausible contact shadows.
-Product invariants: Preserve one phone, one circular face, one orange ring, one arm, one joint, and one base with correct scale and secure contact.
-Constraints: Keep phone edges straight, the vehicle stationary, and all geometry commercially believable; use only fictional unbranded design details.
-Avoid: No hand, person, road motion, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicated component, brand, logo, readable text, trademark, watermark, arrows, infographic labels, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Graphite magnetic phone mount installed on a dawn-lit dashboard](assets/prompts/automotive-graphite-phone-mount/preview-1.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-29
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** Amazon
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Automotive accessories | Feature visual | 4:5 |
-
-- **Styles:** Technical, Luxury premium, Dark moody
-- **Backgrounds:** Lifestyle location
-- **Asset purpose:** Secondary listing image
-- **Input requirements:** No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount.
-- **Product invariants:**
-  - Preserve one circular matte-graphite magnetic face with one thin burnt-orange silicone ring.
-  - Preserve one short satin-aluminum ball-joint arm and one low black adhesive dashboard base.
-  - Keep the phone centered on the face and show the face-to-arm, joint, and base connections clearly and plausibly.
-- **Negative constraints:** No hand, person, moving vehicle, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicate component, brand, logo, readable text, trademark, watermark, arrows, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0062](data/prompts/ec-0062-graphite-magnetic-phone-mount-feature.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0061-doordash-summer-overhead"></a>
-
-### No. 3: Food and beverage — Pistachio Gelato Tile Editorial: DOORDASH SUMMER OVERHEAD
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
-
-#### विवरण
-
-A sunny DoorDash overhead creative that makes one text-free pistachio gelato tub feel appetizing, graphic, and immediately shoppable.
-
-> This title and description use the English fallback.
-
-**Social commerce ad · DoorDash · 4:5**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: DoorDash social-commerce food creative, portrait 4:5.
-Primary request: Create one ultra-photorealistic appetite-led overhead photograph featuring exactly one fictional unbranded tub of pistachio gelato.
-Product design: Use one open round paper gelato tub with a deep-plum exterior, a thin cream rim, and no label, logo, lettering, barcode, or sticker. Fill it with exactly three generous pistachio-green gelato scoops with natural spatula ridges, fine nut flecks, and slight realistic melting at the edges.
-Scene/backdrop: Arrange the tub on handmade glossy celadon-green square tiles with irregular grout lines. Add one folded saffron-yellow linen napkin, one small brushed-steel gelato spoon, exactly six scattered shelled pistachio kernels, and one narrow slash of hard sunlight. Add no other food or packaging.
-Composition/framing: Use a portrait 4:5 top-down crop. Place the tub slightly below center as the dominant object and keep its complete circular rim visible. Let the saffron napkin enter diagonally from the upper left, rest the spoon to the right without touching the tub, and use the six pistachios as a restrained visual trail. Preserve clean tile space and do not crop the product.
-Lighting/mood: Use bright Mediterranean noon light, crisp geometric shadows, glossy tile reflections, cold creamy gelato highlights, joyful editorial color blocking, and premium delivery-app campaign polish.
-Materials/textures: Render dense creamy gelato, matte paper, softly wrinkled linen, cool brushed steel, roasted nut texture, handmade glazed ceramic, and subtle condensation with believable food-photography detail.
-Product invariants: Preserve one deep-plum text-free tub, one cream rim, three green scoops, one spoon, one napkin, and six kernels.
-Constraints: Food must look edible and physically plausible; keep the tub round, upright, and commercially readable; use only fictional unbranded packaging.
-Avoid: No lid, cone, wafer, hand, person, second tub, extra spoon, mint leaf, flowers, fruit, dripping spill, melted puddle, fake garnish, duplicated nut, warped circle, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Three scoops of pistachio gelato on sunlit celadon tiles](assets/prompts/food-pistachio-gelato/preview-1.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-29
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** DoorDash
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Food and beverage | Social commerce ad | 4:5 |
-
-- **Styles:** Food editorial, Bright playful, Social native
-- **Backgrounds:** Natural material
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item.
-- **Product invariants:**
-  - Preserve one open round deep-plum paper tub with a thin cream rim and no label or text.
-  - Keep exactly three pistachio-green gelato scoops with natural scoop ridges, fine nut flecks, and slight realistic edge melting.
-  - Keep the stated prop counts: one spoon, one saffron napkin, and six shelled pistachio kernels.
-- **Negative constraints:** No lid, cone, wafer, hand, person, second tub, extra spoon, mint, flowers, fruit, dripping spill, melted puddle, fake garnish, warped container, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0061](data/prompts/ec-0061-pistachio-gelato-tile-editorial.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0060-wayfair-dusk-interior"></a>
-
-### No. 4: Home and furniture — Caramel Arc Floor Lamp Dusk Interior: WAYFAIR DUSK INTERIOR
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
-
-#### विवरण
-
-A moody Wayfair lifestyle image built around one structurally plausible caramel-and-chrome arc lamp in a richly colored blue-hour room.
-
-> This title and description use the English fallback.
-
-**Lifestyle scene · Wayfair · 5:8**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: Wayfair premium lifestyle listing image, vertical 5:8.
-Primary request: Create one ultra-photorealistic high-end interior photograph featuring exactly one fictional unbranded arc floor lamp as the hero product.
-Product design: Use one low cylindrical pale-travertine base, one slender continuous smoked-chrome stem that rises and curves in a clean arc, and one shallow wide mushroom-dome shade in glossy burnt-caramel lacquer with a warm ivory inner reflector. Show no switch, cord, logo, or text.
-Scene/backdrop: Build a sophisticated dusk living room with matte aubergine plaster walls, one low cobalt-blue boucle lounge chair, one cream wool rug, one plain walnut side block, and a narrow blue-hour window view. Keep the set sparse and architectural.
-Composition/framing: Use a tall 5:8 composition and show the complete lamp from base to shade without cropping. Place the base in the lower-right third, sweep the arc upward across the frame, and hover the caramel shade above the cobalt chair. Make the lamp the largest and brightest design element while retaining clean negative wall space.
-Lighting/mood: Switch the lamp on and cast one physically believable warm pool of light across the chair and rug, balanced by cool blue-hour window ambience. Preserve rich shadow detail and a calm premium design-magazine mood.
-Materials/textures: Render porous pale travertine, smoked reflective chrome with controlled highlights, glossy caramel lacquer, tactile cobalt boucle, matte aubergine plaster, cream wool, and walnut grain with realistic photographic depth.
-Product invariants: Preserve exactly one base, one continuous arc stem, one dome shade, one ivory reflector, and clean structural connections.
-Constraints: Exactly one lamp, one chair, and one side block; keep the lamp stable, correctly scaled, and commercially readable; use only fictional unbranded design details.
-Avoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, severed joint, visible cord, fake flame, person, plant, book, wall art, clutter, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Caramel arc floor lamp illuminating a cobalt chair at dusk](assets/prompts/home-caramel-arc-floor-lamp/preview-1.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-29
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** Wayfair
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Home and furniture | Lifestyle scene | 5:8 |
-
-- **Styles:** Architectural, Dark moody, Quiet living
-- **Backgrounds:** Home interior
-- **Asset purpose:** Branded hero
-- **Input requirements:** No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp.
-- **Product invariants:**
-  - Preserve one pale-travertine cylindrical base, one continuous smoked-chrome arc, and one glossy burnt-caramel dome shade.
-  - Keep the stem-to-shade and stem-to-base connections visible, continuous, and structurally plausible.
-  - Maintain one warm ivory inner reflector and a physically believable downward pool of light.
-- **Negative constraints:** No second lamp, floating shade, severed connection, bent stem, extra bulb, visible cord, person, plant, clutter, fake flame, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0060](data/prompts/ec-0060-caramel-arc-floor-lamp-dusk-interior.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0059-sephora-poolside-portrait"></a>
-
-### No. 5: Beauty and skincare — Coral Sunscreen Stick Poolside Portrait: SEPHORA POOLSIDE PORTRAIT
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
-
-#### विवरण
-
-A bright Sephora-oriented beauty portrait that keeps a fictional coral-capped sunscreen stick clear and believable beside an adult model's face.
-
-> This title and description use the English fallback.
-
-**On-model · Sephora · 5:8**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: premium social-commerce portrait for Sephora, vertical 5:8.
-Primary request: Create one ultra-photorealistic high-end beauty campaign image featuring one fictional unbranded mineral sunscreen stick and one elegant adult woman.
-Product design: Exactly one compact sunscreen stick in a warm-ivory rounded rectangular tube with a matte coral cap, one thin brushed-silver collar, no label, no logo, and no text. Keep the cap securely closed.
-Scene/backdrop: Use a sunlit modern poolside terrace with pale travertine, a narrow band of saturated turquoise water, and one soft coral architectural plane; add no signage or loose props.
-Subject/pose: Frame one adult woman with healthy natural skin in a simple cobalt sleeveless swim top. Use a relaxed three-quarter portrait from head to waist. One complete anatomically correct hand holds the closed sunscreen stick upright beside, but not touching, her cheek with a natural five-finger grip; keep the wrist, elbow, shoulder, and arm-to-torso connection plausible and visible. Let the other arm rest naturally without duplication or impossible overlap.
-Composition/framing: Keep the face, product, holding hand, wrist, elbow, and both shoulders visible. Place the model across the left two-thirds and balance her with clean turquoise negative space on the right. Do not crop the product or holding hand.
-Lighting/mood: Bright late-morning sun with controlled beauty-flash fill, graphic but believable pool reflections, luminous skin, visible fine pores, restrained premium retouching, and an energetic coral-cobalt-turquoise palette.
-Materials/textures: Render matte ivory polymer, coral soft-touch coating, brushed silver, natural adult skin, wet hair, travertine pores, and realistic pool light with physically believable surfaces and photographic depth.
-Product invariants: Preserve the one warm-ivory tube, coral closed cap, thin silver collar, blank face, and compact proportions.
-Constraints: Exactly one adult and one product; keep anatomy, grip, product scale, and contact shadows plausible; use only fictional unbranded design details.
-Avoid: No application gesture, open cap, exposed balm, second product, floating object, child, distorted face, crossed eyes, extra arm, extra hand, detached limb, cropped wrist, fused or missing fingers, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Adult model holding a coral-capped sunscreen stick beside a turquoise pool](assets/prompts/beauty-coral-sunscreen-stick/preview-1.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-29
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** Sephora
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Beauty and skincare | On-model | 5:8 |
-
-- **Styles:** Editorial, Social native, Bright playful
-- **Backgrounds:** Outdoor location
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU.
-- **Product invariants:**
-  - Preserve one warm-ivory rounded rectangular tube, one matte coral cap, and one thin brushed-silver collar.
-  - Keep the cap closed and the package completely blank, with no label, logo, lettering, or added component.
-  - Keep the holding hand anatomically correct and the product separate from the face and fingers.
-- **Negative constraints:** No second product, open cap, exposed balm, application gesture, extra arm, extra hand, fused finger, missing finger, detached limb, distorted face, child, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0059](data/prompts/ec-0059-coral-sunscreen-stick-poolside-portrait.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0054-shopify-architectural-sunset"></a>
-
-### No. 6: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: SHOPIFY ARCHITECTURAL SUNSET
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
-
-#### विवरण
-
-Preserves one two-tone sculptural vase across home retail, sunset architecture, colorful interiors, adult floristry, and glassmaker craft.
-
-> This title and description use the English fallback.
-
-**Branded hero · Shopify · 5:8**
-
-#### प्रॉम्प्ट
-
-```text
-Use case: product-mockup.
-Asset type: branded hero for shopify.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one sculptural glass vase.
-Product design: one fictional unbranded hand-blown sculptural vase formed by a low transparent amber sphere fused to a tall asymmetrical cobalt-blue neck that bends gently left, with one clear circular side handle bridging sphere and neck, a thick flat clear base, and no decoration.
-Scene/backdrop: Stand the empty vase on a long travertine console inside a curved cream room where sunset enters through one tall arched opening.
-Composition/framing: Use a tall architectural composition with the vase in the lower third, complete silhouette and handle visible, and sweeping amber-cobalt caustics across the wall.
-Lighting/mood: Low golden sun, cool cobalt shadow, luminous glass transmission, and quiet plaster depth.
-Materials/textures: Render hand-blown amber and cobalt glass, optical clear handle and base, subtle bubbles, polished rim, refraction, and realistic caustics with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same amber spherical body, left-bending cobalt neck, clear circular side handle, thick flat clear base, and asymmetric proportions.
-Constraints: Keep the fused glass geometry physically plausible and use only one vase; flowers may appear only where specified. Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No flowers, person, second vase, wall art, text, clutter, or sun flare obscuring glass. No brand, text, extra vase, ceramic texture, straight neck, missing handle, second handle, cracked glass, impossible floating fusion, changed colors, excessive bubbles, child, warped flowers, or liquid spill. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### जनरेट किए गए पूर्वावलोकन
-
-##### Image 1
-
-![Amber and cobalt vase casting sunset caustics in a curved room](assets/prompts/home-amber-cobalt-glass-vase/preview-2.png)
-
-#### विवरण
-
-- **लेखक:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **स्रोत:** इस रिपॉज़िटरी के लिए मूल रचना
-- **प्रकाशित:** 2026-07-23
-- **Languages:** en
-- **प्लेटफ़ॉर्म:** Shopify
-- **लाइसेंस:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Home and furniture | Branded hero | 5:8 |
-
-- **Styles:** Architectural, Bright playful, Handmade tactile
-- **Backgrounds:** Home interior
-- **Asset purpose:** Branded hero
-- **Input requirements:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **Product invariants:**
-  - Preserve the low transparent amber spherical body and tall cobalt neck bending gently left.
-  - Preserve the clear circular side handle, thick flat clear base, polished rim, and asymmetric hand-blown proportions.
-- **Negative constraints:** No brand, text, extra vase, ceramic texture, straight neck, missing handle, second handle, cracked glass, impossible floating fusion, changed colors, excessive bubbles, child, warped flowers, or liquid spill. No readable text, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0054](data/prompts/ec-0054-amber-cobalt-glass-vase-platform-set.json)
-
-</details>
-
-**[🚀 अभी आज़माएँ →](https://www.pixpix.com/)**
-
----
-
 <a id="all-prompts"></a>
 
 ## सभी प्रॉम्प्ट
@@ -958,6 +972,11 @@ Avoid: No flowers, person, second vase, wall art, text, clutter, or sun flare ob
 
 | Preview | Collection | Industry | Prompts |
 |---|---|---|---:|
+| [![Olive three-tier rolling storage cart in a rose-and-burgundy bathroom](assets/prompts/home-olive-storage-cart/preview-1.png)](catalog/ec-0068-olive-three-tier-cart-bathroom.md) | [**Olive Three-Tier Storage Cart Colorful Bathroom**](catalog/ec-0068-olive-three-tier-cart-bathroom.md)<br>2026-07-29 | Home and furniture | **1** |
+| [![Adult athlete performing a goblet squat with a cobalt adjustable kettlebell](assets/prompts/fitness-cobalt-kettlebell/preview-1.png)](catalog/ec-0067-cobalt-kettlebell-goblet-squat.md) | [**Cobalt Adjustable Kettlebell Goblet Squat**](catalog/ec-0067-cobalt-kettlebell-goblet-squat.md)<br>2026-07-29 | Fitness and wellness | **1** |
+| [![Eleven colorful wooden balancing stones arranged in a sunny playroom](assets/prompts/toys-rainbow-balancing-stones/preview-1.png)](catalog/ec-0066-rainbow-balancing-stones-playroom.md) | [**Rainbow Wooden Balancing Stones Playroom**](catalog/ec-0066-rainbow-balancing-stones-playroom.md)<br>2026-07-29 | Toys and kids | **1** |
+| [![Adult model in side profile wearing one hammered-gold baroque pearl earring](assets/prompts/jewelry-baroque-pearl-profile/preview-1.png)](catalog/ec-0065-baroque-pearl-earring-profile.md) | [**Baroque Pearl Earring Artisan Profile**](catalog/ec-0065-baroque-pearl-earring-profile.md)<br>2026-07-29 | Jewelry | **1** |
+| [![Translucent smoky-violet earbud charging case glowing on a cobalt creator desk](assets/prompts/electronics-smoky-violet-earbuds/preview-1.png)](catalog/ec-0064-smoky-violet-earbuds-neon-hero.md) | [**Smoky Violet Earbuds Neon Creator-Desk Hero**](catalog/ec-0064-smoky-violet-earbuds-neon-hero.md)<br>2026-07-29 | Consumer electronics | **1** |
 | [![Adult whippet resting on a sand boucle orthopedic dog bed](assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png)](catalog/ec-0063-sand-orthopedic-dog-bed-lifestyle.md) | [**Sand Orthopedic Dog Bed Morning Lifestyle**](catalog/ec-0063-sand-orthopedic-dog-bed-lifestyle.md)<br>2026-07-29 | Pet supplies | **1** |
 | [![Graphite magnetic phone mount installed on a dawn-lit dashboard](assets/prompts/automotive-graphite-phone-mount/preview-1.png)](catalog/ec-0062-graphite-magnetic-phone-mount-feature.md) | [**Graphite Magnetic Phone Mount Dashboard Feature**](catalog/ec-0062-graphite-magnetic-phone-mount-feature.md)<br>2026-07-29 | Automotive accessories | **1** |
 | [![Three scoops of pistachio gelato on sunlit celadon tiles](assets/prompts/food-pistachio-gelato/preview-1.png)](catalog/ec-0061-pistachio-gelato-tile-editorial.md) | [**Pistachio Gelato Tile Editorial**](catalog/ec-0061-pistachio-gelato-tile-editorial.md)<br>2026-07-29 | Food and beverage | **1** |
@@ -1022,7 +1041,7 @@ Avoid: No flowers, person, second vase, wall art, text, clutter, or sun flare ob
 | [![Technical jacket in a flash-lit fisheye streetwear scene](assets/prompts/fashion-jacket/preview-1.png)](catalog/ec-0002-social-native-technical-jacket-triptych.md) | [**Social-Native Technical Jacket Triptych**](catalog/ec-0002-social-native-technical-jacket-triptych.md)<br>2026-07-20 | Fashion | **3** |
 | [![Celadon serum framed by a sculptural arc of water](assets/prompts/beauty-serum/preview-1.png)](catalog/ec-0001-platform-native-serum-campaign-triptych.md) | [**Platform-Native Serum Art Direction Triptych**](catalog/ec-0001-platform-native-serum-campaign-triptych.md)<br>2026-07-20 | Beauty and skincare | **3** |
 
-> Total prompts: **240** · Open full collection: click any preview or collection title.
+> Total prompts: **245** · Open full collection: click any preview or collection title.
 
 <a id="how-to-contribute"></a>
 

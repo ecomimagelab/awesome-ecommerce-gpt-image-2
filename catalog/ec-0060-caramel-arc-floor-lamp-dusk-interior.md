@@ -12,7 +12,7 @@ A moody Wayfair lifestyle image built around one structurally plausible caramel-
 
 ### No. 1: Home and furniture — Caramel Arc Floor Lamp Dusk Interior: WAYFAIR DUSK INTERIOR
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
 
 #### Description
 

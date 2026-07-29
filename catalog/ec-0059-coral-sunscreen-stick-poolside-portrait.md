@@ -12,7 +12,7 @@ A bright Sephora-oriented beauty portrait that keeps a fictional coral-capped su
 
 ### No. 1: Beauty and skincare — Coral Sunscreen Stick Poolside Portrait: SEPHORA POOLSIDE PORTRAIT
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
 
 #### Description
 

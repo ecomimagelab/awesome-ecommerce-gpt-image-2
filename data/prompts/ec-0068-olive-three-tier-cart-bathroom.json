@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0068",
+  "slug": "olive-three-tier-cart-bathroom",
+  "model": "gpt-image-2",
+  "title": "Olive Three-Tier Storage Cart Colorful Bathroom",
+  "description": "A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.",
+  "prompt": "Create an elevated colorful-interior hero for one fictional modular rolling storage cart, preserving all three trays, four legs, four wheels, structural connections, and practical organization details.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "home-and-furniture",
+  "useCases": ["lifestyle-scene"],
+  "styles": ["architectural", "quiet-living", "editorial"],
+  "backgrounds": ["home-interior"],
+  "platforms": ["shopify"],
+  "aspectRatios": ["4:5"],
+  "assetPurpose": "branded-hero",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront."
+  },
+  "productInvariants": [
+    "Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.",
+    "Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.",
+    "Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous."
+  ],
+  "negativePrompt": "No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "shopify-colorful-bathroom",
+      "title": "SHOPIFY COLORFUL BATHROOM",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "branded-hero",
+      "platforms": ["shopify"],
+      "background": "home-interior",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: Shopify home-organization lifestyle hero, portrait 4:5.\nPrimary request: Create one ultra-photorealistic premium interior product photograph for exactly one fictional unbranded modular rolling storage cart.\nProduct design: Use one slim three-tier cart in muted olive powder-coated steel, with three identical shallow rounded trays, four straight tubular legs, two arched side handles integrated into the frame, and exactly four small burnt-orange caster wheels touching the floor. All tray-to-leg and leg-to-wheel connections must be continuous and structurally plausible.\nContents: Arrange a restrained set of folded cream hand towels, two amber glass bottles with blank label-free surfaces, one natural-bristle brush, and three rolled sage washcloths across the trays. Show no readable packaging.\nScene/backdrop: Use a characterful contemporary bathroom with a burgundy micro-cement floor, pale rose limewash walls, one fluted-glass partition softly out of focus, and a narrow stripe of morning sunlight. Show no toilet, bathtub, sink, or person.\nStyle/medium: Use elevated colorful-interior editorial photography with design-magazine sophistication and warm lived-in realism.\nComposition/framing: Use a portrait 4:5 eye-level three-quarter view. Show the entire cart including all four wheels, the complete frame, and all three trays. Let the cart fill about 65% of the frame and use negative space with architectural color blocking.\nLighting/mood: Use warm directional morning light, soft deep shadows, olive-and-burgundy color harmony, and polished but natural contrast.\nMaterials/textures: Render powder-coated steel, matte micro-cement, fluffy cotton, amber glass, soft limewash, and fluted glass.\nProduct invariants: Preserve exactly one cart, three trays, four legs, two handles, and four wheels.\nConstraints: Keep a straight vertical frame, level trays, grounded wheels, realistic load and shadows, and unobstructed structural connections.\nAvoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, bathroom fixtures, readable text, letters, numbers, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-olive-storage-cart/preview-1.png",
+        "alt": "Olive three-tier rolling storage cart in a rose-and-burgundy bathroom",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "橄榄绿三层收纳车彩色浴室场景",
+      "description": "面向 Shopify 的设计感家居收纳主视觉，在玫瑰与酒红色浴室中完整展示三层托盘、四条支腿和四个橙色脚轮。"
+    }
+  }
+}

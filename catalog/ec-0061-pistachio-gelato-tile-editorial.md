@@ -12,7 +12,7 @@ A sunny DoorDash overhead creative that makes one text-free pistachio gelato tub
 
 ### No. 1: Food and beverage — Pistachio Gelato Tile Editorial: DOORDASH SUMMER OVERHEAD
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
 
 #### Description
 

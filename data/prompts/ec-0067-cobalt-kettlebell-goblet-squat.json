@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0067",
+  "slug": "cobalt-kettlebell-goblet-squat",
+  "model": "gpt-image-2",
+  "title": "Cobalt Adjustable Kettlebell Goblet Squat",
+  "description": "A dynamic Decathlon training campaign with a full-body athlete performing a controlled goblet squat while gripping one cobalt adjustable kettlebell naturally with both hands.",
+  "prompt": "Create an anatomically accurate vertical training image for one fictional adjustable kettlebell, keeping the full athlete, grip, posture, product handle, and floor contact commercially believable.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "fitness-and-wellness",
+  "useCases": ["lifestyle-scene"],
+  "styles": ["outdoor-performance", "cinematic", "editorial"],
+  "backgrounds": ["lifestyle-location"],
+  "platforms": ["decathlon"],
+  "aspectRatios": ["5:8"],
+  "assetPurpose": "social-creative",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign."
+  },
+  "productInvariants": [
+    "Preserve exactly one matte cobalt kettlebell with one continuous dark handle and one narrow apricot adjustment ring.",
+    "Keep exactly one adult athlete gripping the same handle securely with two natural hands.",
+    "Keep the full body and both shoes visible, with aligned knees, planted feet, a neutral spine, and balanced squat posture."
+  ],
+  "negativePrompt": "No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent handle, floating weight, impossible squat, cropped foot, other equipment, second person, mirror reflection, readable text, number, brand, logo, trademark, watermark, collage, frame, or border.",
+  "variants": [
+    {
+      "id": "decathlon-studio-squat",
+      "title": "DECATHLON STUDIO SQUAT",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "social-creative",
+      "platforms": ["decathlon"],
+      "background": "lifestyle-location",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: ads-marketing.\nAsset type: Decathlon vertical fitness social creative, portrait 5:8.\nPrimary request: Create one ultra-photorealistic dynamic training photograph featuring exactly one healthy adult athlete using exactly one fictional unbranded adjustable kettlebell.\nSubject: Show one athletic adult woman in her late twenties performing a controlled two-handed goblet squat, holding one matte cobalt kettlebell securely at chest height by its broad handle. The kettlebell has a compact rounded body, one continuous dark handle, and a narrow apricot adjustment ring, with no numbers, labels, or display.\nPose/anatomy: Keep the full body visible from head to shoes, feet planted shoulder-width, knees aligned over toes, neutral straight spine, elbows pointing down, both hands clearly gripping the same handle, five fingers per hand where visible, balanced weight, and natural shoulder and hip alignment.\nWardrobe: Use a simple rust-red performance tank, deep navy leggings, and plain off-white trainers with no visible logos.\nScene/backdrop: Use a raw concrete training studio with one cobalt floor lane, tall frosted windows, faint chalk haze, and no other equipment or people.\nStyle/medium: Use premium performance-campaign photography with authentic exertion and restrained commercial retouching.\nComposition/framing: Use a vertical 5:8 low three-quarter view. Keep the complete athlete and kettlebell uncropped, place the product near the central third, use strong diagonal window light, and preserve generous headroom.\nLighting/mood: Use cool daylight with warm skin highlights, crisp sculptural shadows, and controlled energy.\nMaterials/textures: Render realistic skin pores and subtle perspiration, matte powder-coated metal, a ribbed rubber ring, technical fabric, and concrete grain.\nProduct invariants: Preserve one person, one kettlebell, one continuous handle, one apricot ring, two arms, two hands, two legs, and two feet.\nConstraints: Keep all joints, fingers, grip, posture, floor contact, and product geometry anatomically and mechanically plausible.\nAvoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent kettlebell handle, floating weight, impossible squat, cropped feet, other equipment, mirror reflection, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/fitness-cobalt-kettlebell/preview-1.png",
+        "alt": "Adult athlete performing a goblet squat with a cobalt adjustable kettlebell",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "钴蓝可调壶铃高脚杯深蹲训练图",
+      "description": "面向 Decathlon 的动态训练创意，完整展示运动员以双手自然握持一只钴蓝可调壶铃并完成受控深蹲。"
+    }
+  }
+}

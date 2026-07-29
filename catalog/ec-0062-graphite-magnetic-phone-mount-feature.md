@@ -12,7 +12,7 @@ A technical Amazon secondary image that clearly shows the complete magnetic face
 
 ### No. 1: Automotive accessories — Graphite Magnetic Phone Mount Dashboard Feature: AMAZON DASHBOARD FEATURE
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
 
 #### Description
 

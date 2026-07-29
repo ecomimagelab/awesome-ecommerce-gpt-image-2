@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-07-29T00:00:00.000Z",
-  "promptCount": 63,
-  "variantCount": 240,
+  "promptCount": 68,
+  "variantCount": 245,
   "prompts": [
     {
       "$schema": "../schema.json",
@@ -10424,6 +10424,506 @@
         "zh": {
           "title": "沙色骨科宠物床晨光生活图",
           "description": "面向 Chewy 的安静生活方式场景，展示沙色圈绒骨科宠物床、苔绿色绗缝垫和身体结构自然的成年惠比特犬。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0064",
+      "slug": "smoky-violet-earbuds-neon-hero",
+      "model": "gpt-image-2",
+      "title": "Smoky Violet Earbuds Neon Creator-Desk Hero",
+      "description": "A high-energy TikTok Shop electronics hero with two pearl-white earbuds seated inside a translucent smoky-violet charging case on a cobalt and magenta creator desk.",
+      "prompt": "Create a polished vertical social-commerce hero for one fictional unbranded true-wireless earbuds set, preserving the exact two-earbud count and physically plausible charging-case construction.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "consumer-electronics",
+      "useCases": [
+        "social-ad"
+      ],
+      "styles": [
+        "social-native",
+        "cinematic",
+        "dark-moody"
+      ],
+      "backgrounds": [
+        "lifestyle-location"
+      ],
+      "platforms": [
+        "tiktok-shop"
+      ],
+      "aspectRatios": [
+        "4:5"
+      ],
+      "assetPurpose": "social-creative",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing."
+      },
+      "productInvariants": [
+        "Preserve one open pebble-shaped translucent smoky-violet charging case with one connected lid and one plausible brushed-silver hinge.",
+        "Keep exactly two pearl-white stemless earbuds seated in two distinct charging wells.",
+        "Keep the complete product uncropped with clean mirrored earbud geometry and no floating or duplicated components."
+      ],
+      "negativePrompt": "No hands, people, phone, laptop, extra earbud, missing earbud, second case, warped hinge, melted plastic, duplicated part, cable, dirt, condensation, readable text, letter, number, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "tiktok-neon-creator-desk",
+          "title": "TIKTOK SHOP NEON CREATOR DESK",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "tiktok-shop"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: ads-marketing.\nAsset type: TikTok Shop vertical social-commerce hero, portrait 4:5.\nPrimary request: Create one ultra-photorealistic high-end campaign photograph for exactly one fictional unbranded pair of true-wireless earbuds and its open charging case.\nScene/backdrop: Use a dark creator desk at blue hour, a glossy cobalt acrylic surface, one soft electric-violet light ribbon in the distant background, restrained haze, and no other electronics.\nSubject: Show one open pebble-shaped charging case in translucent smoky-violet polycarbonate with a brushed-silver inner hinge and exactly two small pearl-white stemless earbuds seated correctly inside. Both earbuds must have clean mirrored geometry and physically plausible speaker openings. Add one subtle circular pool of magenta light beneath the case.\nStyle/medium: Use premium consumer-electronics photography with energetic social-native styling, realistic materials, and no cheap CGI appearance.\nComposition/framing: Use a low close three-quarter hero angle. Keep the complete case fully visible, centered slightly below the middle, filling roughly 55% of the frame, with generous dark negative space above and no cropped components.\nLighting/mood: Use cobalt edge light, magenta underglow, one precise white highlight on the lid rim, cinematic contrast, rich blacks, and commercially readable product detail.\nMaterials/textures: Render translucent polycarbonate, a satin-metal hinge, soft matte earbuds, glossy acrylic reflections, and clean condensation-free surfaces.\nProduct invariants: Preserve exactly one open case, one connected lid, one hinge, two charging wells, and two earbuds.\nConstraints: Both earbuds must be fully supported in their charging wells; the lid must connect through one plausible hinge; keep symmetric product geometry and no floating pieces or cables.\nAvoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge, melted plastic, duplicated parts, dirt, condensation, readable text, letters, numbers, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-smoky-violet-earbuds/preview-1.png",
+            "alt": "Translucent smoky-violet earbud charging case glowing on a cobalt creator desk",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "烟紫透明耳机霓虹创作者桌面主视觉",
+          "description": "面向 TikTok Shop 的高能电子产品主视觉，以钴蓝和洋红光影呈现烟紫透明充电盒与两枚珍珠白耳机。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0065",
+      "slug": "baroque-pearl-earring-profile",
+      "model": "gpt-image-2",
+      "title": "Baroque Pearl Earring Artisan Profile",
+      "description": "An intimate Etsy artisan-jewelry profile that clearly shows one hammered-gold stud and baroque pearl attached naturally through a model's visible earlobe.",
+      "prompt": "Create a refined artisan-jewelry side-profile portrait that showcases one fictional pearl-drop earring with correct ear anatomy, attachment, gravity, and natural skin texture.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "jewelry",
+      "useCases": [
+        "on-model"
+      ],
+      "styles": [
+        "handmade-tactile",
+        "editorial",
+        "luxury-premium"
+      ],
+      "backgrounds": [
+        "lifestyle-location"
+      ],
+      "platforms": [
+        "etsy"
+      ],
+      "aspectRatios": [
+        "5:8"
+      ],
+      "assetPurpose": "social-creative",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded design; when adapting it, provide owned jewelry photography and an approved model reference."
+      },
+      "productInvariants": [
+        "Preserve exactly one visible earring composed of one irregular hammered-gold stud, one small gold connector loop, and one baroque freshwater pearl.",
+        "Keep the earring physically inserted through the one fully visible earlobe and hanging naturally under gravity.",
+        "Keep the far ear and far-side earring completely outside the frame so no jewelry appears to float beside the jaw."
+      ],
+      "negativePrompt": "No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hand, necklace, ring, headwear, plastic skin, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+      "variants": [
+        {
+          "id": "etsy-artisan-profile",
+          "title": "ETSY ARTISAN PROFILE",
+          "useCase": "on-model",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "etsy"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: photorealistic-natural.\nAsset type: Etsy artisan-jewelry listing lifestyle image, portrait 5:8.\nPrimary request: Create one ultra-photorealistic refined editorial side-profile portrait that clearly showcases exactly one fictional handmade pearl-drop earring worn by one adult woman. The jewelry is sold as a pair, but the photograph intentionally displays only the near-side earring.\nSubject: Show one adult woman in her early thirties in a clean right-facing side profile. The near-side left ear is fully visible from helix to earlobe. Her far ear and far-side earring are completely outside the camera view. Short dark curly hair is tucked securely behind the visible ear. Preserve natural skin texture, a calm expression, and anatomically plausible face, jaw, neck, ear, and shoulder.\nJewelry: Show exactly one visible earring: one tiny irregular hammered-gold stud inserted through the visible earlobe, connected by one small gold loop to one baroque freshwater pearl drop. The attachment and gravity must be physically plausible.\nWardrobe: Use a simple square-neck charcoal linen top, with no necklace and no other jewelry.\nScene/backdrop: Use a muted terracotta plaster wall with a soft arched window shadow and no furniture or props.\nStyle/medium: Create an elevated independent-designer editorial portrait that feels tactile and intimate, with subtle film grain, realistic pores, and fine hair.\nComposition/framing: Use a vertical 5:8 shoulder-up tight side profile. The subject faces right; place the visible ear and earring near the upper central third and render them tack sharp. Keep the entire earring unobstructed and show no hands.\nLighting/mood: Use warm late-afternoon side light with soft fill, luminous pearl nacre, a controlled gold highlight, and quiet artisanal luxury.\nMaterials/textures: Render real skin, individual curly hair strands, hammered recycled-gold texture, organic pearl nacre, woven linen, and limewashed plaster.\nProduct invariants: Preserve exactly one visible stud, one connector loop, one pearl, one earring, and one fully visible ear; keep the far ear and other earring completely outside the frame.\nConstraints: The earring must attach through the visible earlobe; keep facial, ear, jaw, neck, and shoulder anatomy natural; avoid plastic skin.\nAvoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hands, necklace, rings, headwear, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/jewelry-baroque-pearl-profile/preview-1.png",
+            "alt": "Adult model in side profile wearing one hammered-gold baroque pearl earring",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "巴洛克珍珠耳环手作侧脸特写",
+          "description": "面向 Etsy 的亲密手作珠宝侧脸图，清楚展示锤纹金耳钉、连接环与巴洛克珍珠如何自然连接在耳垂上。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0066",
+      "slug": "rainbow-balancing-stones-playroom",
+      "model": "gpt-image-2",
+      "title": "Rainbow Wooden Balancing Stones Playroom",
+      "description": "A bright Shopee catalog creative with exactly eleven tactile wooden stones: eight in a gravity-aware tower and three loose pieces in a colorful contemporary playroom.",
+      "prompt": "Create a sophisticated kids-toy catalog scene for one fictional eleven-piece wooden balancing-stone set, with exact piece count, stable contact points, and tactile child-safe materials.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "toys-and-kids",
+      "useCases": [
+        "catalog-image"
+      ],
+      "styles": [
+        "bright-playful",
+        "handmade-tactile",
+        "editorial"
+      ],
+      "backgrounds": [
+        "color-studio"
+      ],
+      "platforms": [
+        "shopee"
+      ],
+      "aspectRatios": [
+        "4:5"
+      ],
+      "assetPurpose": "catalog-image",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded toy; use owned product photography and verify applicable toy-safety claims when adapting it."
+      },
+      "productInvariants": [
+        "Preserve exactly eleven faceted wooden stones in coral, saffron, sky blue, mint, plum, and natural beech.",
+        "Arrange exactly eight stones in one stable tower and exactly three loose stones on the floor.",
+        "Keep every piece fully visible, with softly rounded edges, visible wood grain, and physically believable contact shadows."
+      ],
+      "negativePrompt": "No child, adult, hand, letter block, extra toy, second tower, extra stone, missing stone, floating piece, impossible balance, sharp edge, damaged paint, plastic texture, face, hole, printed mark, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+      "variants": [
+        {
+          "id": "shopee-color-playroom",
+          "title": "SHOPEE COLOR PLAYROOM",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "shopee"
+          ],
+          "background": "color-studio",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: product-mockup.\nAsset type: Shopee kids-toy vertical catalog creative, portrait 4:5.\nPrimary request: Create a bright premium product photograph of one fictional unbranded open-ended wooden balancing-stone toy set arranged as a playful but physically stable tower.\nSubject: Show exactly eleven faceted wooden balancing stones in graduated sizes using coral, saffron, sky blue, mint, plum, and natural beech, with visible wood grain and softly rounded safe edges. Arrange eight stones into one stable asymmetrical tower and place three loose stones on the floor beside it. Every stone must be fully visible and physically plausible, with no impossible hovering.\nScene/backdrop: Use a sunny contemporary playroom with a warm cream floor, a large apricot color-block wall, one soft semicircle of aqua in the far background, no shelves, and no other toys.\nStyle/medium: Use sophisticated children's-design catalog photography, bright playful color, real tactile wood, and gentle editorial polish.\nComposition/framing: Use a portrait 4:5 child-eye-level camera. Center the full tower in the lower two-thirds, keep all eleven stones visible, preserve clean negative space above, and crop no pieces.\nLighting/mood: Use crisp soft daylight from one side, cheerful but restrained color, and natural contact shadows.\nMaterials/textures: Render matte child-safe paint, subtle beech grain, gently sanded edges, warm plaster, and a clean linoleum floor.\nProduct invariants: Preserve exactly eleven stones total, with eight in one tower and three loose beside it.\nConstraints: The tower must obey gravity with clear contact points; pieces are large enough to avoid a miniature appearance and have no holes, faces, or printed markings.\nAvoid: No child, adult, hands, blocks with letters, extra toys, second tower, floating piece, impossible balance, sharp edges, damaged paint, plastic texture, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/toys-rainbow-balancing-stones/preview-1.png",
+            "alt": "Eleven colorful wooden balancing stones arranged in a sunny playroom",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "彩虹木质平衡石游戏室目录图",
+          "description": "面向 Shopee 的明亮玩具目录创意，精确呈现十一块有木纹的平衡石：八块组成稳定塔形，三块散放在旁边。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0067",
+      "slug": "cobalt-kettlebell-goblet-squat",
+      "model": "gpt-image-2",
+      "title": "Cobalt Adjustable Kettlebell Goblet Squat",
+      "description": "A dynamic Decathlon training campaign with a full-body athlete performing a controlled goblet squat while gripping one cobalt adjustable kettlebell naturally with both hands.",
+      "prompt": "Create an anatomically accurate vertical training image for one fictional adjustable kettlebell, keeping the full athlete, grip, posture, product handle, and floor contact commercially believable.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "fitness-and-wellness",
+      "useCases": [
+        "lifestyle-scene"
+      ],
+      "styles": [
+        "outdoor-performance",
+        "cinematic",
+        "editorial"
+      ],
+      "backgrounds": [
+        "lifestyle-location"
+      ],
+      "platforms": [
+        "decathlon"
+      ],
+      "aspectRatios": [
+        "5:8"
+      ],
+      "assetPurpose": "social-creative",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign."
+      },
+      "productInvariants": [
+        "Preserve exactly one matte cobalt kettlebell with one continuous dark handle and one narrow apricot adjustment ring.",
+        "Keep exactly one adult athlete gripping the same handle securely with two natural hands.",
+        "Keep the full body and both shoes visible, with aligned knees, planted feet, a neutral spine, and balanced squat posture."
+      ],
+      "negativePrompt": "No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent handle, floating weight, impossible squat, cropped foot, other equipment, second person, mirror reflection, readable text, number, brand, logo, trademark, watermark, collage, frame, or border.",
+      "variants": [
+        {
+          "id": "decathlon-studio-squat",
+          "title": "DECATHLON STUDIO SQUAT",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "decathlon"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: ads-marketing.\nAsset type: Decathlon vertical fitness social creative, portrait 5:8.\nPrimary request: Create one ultra-photorealistic dynamic training photograph featuring exactly one healthy adult athlete using exactly one fictional unbranded adjustable kettlebell.\nSubject: Show one athletic adult woman in her late twenties performing a controlled two-handed goblet squat, holding one matte cobalt kettlebell securely at chest height by its broad handle. The kettlebell has a compact rounded body, one continuous dark handle, and a narrow apricot adjustment ring, with no numbers, labels, or display.\nPose/anatomy: Keep the full body visible from head to shoes, feet planted shoulder-width, knees aligned over toes, neutral straight spine, elbows pointing down, both hands clearly gripping the same handle, five fingers per hand where visible, balanced weight, and natural shoulder and hip alignment.\nWardrobe: Use a simple rust-red performance tank, deep navy leggings, and plain off-white trainers with no visible logos.\nScene/backdrop: Use a raw concrete training studio with one cobalt floor lane, tall frosted windows, faint chalk haze, and no other equipment or people.\nStyle/medium: Use premium performance-campaign photography with authentic exertion and restrained commercial retouching.\nComposition/framing: Use a vertical 5:8 low three-quarter view. Keep the complete athlete and kettlebell uncropped, place the product near the central third, use strong diagonal window light, and preserve generous headroom.\nLighting/mood: Use cool daylight with warm skin highlights, crisp sculptural shadows, and controlled energy.\nMaterials/textures: Render realistic skin pores and subtle perspiration, matte powder-coated metal, a ribbed rubber ring, technical fabric, and concrete grain.\nProduct invariants: Preserve one person, one kettlebell, one continuous handle, one apricot ring, two arms, two hands, two legs, and two feet.\nConstraints: Keep all joints, fingers, grip, posture, floor contact, and product geometry anatomically and mechanically plausible.\nAvoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent kettlebell handle, floating weight, impossible squat, cropped feet, other equipment, mirror reflection, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/fitness-cobalt-kettlebell/preview-1.png",
+            "alt": "Adult athlete performing a goblet squat with a cobalt adjustable kettlebell",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "钴蓝可调壶铃高脚杯深蹲训练图",
+          "description": "面向 Decathlon 的动态训练创意，完整展示运动员以双手自然握持一只钴蓝可调壶铃并完成受控深蹲。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0068",
+      "slug": "olive-three-tier-cart-bathroom",
+      "model": "gpt-image-2",
+      "title": "Olive Three-Tier Storage Cart Colorful Bathroom",
+      "description": "A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.",
+      "prompt": "Create an elevated colorful-interior hero for one fictional modular rolling storage cart, preserving all three trays, four legs, four wheels, structural connections, and practical organization details.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "home-and-furniture",
+      "useCases": [
+        "lifestyle-scene"
+      ],
+      "styles": [
+        "architectural",
+        "quiet-living",
+        "editorial"
+      ],
+      "backgrounds": [
+        "home-interior"
+      ],
+      "platforms": [
+        "shopify"
+      ],
+      "aspectRatios": [
+        "4:5"
+      ],
+      "assetPurpose": "branded-hero",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront."
+      },
+      "productInvariants": [
+        "Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.",
+        "Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.",
+        "Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous."
+      ],
+      "negativePrompt": "No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "shopify-colorful-bathroom",
+          "title": "SHOPIFY COLORFUL BATHROOM",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "shopify"
+          ],
+          "background": "home-interior",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: photorealistic-natural.\nAsset type: Shopify home-organization lifestyle hero, portrait 4:5.\nPrimary request: Create one ultra-photorealistic premium interior product photograph for exactly one fictional unbranded modular rolling storage cart.\nProduct design: Use one slim three-tier cart in muted olive powder-coated steel, with three identical shallow rounded trays, four straight tubular legs, two arched side handles integrated into the frame, and exactly four small burnt-orange caster wheels touching the floor. All tray-to-leg and leg-to-wheel connections must be continuous and structurally plausible.\nContents: Arrange a restrained set of folded cream hand towels, two amber glass bottles with blank label-free surfaces, one natural-bristle brush, and three rolled sage washcloths across the trays. Show no readable packaging.\nScene/backdrop: Use a characterful contemporary bathroom with a burgundy micro-cement floor, pale rose limewash walls, one fluted-glass partition softly out of focus, and a narrow stripe of morning sunlight. Show no toilet, bathtub, sink, or person.\nStyle/medium: Use elevated colorful-interior editorial photography with design-magazine sophistication and warm lived-in realism.\nComposition/framing: Use a portrait 4:5 eye-level three-quarter view. Show the entire cart including all four wheels, the complete frame, and all three trays. Let the cart fill about 65% of the frame and use negative space with architectural color blocking.\nLighting/mood: Use warm directional morning light, soft deep shadows, olive-and-burgundy color harmony, and polished but natural contrast.\nMaterials/textures: Render powder-coated steel, matte micro-cement, fluffy cotton, amber glass, soft limewash, and fluted glass.\nProduct invariants: Preserve exactly one cart, three trays, four legs, two handles, and four wheels.\nConstraints: Keep a straight vertical frame, level trays, grounded wheels, realistic load and shadows, and unobstructed structural connections.\nAvoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, bathroom fixtures, readable text, letters, numbers, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/home-olive-storage-cart/preview-1.png",
+            "alt": "Olive three-tier rolling storage cart in a rose-and-burgundy bathroom",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "橄榄绿三层收纳车彩色浴室场景",
+          "description": "面向 Shopify 的设计感家居收纳主视觉，在玫瑰与酒红色浴室中完整展示三层托盘、四条支腿和四个橙色脚轮。"
         }
       }
     }

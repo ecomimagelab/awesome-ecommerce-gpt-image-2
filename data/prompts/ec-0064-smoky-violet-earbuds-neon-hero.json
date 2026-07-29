@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0064",
+  "slug": "smoky-violet-earbuds-neon-hero",
+  "model": "gpt-image-2",
+  "title": "Smoky Violet Earbuds Neon Creator-Desk Hero",
+  "description": "A high-energy TikTok Shop electronics hero with two pearl-white earbuds seated inside a translucent smoky-violet charging case on a cobalt and magenta creator desk.",
+  "prompt": "Create a polished vertical social-commerce hero for one fictional unbranded true-wireless earbuds set, preserving the exact two-earbud count and physically plausible charging-case construction.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "consumer-electronics",
+  "useCases": ["social-ad"],
+  "styles": ["social-native", "cinematic", "dark-moody"],
+  "backgrounds": ["lifestyle-location"],
+  "platforms": ["tiktok-shop"],
+  "aspectRatios": ["4:5"],
+  "assetPurpose": "social-creative",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing."
+  },
+  "productInvariants": [
+    "Preserve one open pebble-shaped translucent smoky-violet charging case with one connected lid and one plausible brushed-silver hinge.",
+    "Keep exactly two pearl-white stemless earbuds seated in two distinct charging wells.",
+    "Keep the complete product uncropped with clean mirrored earbud geometry and no floating or duplicated components."
+  ],
+  "negativePrompt": "No hands, people, phone, laptop, extra earbud, missing earbud, second case, warped hinge, melted plastic, duplicated part, cable, dirt, condensation, readable text, letter, number, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "tiktok-neon-creator-desk",
+      "title": "TIKTOK SHOP NEON CREATOR DESK",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": ["tiktok-shop"],
+      "background": "lifestyle-location",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: ads-marketing.\nAsset type: TikTok Shop vertical social-commerce hero, portrait 4:5.\nPrimary request: Create one ultra-photorealistic high-end campaign photograph for exactly one fictional unbranded pair of true-wireless earbuds and its open charging case.\nScene/backdrop: Use a dark creator desk at blue hour, a glossy cobalt acrylic surface, one soft electric-violet light ribbon in the distant background, restrained haze, and no other electronics.\nSubject: Show one open pebble-shaped charging case in translucent smoky-violet polycarbonate with a brushed-silver inner hinge and exactly two small pearl-white stemless earbuds seated correctly inside. Both earbuds must have clean mirrored geometry and physically plausible speaker openings. Add one subtle circular pool of magenta light beneath the case.\nStyle/medium: Use premium consumer-electronics photography with energetic social-native styling, realistic materials, and no cheap CGI appearance.\nComposition/framing: Use a low close three-quarter hero angle. Keep the complete case fully visible, centered slightly below the middle, filling roughly 55% of the frame, with generous dark negative space above and no cropped components.\nLighting/mood: Use cobalt edge light, magenta underglow, one precise white highlight on the lid rim, cinematic contrast, rich blacks, and commercially readable product detail.\nMaterials/textures: Render translucent polycarbonate, a satin-metal hinge, soft matte earbuds, glossy acrylic reflections, and clean condensation-free surfaces.\nProduct invariants: Preserve exactly one open case, one connected lid, one hinge, two charging wells, and two earbuds.\nConstraints: Both earbuds must be fully supported in their charging wells; the lid must connect through one plausible hinge; keep symmetric product geometry and no floating pieces or cables.\nAvoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge, melted plastic, duplicated parts, dirt, condensation, readable text, letters, numbers, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/electronics-smoky-violet-earbuds/preview-1.png",
+        "alt": "Translucent smoky-violet earbud charging case glowing on a cobalt creator desk",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "烟紫透明耳机霓虹创作者桌面主视觉",
+      "description": "面向 TikTok Shop 的高能电子产品主视觉，以钴蓝和洋红光影呈现烟紫透明充电盒与两枚珍珠白耳机。"
+    }
+  }
+}

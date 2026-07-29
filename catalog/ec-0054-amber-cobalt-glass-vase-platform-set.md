@@ -87,7 +87,7 @@ Avoid: No flower, water, hand, packaging, second vase, harsh clipping, or hidden
 
 ### No. 2: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: SHOPIFY ARCHITECTURAL SUNSET
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
 #### Description
 
