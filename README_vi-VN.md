@@ -38,9 +38,9 @@ Copy any prompt from this library into PixPix to create or edit e-commerce image
 - **Industries**
   - [Automotive accessories](#categories-automotive-accessories) · [Bags and accessories](#categories-bags-and-accessories) · [Beauty and skincare](#categories-beauty) · [Bedding and textiles](#categories-bedding-and-textiles) · [Consumer electronics](#categories-consumer-electronics) · [Cookware](#categories-cookware) · [Cycling](#categories-cycling) · [Fashion](#categories-fashion) · [Fitness and wellness](#categories-fitness-and-wellness) · [Food and beverage](#categories-food-and-beverage) · [Footwear](#categories-footwear) · [Garden and planters](#categories-garden-and-planters) · [Home and furniture](#categories-home-and-furniture) · [Jewelry](#categories-jewelry) · [Kitchen appliances](#categories-kitchen-appliances) · [Outdoor gear](#categories-outdoor-gear) · [Pet supplies](#categories-pet-supplies) · [Stationery and office](#categories-stationery-and-office) · [Tea and grocery](#categories-tea-and-grocery) · [Toys and kids](#categories-toys-and-kids) · [Travel and luggage](#categories-travel-and-luggage) · [Watches](#categories-watches)
 - **Use Cases**
-  - [Lifestyle scene](#usecases-lifestyle-scene) · [Branded hero](#usecases-branded-hero) · [Marketplace main image](#usecases-main-image) · [Social commerce ad](#usecases-social-ad) · [On-model](#usecases-on-model) · [Feature visual](#usecases-feature-callout) · [Catalog image](#usecases-catalog-image) · [Detail and macro](#usecases-detail-macro)
+  - [Lifestyle scene](#usecases-lifestyle-scene) · [Branded hero](#usecases-branded-hero) · [Marketplace main image](#usecases-main-image) · [Social commerce ad](#usecases-social-ad) · [On-model](#usecases-on-model) · [Catalog image](#usecases-catalog-image) · [Feature visual](#usecases-feature-callout) · [Detail and macro](#usecases-detail-macro)
 - **Platforms**
-  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [Xiaohongshu](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [Tmall Luxury](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [Tmall](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [Decathlon](#platforms-decathlon) · [Chewy](#platforms-chewy) · [Outdoor retail](#platforms-outdoor-retail) · [DoorDash](#platforms-doordash) · [Shopee](#platforms-shopee) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [eBay](#platforms-ebay) · [JD](#platforms-jd) · [Meituan](#platforms-meituan) · [Uber Eats](#platforms-uber-eats)
+  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [Xiaohongshu](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [Tmall Luxury](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Amazon Fashion](#platforms-amazon-fashion) · [Best Buy](#platforms-best-buy) · [Tmall](#platforms-tmall) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [Decathlon](#platforms-decathlon) · [Chewy](#platforms-chewy) · [Outdoor retail](#platforms-outdoor-retail) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [Shopee](#platforms-shopee) · [Amazon A+](#platforms-amazon-a-plus) · [eBay](#platforms-ebay) · [JD](#platforms-jd) · [Meituan](#platforms-meituan) · [Uber Eats](#platforms-uber-eats)
 
 ---
 
@@ -83,10 +83,10 @@ Each visible entry pairs one copy-ready prompt with the preview generated from t
 
 | Metric | Count |
 |---|---:|
-| Total prompts | **245** |
-| Product collections | **68** |
+| Total prompts | **250** |
+| Product collections | **73** |
 | ⭐ Prompt nổi bật | **6** |
-| Generated preview images | **245** |
+| Generated preview images | **250** |
 | Industries | **22** |
 | Platforms | **29** |
 | Last updated | **2026-07-29** |
@@ -99,43 +99,43 @@ Each visible entry pairs one copy-ready prompt with the preview generated from t
 
 > Every newly published prompt appears here first with its complete prompt and generated preview.
 
-<a id="latest-ec-0068-shopify-colorful-bathroom"></a>
+<a id="latest-ec-0073-pinterest-brutalist-courtyard"></a>
 
-### No. 1: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: SHOPIFY COLORFUL BATHROOM
+### No. 1: Garden and planters — Terracotta Olive Planter Brutalist Courtyard: PINTEREST BRUTALIST COURTYARD
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
 #### Mô tả
 
-A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.
+A save-worthy Pinterest garden editorial with one terracotta fiberstone planter, cobalt water channel, continuous ring base, and naturally rooted dwarf olive tree.
 
 > This title and description use the English fallback.
 
-**Lifestyle scene · Shopify · 4:5**
+**Lifestyle scene · Pinterest · 5:8**
 
 #### Prompt
 
 ```text
 Use case: photorealistic-natural.
-Asset type: Shopify home-organization lifestyle hero, portrait 4:5.
-Primary request: Create one ultra-photorealistic premium interior product photograph for exactly one fictional unbranded modular rolling storage cart.
-Product design: Use one slim three-tier cart in muted olive powder-coated steel, with three identical shallow rounded trays, four straight tubular legs, two arched side handles integrated into the frame, and exactly four small burnt-orange caster wheels touching the floor. All tray-to-leg and leg-to-wheel connections must be continuous and structurally plausible.
-Contents: Arrange a restrained set of folded cream hand towels, two amber glass bottles with blank label-free surfaces, one natural-bristle brush, and three rolled sage washcloths across the trays. Show no readable packaging.
-Scene/backdrop: Use a characterful contemporary bathroom with a burgundy micro-cement floor, pale rose limewash walls, one fluted-glass partition softly out of focus, and a narrow stripe of morning sunlight. Show no toilet, bathtub, sink, or person.
-Style/medium: Use elevated colorful-interior editorial photography with design-magazine sophistication and warm lived-in realism.
-Composition/framing: Use a portrait 4:5 eye-level three-quarter view. Show the entire cart including all four wheels, the complete frame, and all three trays. Let the cart fill about 65% of the frame and use negative space with architectural color blocking.
-Lighting/mood: Use warm directional morning light, soft deep shadows, olive-and-burgundy color harmony, and polished but natural contrast.
-Materials/textures: Render powder-coated steel, matte micro-cement, fluffy cotton, amber glass, soft limewash, and fluted glass.
-Product invariants: Preserve exactly one cart, three trays, four legs, two handles, and four wheels.
-Constraints: Keep a straight vertical frame, level trays, grounded wheels, realistic load and shadows, and unobstructed structural connections.
-Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, bathroom fixtures, readable text, letters, numbers, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+Asset type: Pinterest home-and-garden save-worthy editorial, portrait 5:8.
+Primary request: Create one ultra-photorealistic architectural lifestyle photograph featuring exactly one fictional unbranded sculptural self-watering planter and one healthy dwarf olive tree.
+Product design: Show one large low cylindrical planter in matte terracotta-red fiberstone with a wide softly rounded rim, one narrow cobalt-blue recessed water-level channel around the lower third, and one single continuous low circular pedestal base fully supporting the planter. The pedestal is an unbroken ring, not individual feet. Show no logo, pattern, text, saucer, wheel, leg, foot, or visible plastic insert.
+Plant: Show exactly one young dwarf olive tree emerging from dark clean soil, with one natural trunk that branches plausibly into a compact airy crown of narrow silver-green leaves. Add no fruit, flower, second trunk, or exposed root.
+Scene/backdrop: Use a sunlit brutalist courtyard with pale sand-colored board-formed concrete walls, a cobalt tiled floor, and one rounded arch opening revealing a soft peach sky. Add no furniture, person, or other plant.
+Style/medium: Use elevated architectural garden editorial, save-worthy color blocking, warm Mediterranean modernism, and realistic photographic materials rather than CGI.
+Composition/framing: Use a portrait 5:8 low eye-level view. Show the complete planter, the entire continuous circular pedestal base, soil surface, entire trunk, and full tree crown with breathing room. Place the planter in the lower third and the crown through the middle.
+Lighting/mood: Use clear late-afternoon sun creating sculptural leaf shadows, controlled highlights, terracotta-cobalt-silver-green harmony, and a calm premium atmosphere.
+Materials/textures: Render matte fiberstone pores, a recessed glazed channel, dry clean soil, real bark, individual olive leaves, board-formed concrete, and handmade tiles.
+Product invariants: Preserve exactly one planter, one tree, one trunk, one cobalt channel, and one continuous ring pedestal; keep the planter continuous, base fully grounded, and plant naturally rooted.
+Constraints: Branches and leaves grow plausibly; the tree does not merge with the wall; the complete product and circular base remain commercially readable.
+Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root, floating leaf cluster, malformed trunk, separate foot, leg, wheel, saucer, watering can, chair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 ```
 
 #### Ảnh xem trước
 
 ##### Image 1
 
-![Olive three-tier rolling storage cart in a rose-and-burgundy bathroom](assets/prompts/home-olive-storage-cart/preview-1.png)
+![Terracotta self-watering planter with dwarf olive tree in a cobalt-tiled courtyard](assets/prompts/garden-terracotta-olive-planter/preview-1.png)
 
 #### Chi tiết
 
@@ -143,7 +143,7 @@ Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf,
 - **Nguồn:** Nội dung gốc của kho này
 - **Ngày xuất bản:** 2026-07-29
 - **Languages:** en
-- **Nền tảng:** Shopify
+- **Nền tảng:** Pinterest
 - **Giấy phép:** CC-BY-4.0
 
 <details>
@@ -151,96 +151,17 @@ Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf,
 
 | Mode | Industry | Use cases | Aspect ratio |
 |---|---|---|---|
-| `text-to-image` | Home and furniture | Lifestyle scene | 4:5 |
+| `text-to-image` | Garden and planters | Lifestyle scene | 5:8 |
 
-- **Styles:** Architectural, Quiet living, Editorial
-- **Backgrounds:** Home interior
-- **Asset purpose:** Branded hero
-- **Input requirements:** No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront.
-- **Product invariants:**
-  - Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.
-  - Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.
-  - Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous.
-- **Negative constraints:** No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0068](data/prompts/ec-0068-olive-three-tier-cart-bathroom.json)
-
-</details>
-
-**[🚀 Thử ngay →](https://www.pixpix.com/)**
-
----
-
-<a id="latest-ec-0067-decathlon-studio-squat"></a>
-
-### No. 2: Fitness and wellness — Cobalt Adjustable Kettlebell Goblet Squat: DECATHLON STUDIO SQUAT
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
-
-#### Mô tả
-
-A dynamic Decathlon training campaign with a full-body athlete performing a controlled goblet squat while gripping one cobalt adjustable kettlebell naturally with both hands.
-
-> This title and description use the English fallback.
-
-**Lifestyle scene · Decathlon · 5:8**
-
-#### Prompt
-
-```text
-Use case: ads-marketing.
-Asset type: Decathlon vertical fitness social creative, portrait 5:8.
-Primary request: Create one ultra-photorealistic dynamic training photograph featuring exactly one healthy adult athlete using exactly one fictional unbranded adjustable kettlebell.
-Subject: Show one athletic adult woman in her late twenties performing a controlled two-handed goblet squat, holding one matte cobalt kettlebell securely at chest height by its broad handle. The kettlebell has a compact rounded body, one continuous dark handle, and a narrow apricot adjustment ring, with no numbers, labels, or display.
-Pose/anatomy: Keep the full body visible from head to shoes, feet planted shoulder-width, knees aligned over toes, neutral straight spine, elbows pointing down, both hands clearly gripping the same handle, five fingers per hand where visible, balanced weight, and natural shoulder and hip alignment.
-Wardrobe: Use a simple rust-red performance tank, deep navy leggings, and plain off-white trainers with no visible logos.
-Scene/backdrop: Use a raw concrete training studio with one cobalt floor lane, tall frosted windows, faint chalk haze, and no other equipment or people.
-Style/medium: Use premium performance-campaign photography with authentic exertion and restrained commercial retouching.
-Composition/framing: Use a vertical 5:8 low three-quarter view. Keep the complete athlete and kettlebell uncropped, place the product near the central third, use strong diagonal window light, and preserve generous headroom.
-Lighting/mood: Use cool daylight with warm skin highlights, crisp sculptural shadows, and controlled energy.
-Materials/textures: Render realistic skin pores and subtle perspiration, matte powder-coated metal, a ribbed rubber ring, technical fabric, and concrete grain.
-Product invariants: Preserve one person, one kettlebell, one continuous handle, one apricot ring, two arms, two hands, two legs, and two feet.
-Constraints: Keep all joints, fingers, grip, posture, floor contact, and product geometry anatomically and mechanically plausible.
-Avoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent kettlebell handle, floating weight, impossible squat, cropped feet, other equipment, mirror reflection, readable text, brand, logo, trademark, watermark, collage, frame, or border.
-```
-
-#### Ảnh xem trước
-
-##### Image 1
-
-![Adult athlete performing a goblet squat with a cobalt adjustable kettlebell](assets/prompts/fitness-cobalt-kettlebell/preview-1.png)
-
-#### Chi tiết
-
-- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **Nguồn:** Nội dung gốc của kho này
-- **Ngày xuất bản:** 2026-07-29
-- **Languages:** en
-- **Nền tảng:** Decathlon
-- **Giấy phép:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Fitness and wellness | Lifestyle scene | 5:8 |
-
-- **Styles:** Outdoor performance, Cinematic, Editorial
-- **Backgrounds:** Lifestyle location
+- **Styles:** Architectural, Natural organic, Editorial
+- **Backgrounds:** Outdoor location
 - **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign.
+- **Input requirements:** No reference image is required for this fictional unbranded planter; use owned product and plant photography when adapting it to real inventory.
 - **Product invariants:**
-  - Preserve exactly one matte cobalt kettlebell with one continuous dark handle and one narrow apricot adjustment ring.
-  - Keep exactly one adult athlete gripping the same handle securely with two natural hands.
-  - Keep the full body and both shoes visible, with aligned knees, planted feet, a neutral spine, and balanced squat posture.
-- **Negative constraints:** No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent handle, floating weight, impossible squat, cropped foot, other equipment, second person, mirror reflection, readable text, number, brand, logo, trademark, watermark, collage, frame, or border.
+  - Preserve one low cylindrical matte terracotta-red fiberstone planter with a wide rounded rim.
+  - Preserve one narrow cobalt recessed water channel and one single continuous circular pedestal base with no separate feet or wheels.
+  - Preserve one naturally rooted dwarf olive tree with one trunk, plausible branching, silver-green leaves, and no fruit or flowers.
+- **Negative constraints:** No person, hand, second plant, extra planter, fruit, flower, exposed root, floating leaf cluster, malformed trunk, separate foot, leg, wheel, saucer, watering can, chair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 
 **Provenance and rights**
 
@@ -248,7 +169,7 @@ Avoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, b
 - Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
 - **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0067](data/prompts/ec-0067-cobalt-kettlebell-goblet-squat.json)
+- **Product collection:** [ec-0073](data/prompts/ec-0073-terracotta-olive-planter-courtyard.json)
 
 </details>
 
@@ -256,42 +177,41 @@ Avoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, b
 
 ---
 
-<a id="latest-ec-0066-shopee-color-playroom"></a>
+<a id="latest-ec-0072-chrono24-marble-collector"></a>
 
-### No. 3: Toys and kids — Rainbow Wooden Balancing Stones Playroom: SHOPEE COLOR PLAYROOM
+### No. 2: Watches — Petrol Rectangle Watch Collector Still Life: CHRONO24 MARBLE COLLECTOR
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopee](https://img.shields.io/badge/Platform-Shopee-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Chrono24](https://img.shields.io/badge/Platform-Chrono24-6857ff)
 
 #### Mô tả
 
-A bright Shopee catalog creative with exactly eleven tactile wooden stones: eight in a gravity-aware tower and three loose pieces in a colorful contemporary playroom.
+A Chrono24 collector still life featuring one platinum rectangular watch with a translucent petrol-green mechanical dial and oxblood two-piece leather strap.
 
 > This title and description use the English fallback.
 
-**Catalog image · Shopee · 4:5**
+**Catalog image · Chrono24 · 4:5**
 
 #### Prompt
 
 ```text
 Use case: product-mockup.
-Asset type: Shopee kids-toy vertical catalog creative, portrait 4:5.
-Primary request: Create a bright premium product photograph of one fictional unbranded open-ended wooden balancing-stone toy set arranged as a playful but physically stable tower.
-Subject: Show exactly eleven faceted wooden balancing stones in graduated sizes using coral, saffron, sky blue, mint, plum, and natural beech, with visible wood grain and softly rounded safe edges. Arrange eight stones into one stable asymmetrical tower and place three loose stones on the floor beside it. Every stone must be fully visible and physically plausible, with no impossible hovering.
-Scene/backdrop: Use a sunny contemporary playroom with a warm cream floor, a large apricot color-block wall, one soft semicircle of aqua in the far background, no shelves, and no other toys.
-Style/medium: Use sophisticated children's-design catalog photography, bright playful color, real tactile wood, and gentle editorial polish.
-Composition/framing: Use a portrait 4:5 child-eye-level camera. Center the full tower in the lower two-thirds, keep all eleven stones visible, preserve clean negative space above, and crop no pieces.
-Lighting/mood: Use crisp soft daylight from one side, cheerful but restrained color, and natural contact shadows.
-Materials/textures: Render matte child-safe paint, subtle beech grain, gently sanded edges, warm plaster, and a clean linoleum floor.
-Product invariants: Preserve exactly eleven stones total, with eight in one tower and three loose beside it.
-Constraints: The tower must obey gravity with clear contact points; pieces are large enough to avoid a miniature appearance and have no holes, faces, or printed markings.
-Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, floating piece, impossible balance, sharp edges, damaged paint, plastic texture, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+Asset type: Chrono24 collector watch editorial, portrait 4:5.
+Primary request: Create one ultra-photorealistic high-watchmaking still life featuring exactly one fictional unbranded rectangular mechanical wristwatch.
+Product design: Show one slim rounded-rectangle brushed-platinum case, a smoked sapphire crystal, a deep petrol-green translucent dial revealing a restrained mechanical movement, twelve short applied silver baton hour markers with no numerals, two silver dauphine hands fixed at 10:10, one small seconds subdial at 6 o'clock, one ridged crown on the right side, and one matching dark-oxblood alligator-texture two-piece leather strap set with tonal stitching and a single buckle. Show no logo, word, date window, or extra dial.
+Scene/backdrop: Rest the watch diagonally across one dark green veined-marble step, with a second lower plane in muted burgundy lacquer and a soft charcoal gradient background. Add no jewelry or props.
+Composition/framing: Use a portrait 4:5 close three-quarter view. Show the complete case, crown, both strap halves, buckle, and adjustment holes; keep the dial face readable and the watch centered slightly above the middle. Do not crop through the case or buckle.
+Lighting/mood: Use a narrow cool-white strip light tracing the platinum case and crystal, warm burgundy bounce under the strap, deep controlled shadows, and collector-grade luxury.
+Materials/textures: Render brushed platinum, optical sapphire reflections, finely layered mechanical parts, a translucent dial, polished markers, leather grain, marble veins, and satin lacquer.
+Product invariants: Preserve exactly one watch, one case, one crown, one matching two-piece strap set, twelve baton markers, two main hands at 10:10, and one small seconds subdial at 6.
+Constraints: Keep correct case-to-lug and strap connections; dial geometry is centered and coherent; hands originate from one center pinion; no gibberish markings; strap halves may curve naturally but cannot split or duplicate.
+Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date window, floating gear, melted case, broken strap, mismatched buckle, readable text, brand, trademark, watermark, collage, split screen, frame, or border.
 ```
 
 #### Ảnh xem trước
 
 ##### Image 1
 
-![Eleven colorful wooden balancing stones arranged in a sunny playroom](assets/prompts/toys-rainbow-balancing-stones/preview-1.png)
+![Rectangular platinum mechanical watch with petrol-green dial on dark marble](assets/prompts/watch-petrol-rectangle/preview-1.png)
 
 #### Chi tiết
 
@@ -299,7 +219,7 @@ Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, fl
 - **Nguồn:** Nội dung gốc của kho này
 - **Ngày xuất bản:** 2026-07-29
 - **Languages:** en
-- **Nền tảng:** Shopee
+- **Nền tảng:** Chrono24
 - **Giấy phép:** CC-BY-4.0
 
 <details>
@@ -307,17 +227,17 @@ Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, fl
 
 | Mode | Industry | Use cases | Aspect ratio |
 |---|---|---|---|
-| `text-to-image` | Toys and kids | Catalog image | 4:5 |
+| `text-to-image` | Watches | Catalog image | 4:5 |
 
-- **Styles:** Bright playful, Handmade tactile, Editorial
-- **Backgrounds:** Color studio
+- **Styles:** Luxury premium, Dark moody, Technical
+- **Backgrounds:** Dark studio
 - **Asset purpose:** Catalog image
-- **Input requirements:** No reference image is required for this fictional unbranded toy; use owned product photography and verify applicable toy-safety claims when adapting it.
+- **Input requirements:** No reference image is required for this fictional unbranded watch; use owned macro photography and product-edit mode for real inventory.
 - **Product invariants:**
-  - Preserve exactly eleven faceted wooden stones in coral, saffron, sky blue, mint, plum, and natural beech.
-  - Arrange exactly eight stones in one stable tower and exactly three loose stones on the floor.
-  - Keep every piece fully visible, with softly rounded edges, visible wood grain, and physically believable contact shadows.
-- **Negative constraints:** No child, adult, hand, letter block, extra toy, second tower, extra stone, missing stone, floating piece, impossible balance, sharp edge, damaged paint, plastic texture, face, hole, printed mark, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+  - Preserve one rounded-rectangle brushed-platinum case with one ridged crown on the right.
+  - Preserve one petrol-green translucent dial, twelve silver baton markers, two main hands at 10:10, and one small seconds subdial at 6.
+  - Preserve one matching oxblood two-piece leather strap set, with both halves connected plausibly to the case and one complete buckle.
+- **Negative constraints:** No wrist, hand, second watch, extra crown, numeral, word, logo, date window, floating gear, melted case, detached strap, duplicated strap, mismatched buckle, readable text, brand, trademark, watermark, collage, split screen, frame, or border.
 
 **Provenance and rights**
 
@@ -325,7 +245,7 @@ Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, fl
 - Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
 - **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0066](data/prompts/ec-0066-rainbow-balancing-stones-playroom.json)
+- **Product collection:** [ec-0072](data/prompts/ec-0072-petrol-rectangle-watch-collector-still-life.json)
 
 </details>
 
@@ -333,44 +253,42 @@ Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, fl
 
 ---
 
-<a id="latest-ec-0065-etsy-artisan-profile"></a>
+<a id="latest-ec-0071-deliveroo-summer-overhead"></a>
 
-### No. 4: Jewelry — Baroque Pearl Earring Artisan Profile: ETSY ARTISAN PROFILE
+### No. 3: Food and beverage — Charred Corn Tacos Summer Overhead: DELIVEROO SUMMER OVERHEAD
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Deliveroo](https://img.shields.io/badge/Platform-Deliveroo-6857ff)
 
 #### Mô tả
 
-An intimate Etsy artisan-jewelry profile that clearly shows one hammered-gold stud and baroque pearl attached naturally through a model's visible earlobe.
+A vibrant Deliveroo overhead listing with exactly three blue-corn tacos, one lime wedge, and fresh charred-corn, avocado, cheese, onion, cilantro, and chile-crema textures.
 
 > This title and description use the English fallback.
 
-**On-model · Etsy · 5:8**
+**Catalog image · Deliveroo · 4:5**
 
 #### Prompt
 
 ```text
 Use case: photorealistic-natural.
-Asset type: Etsy artisan-jewelry listing lifestyle image, portrait 5:8.
-Primary request: Create one ultra-photorealistic refined editorial side-profile portrait that clearly showcases exactly one fictional handmade pearl-drop earring worn by one adult woman. The jewelry is sold as a pair, but the photograph intentionally displays only the near-side earring.
-Subject: Show one adult woman in her early thirties in a clean right-facing side profile. The near-side left ear is fully visible from helix to earlobe. Her far ear and far-side earring are completely outside the camera view. Short dark curly hair is tucked securely behind the visible ear. Preserve natural skin texture, a calm expression, and anatomically plausible face, jaw, neck, ear, and shoulder.
-Jewelry: Show exactly one visible earring: one tiny irregular hammered-gold stud inserted through the visible earlobe, connected by one small gold loop to one baroque freshwater pearl drop. The attachment and gravity must be physically plausible.
-Wardrobe: Use a simple square-neck charcoal linen top, with no necklace and no other jewelry.
-Scene/backdrop: Use a muted terracotta plaster wall with a soft arched window shadow and no furniture or props.
-Style/medium: Create an elevated independent-designer editorial portrait that feels tactile and intimate, with subtle film grain, realistic pores, and fine hair.
-Composition/framing: Use a vertical 5:8 shoulder-up tight side profile. The subject faces right; place the visible ear and earring near the upper central third and render them tack sharp. Keep the entire earring unobstructed and show no hands.
-Lighting/mood: Use warm late-afternoon side light with soft fill, luminous pearl nacre, a controlled gold highlight, and quiet artisanal luxury.
-Materials/textures: Render real skin, individual curly hair strands, hammered recycled-gold texture, organic pearl nacre, woven linen, and limewashed plaster.
-Product invariants: Preserve exactly one visible stud, one connector loop, one pearl, one earring, and one fully visible ear; keep the far ear and other earring completely outside the frame.
-Constraints: The earring must attach through the visible earlobe; keep facial, ear, jaw, neck, and shoulder anatomy natural; avoid plastic skin.
-Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hands, necklace, rings, headwear, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+Asset type: Deliveroo premium food listing image, portrait 4:5.
+Primary request: Create one ultra-photorealistic overhead food-editorial photograph of exactly three gourmet charred-corn tacos prepared for one premium delivery listing.
+Food: Show exactly three small blue-corn tortillas arranged in a loose diagonal. Each taco contains charred sweet-corn kernels, a thin avocado fan, crumbled white cheese, pickled-red-onion ribbons, a small cilantro sprig, and one restrained swipe of smoky orange chile crema. Keep ingredients fresh, edible, and naturally imperfect.
+Scene/backdrop: Place one matte deep-aubergine ceramic serving plate on a pale blush stone tabletop. Include exactly one small lime wedge beside the tacos and one folded cobalt linen napkin partly entering the upper corner. Add no cutlery, drink, or packaging.
+Style/medium: Use sophisticated restaurant-delivery photography with vibrant food-editorial color, realistic portioning, and appetizing texture.
+Composition/framing: Use a portrait 4:5 true overhead view. Keep the full plate visible; tacos do not overlap; all three tacos and the single lime wedge remain clearly countable; preserve balanced negative space for app cropping.
+Lighting/mood: Use hard-but-diffused summer window light casting one crisp diagonal shadow, fresh high contrast, natural saturation, and no greasy shine.
+Materials/textures: Render blistered blue-corn tortillas, lightly charred corn, creamy avocado, crumbly cheese, translucent onion, glossy ceramic, fine stone grain, and woven linen.
+Product invariants: Preserve exactly three tacos, one plate, one lime wedge, and one napkin; every taco retains the specified ingredient structure.
+Constraints: Keep the food physically edible, realistically scaled, fresh, and in contact with the plate; no ingredient floats outside plausible placement and no artificial steam effect.
+Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cutlery, beverage, delivery box, spilled filling, raw meat, inedible decoration, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 ```
 
 #### Ảnh xem trước
 
 ##### Image 1
 
-![Adult model in side profile wearing one hammered-gold baroque pearl earring](assets/prompts/jewelry-baroque-pearl-profile/preview-1.png)
+![Three blue-corn tacos with charred corn and avocado on an aubergine plate](assets/prompts/food-charred-corn-tacos/preview-1.png)
 
 #### Chi tiết
 
@@ -378,7 +296,7 @@ Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, 
 - **Nguồn:** Nội dung gốc của kho này
 - **Ngày xuất bản:** 2026-07-29
 - **Languages:** en
-- **Nền tảng:** Etsy
+- **Nền tảng:** Deliveroo
 - **Giấy phép:** CC-BY-4.0
 
 <details>
@@ -386,17 +304,17 @@ Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, 
 
 | Mode | Industry | Use cases | Aspect ratio |
 |---|---|---|---|
-| `text-to-image` | Jewelry | On-model | 5:8 |
+| `text-to-image` | Food and beverage | Catalog image | 4:5 |
 
-- **Styles:** Handmade tactile, Editorial, Luxury premium
-- **Backgrounds:** Lifestyle location
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded design; when adapting it, provide owned jewelry photography and an approved model reference.
+- **Styles:** Food editorial, Bright playful, Editorial
+- **Backgrounds:** Natural material
+- **Asset purpose:** Catalog image
+- **Input requirements:** No reference image is required for this fictional menu item; use approved restaurant photography and verify the actual ingredients when adapting it to a live listing.
 - **Product invariants:**
-  - Preserve exactly one visible earring composed of one irregular hammered-gold stud, one small gold connector loop, and one baroque freshwater pearl.
-  - Keep the earring physically inserted through the one fully visible earlobe and hanging naturally under gravity.
-  - Keep the far ear and far-side earring completely outside the frame so no jewelry appears to float beside the jaw.
-- **Negative constraints:** No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hand, necklace, ring, headwear, plastic skin, readable text, brand, logo, trademark, watermark, collage, frame, or border.
+  - Preserve exactly three blue-corn tacos arranged separately on one deep-aubergine plate.
+  - Keep charred corn, avocado, white cheese, pickled red onion, cilantro, and orange chile crema visible in every taco.
+  - Keep exactly one lime wedge and one cobalt napkin with no cutlery, beverage, packaging, or additional food.
+- **Negative constraints:** No hand, person, fourth taco, missing taco, second plate, whole lime, extra lime, cutlery, beverage, delivery box, spilled filling, raw meat, inedible decoration, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 
 **Provenance and rights**
 
@@ -404,7 +322,7 @@ Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, 
 - Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
 - **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0065](data/prompts/ec-0065-baroque-pearl-earring-profile.json)
+- **Product collection:** [ec-0071](data/prompts/ec-0071-charred-corn-tacos-overhead.json)
 
 </details>
 
@@ -412,42 +330,41 @@ Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, 
 
 ---
 
-<a id="latest-ec-0064-tiktok-neon-creator-desk"></a>
+<a id="latest-ec-0070-tmall-luxury-blue-hour-terminal"></a>
 
-### No. 5: Consumer electronics — Smoky Violet Earbuds Neon Creator-Desk Hero: TIKTOK SHOP NEON CREATOR DESK
+### No. 4: Travel and luggage — Apricot Aluminum Carry-On Airport Hero: TMALL LUXURY BLUE-HOUR TERMINAL
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
 #### Mô tả
 
-A high-energy TikTok Shop electronics hero with two pearl-white earbuds seated inside a translucent smoky-violet charging case on a cobalt and magenta creator desk.
+A cinematic Tmall Luxury travel hero with one ribbed apricot aluminum carry-on, a straight two-rail handle, and four grounded spinner wheels in a blue-hour terminal.
 
 > This title and description use the English fallback.
 
-**Social commerce ad · TikTok Shop · 4:5**
+**Branded hero · Tmall Luxury · 5:8**
 
 #### Prompt
 
 ```text
 Use case: ads-marketing.
-Asset type: TikTok Shop vertical social-commerce hero, portrait 4:5.
-Primary request: Create one ultra-photorealistic high-end campaign photograph for exactly one fictional unbranded pair of true-wireless earbuds and its open charging case.
-Scene/backdrop: Use a dark creator desk at blue hour, a glossy cobalt acrylic surface, one soft electric-violet light ribbon in the distant background, restrained haze, and no other electronics.
-Subject: Show one open pebble-shaped charging case in translucent smoky-violet polycarbonate with a brushed-silver inner hinge and exactly two small pearl-white stemless earbuds seated correctly inside. Both earbuds must have clean mirrored geometry and physically plausible speaker openings. Add one subtle circular pool of magenta light beneath the case.
-Style/medium: Use premium consumer-electronics photography with energetic social-native styling, realistic materials, and no cheap CGI appearance.
-Composition/framing: Use a low close three-quarter hero angle. Keep the complete case fully visible, centered slightly below the middle, filling roughly 55% of the frame, with generous dark negative space above and no cropped components.
-Lighting/mood: Use cobalt edge light, magenta underglow, one precise white highlight on the lid rim, cinematic contrast, rich blacks, and commercially readable product detail.
-Materials/textures: Render translucent polycarbonate, a satin-metal hinge, soft matte earbuds, glossy acrylic reflections, and clean condensation-free surfaces.
-Product invariants: Preserve exactly one open case, one connected lid, one hinge, two charging wells, and two earbuds.
-Constraints: Both earbuds must be fully supported in their charging wells; the lid must connect through one plausible hinge; keep symmetric product geometry and no floating pieces or cables.
-Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge, melted plastic, duplicated parts, dirt, condensation, readable text, letters, numbers, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+Asset type: Tmall Luxury travel campaign hero, portrait 5:8.
+Primary request: Create one ultra-photorealistic premium campaign photograph for exactly one fictional unbranded compact carry-on suitcase in a cinematic airport setting.
+Product design: Show one upright cabin suitcase with a ribbed burnt-apricot anodized-aluminum shell, four rounded graphite corner guards, one black recessed telescoping handle extended to a believable height with two straight rails, one slim black top carry handle, a centered seam, and exactly four small double-spinner wheel housings touching the floor. Show no lock, label, sticker, letter, or logo.
+Scene/backdrop: Use a quiet modern airport departure concourse before sunrise, with a deep teal terrazzo floor, one curved wall of frosted glass glowing pale blue, restrained amber ceiling reflections, and no gates, signs, seats, or people.
+Composition/framing: Use a portrait 5:8 eye-level three-quarter hero view. Show the entire suitcase from handle grip to all four grounded wheels, with the front and one side readable. Place the suitcase in the lower central area and keep generous luminous negative space above.
+Lighting/mood: Use blue-hour ambient light, one warm amber rim along the apricot ribs, controlled aluminum reflections, an elegant travel-luxury mood, and no excessive bloom.
+Materials/textures: Render brushed anodized aluminum, matte rubber guards, satin handle rails, realistic spinner wheels, polished terrazzo, and frosted architectural glass.
+Product invariants: Preserve exactly one suitcase, one shell, four corner guards, one telescoping handle with two rails, one top handle, and four grounded wheel housings.
+Constraints: Keep straight vertical geometry and continuous structural connections; the suitcase stands securely, handle rails remain parallel, all wheels attach plausibly, and no component is cropped.
+Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra wheel, missing wheel, bent handle, warped shell, travel sticker, readable signage, text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 ```
 
 #### Ảnh xem trước
 
 ##### Image 1
 
-![Translucent smoky-violet earbud charging case glowing on a cobalt creator desk](assets/prompts/electronics-smoky-violet-earbuds/preview-1.png)
+![Burnt-apricot aluminum carry-on standing in a blue-hour airport concourse](assets/prompts/travel-apricot-carry-on/preview-1.png)
 
 #### Chi tiết
 
@@ -455,7 +372,7 @@ Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge
 - **Nguồn:** Nội dung gốc của kho này
 - **Ngày xuất bản:** 2026-07-29
 - **Languages:** en
-- **Nền tảng:** TikTok Shop
+- **Nền tảng:** Tmall Luxury
 - **Giấy phép:** CC-BY-4.0
 
 <details>
@@ -463,17 +380,17 @@ Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge
 
 | Mode | Industry | Use cases | Aspect ratio |
 |---|---|---|---|
-| `text-to-image` | Consumer electronics | Social commerce ad | 4:5 |
+| `text-to-image` | Travel and luggage | Branded hero | 5:8 |
 
-- **Styles:** Social native, Cinematic, Dark moody
+- **Styles:** Luxury premium, Cinematic, Architectural
 - **Backgrounds:** Lifestyle location
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing.
+- **Asset purpose:** Branded hero
+- **Input requirements:** No reference image is required for this fictional unbranded suitcase; use owned product photography when adapting it to real inventory.
 - **Product invariants:**
-  - Preserve one open pebble-shaped translucent smoky-violet charging case with one connected lid and one plausible brushed-silver hinge.
-  - Keep exactly two pearl-white stemless earbuds seated in two distinct charging wells.
-  - Keep the complete product uncropped with clean mirrored earbud geometry and no floating or duplicated components.
-- **Negative constraints:** No hands, people, phone, laptop, extra earbud, missing earbud, second case, warped hinge, melted plastic, duplicated part, cable, dirt, condensation, readable text, letter, number, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+  - Preserve one ribbed burnt-apricot anodized-aluminum cabin suitcase with four graphite corner guards.
+  - Preserve one extended black telescoping handle with two parallel rails and one slim black top handle.
+  - Preserve exactly four grounded spinner-wheel housings attached plausibly beneath the shell.
+- **Negative constraints:** No person, hand, second suitcase, luggage cart, floating wheel, extra wheel, missing wheel, bent handle, warped shell, sticker, label, lock, readable signage, text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
 
 **Provenance and rights**
 
@@ -481,7 +398,83 @@ Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge
 - Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
 - **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0064](data/prompts/ec-0064-smoky-violet-earbuds-neon-hero.json)
+- **Product collection:** [ec-0070](data/prompts/ec-0070-apricot-carry-on-airport-hero.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="latest-ec-0069-amazon-fashion-volcanic-editorial"></a>
+
+### No. 5: Footwear — Mineral Trail Shoes Volcanic Editorial: AMAZON FASHION VOLCANIC EDITORIAL
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
+
+#### Mô tả
+
+An Amazon Fashion footwear still life featuring one matching mineral-gray trail-shoe pair across tactile black basalt and rust mineral dust.
+
+> This title and description use the English fallback.
+
+**Catalog image · Amazon Fashion · 4:5**
+
+#### Prompt
+
+```text
+Use case: product-mockup.
+Asset type: Amazon Fashion footwear editorial listing image, portrait 4:5.
+Primary request: Create one ultra-photorealistic premium still-life photograph of exactly one matching pair of fictional unbranded technical trail-running shoes.
+Product design: Show two shoes in mineral-gray engineered mesh with pale-sage fused overlays, one continuous burnt-orange heel pull tab per shoe, charcoal round laces threaded through six paired eyelets per shoe, a sculpted warm-white foam midsole, and a dark graphite lugged rubber outsole. Show no logo, text, letter, or symbol.
+Scene/backdrop: Use a sculptural volcanic-stone set with one low black basalt slab, fine rust-colored mineral dust, and a distant soft sage gradient backdrop. Add no plants or outdoor landscape.
+Composition/framing: Use a portrait 4:5 low three-quarter product view. Place one shoe upright in front at a slight outward angle and the matching shoe behind it in a complementary side profile. Keep both complete shoes, both soles, both heel tabs, and all laces visible; let the products fill about 70% of the frame.
+Lighting/mood: Use precise warm sunrise edge light with cool soft fill, premium athletic-editorial contrast, believable contact shadows, and subtle airborne dust only in the far background.
+Materials/textures: Render woven mesh, bonded overlays, matte lace fibers, fine foam cells, deep rubber tread, porous basalt, and dry mineral powder.
+Product invariants: Preserve exactly two matching shoes with the same design and color, six paired eyelets and one heel tab per shoe, continuous sole construction, and natural neatly threaded laces.
+Constraints: Keep footwear geometry commercially plausible; openings, tongues, toe boxes, midsoles, and outsoles must connect correctly; no floating shoe or impossible lace path.
+Avoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, extra lace, melted sole, distorted toe, mismatched pair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Matching mineral-gray trail shoes displayed on black basalt and rust mineral dust](assets/prompts/footwear-mineral-trail-shoes/preview-1.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-29
+- **Languages:** en
+- **Nền tảng:** Amazon Fashion
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Footwear | Catalog image | 4:5 |
+
+- **Styles:** Outdoor performance, Editorial, Natural organic
+- **Backgrounds:** Natural material
+- **Asset purpose:** Catalog image
+- **Input requirements:** No reference image is required for this fictional unbranded shoe design; use owned product photography when adapting it to a real SKU.
+- **Product invariants:**
+  - Preserve exactly one matching pair of mineral-gray mesh trail shoes with pale-sage overlays.
+  - Keep one burnt-orange heel tab, six paired eyelets, charcoal laces, warm-white midsole, and graphite lugged outsole per shoe.
+  - Keep both products complete and grounded with plausible openings, tongues, toe boxes, midsoles, outsoles, and lace paths.
+- **Negative constraints:** No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, extra lace, melted sole, distorted toe, mismatched pair, floating product, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0069](data/prompts/ec-0069-mineral-trail-shoes-volcanic-editorial.json)
 
 </details>
 
@@ -497,9 +490,392 @@ Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge
 
 > ⭐ Hand-picked by our team for exceptional e-commerce quality and reproducibility.
 
+<a id="featured-ec-0073-pinterest-brutalist-courtyard"></a>
+
+### No. 1: Garden and planters — Terracotta Olive Planter Brutalist Courtyard: PINTEREST BRUTALIST COURTYARD
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+
+#### Mô tả
+
+A save-worthy Pinterest garden editorial with one terracotta fiberstone planter, cobalt water channel, continuous ring base, and naturally rooted dwarf olive tree.
+
+> This title and description use the English fallback.
+
+**Lifestyle scene · Pinterest · 5:8**
+
+#### Prompt
+
+```text
+Use case: photorealistic-natural.
+Asset type: Pinterest home-and-garden save-worthy editorial, portrait 5:8.
+Primary request: Create one ultra-photorealistic architectural lifestyle photograph featuring exactly one fictional unbranded sculptural self-watering planter and one healthy dwarf olive tree.
+Product design: Show one large low cylindrical planter in matte terracotta-red fiberstone with a wide softly rounded rim, one narrow cobalt-blue recessed water-level channel around the lower third, and one single continuous low circular pedestal base fully supporting the planter. The pedestal is an unbroken ring, not individual feet. Show no logo, pattern, text, saucer, wheel, leg, foot, or visible plastic insert.
+Plant: Show exactly one young dwarf olive tree emerging from dark clean soil, with one natural trunk that branches plausibly into a compact airy crown of narrow silver-green leaves. Add no fruit, flower, second trunk, or exposed root.
+Scene/backdrop: Use a sunlit brutalist courtyard with pale sand-colored board-formed concrete walls, a cobalt tiled floor, and one rounded arch opening revealing a soft peach sky. Add no furniture, person, or other plant.
+Style/medium: Use elevated architectural garden editorial, save-worthy color blocking, warm Mediterranean modernism, and realistic photographic materials rather than CGI.
+Composition/framing: Use a portrait 5:8 low eye-level view. Show the complete planter, the entire continuous circular pedestal base, soil surface, entire trunk, and full tree crown with breathing room. Place the planter in the lower third and the crown through the middle.
+Lighting/mood: Use clear late-afternoon sun creating sculptural leaf shadows, controlled highlights, terracotta-cobalt-silver-green harmony, and a calm premium atmosphere.
+Materials/textures: Render matte fiberstone pores, a recessed glazed channel, dry clean soil, real bark, individual olive leaves, board-formed concrete, and handmade tiles.
+Product invariants: Preserve exactly one planter, one tree, one trunk, one cobalt channel, and one continuous ring pedestal; keep the planter continuous, base fully grounded, and plant naturally rooted.
+Constraints: Branches and leaves grow plausibly; the tree does not merge with the wall; the complete product and circular base remain commercially readable.
+Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root, floating leaf cluster, malformed trunk, separate foot, leg, wheel, saucer, watering can, chair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Terracotta self-watering planter with dwarf olive tree in a cobalt-tiled courtyard](assets/prompts/garden-terracotta-olive-planter/preview-1.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-29
+- **Languages:** en
+- **Nền tảng:** Pinterest
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Garden and planters | Lifestyle scene | 5:8 |
+
+- **Styles:** Architectural, Natural organic, Editorial
+- **Backgrounds:** Outdoor location
+- **Asset purpose:** Social creative
+- **Input requirements:** No reference image is required for this fictional unbranded planter; use owned product and plant photography when adapting it to real inventory.
+- **Product invariants:**
+  - Preserve one low cylindrical matte terracotta-red fiberstone planter with a wide rounded rim.
+  - Preserve one narrow cobalt recessed water channel and one single continuous circular pedestal base with no separate feet or wheels.
+  - Preserve one naturally rooted dwarf olive tree with one trunk, plausible branching, silver-green leaves, and no fruit or flowers.
+- **Negative constraints:** No person, hand, second plant, extra planter, fruit, flower, exposed root, floating leaf cluster, malformed trunk, separate foot, leg, wheel, saucer, watering can, chair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0073](data/prompts/ec-0073-terracotta-olive-planter-courtyard.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0072-chrono24-marble-collector"></a>
+
+### No. 2: Watches — Petrol Rectangle Watch Collector Still Life: CHRONO24 MARBLE COLLECTOR
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Chrono24](https://img.shields.io/badge/Platform-Chrono24-6857ff)
+
+#### Mô tả
+
+A Chrono24 collector still life featuring one platinum rectangular watch with a translucent petrol-green mechanical dial and oxblood two-piece leather strap.
+
+> This title and description use the English fallback.
+
+**Catalog image · Chrono24 · 4:5**
+
+#### Prompt
+
+```text
+Use case: product-mockup.
+Asset type: Chrono24 collector watch editorial, portrait 4:5.
+Primary request: Create one ultra-photorealistic high-watchmaking still life featuring exactly one fictional unbranded rectangular mechanical wristwatch.
+Product design: Show one slim rounded-rectangle brushed-platinum case, a smoked sapphire crystal, a deep petrol-green translucent dial revealing a restrained mechanical movement, twelve short applied silver baton hour markers with no numerals, two silver dauphine hands fixed at 10:10, one small seconds subdial at 6 o'clock, one ridged crown on the right side, and one matching dark-oxblood alligator-texture two-piece leather strap set with tonal stitching and a single buckle. Show no logo, word, date window, or extra dial.
+Scene/backdrop: Rest the watch diagonally across one dark green veined-marble step, with a second lower plane in muted burgundy lacquer and a soft charcoal gradient background. Add no jewelry or props.
+Composition/framing: Use a portrait 4:5 close three-quarter view. Show the complete case, crown, both strap halves, buckle, and adjustment holes; keep the dial face readable and the watch centered slightly above the middle. Do not crop through the case or buckle.
+Lighting/mood: Use a narrow cool-white strip light tracing the platinum case and crystal, warm burgundy bounce under the strap, deep controlled shadows, and collector-grade luxury.
+Materials/textures: Render brushed platinum, optical sapphire reflections, finely layered mechanical parts, a translucent dial, polished markers, leather grain, marble veins, and satin lacquer.
+Product invariants: Preserve exactly one watch, one case, one crown, one matching two-piece strap set, twelve baton markers, two main hands at 10:10, and one small seconds subdial at 6.
+Constraints: Keep correct case-to-lug and strap connections; dial geometry is centered and coherent; hands originate from one center pinion; no gibberish markings; strap halves may curve naturally but cannot split or duplicate.
+Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date window, floating gear, melted case, broken strap, mismatched buckle, readable text, brand, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Rectangular platinum mechanical watch with petrol-green dial on dark marble](assets/prompts/watch-petrol-rectangle/preview-1.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-29
+- **Languages:** en
+- **Nền tảng:** Chrono24
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Watches | Catalog image | 4:5 |
+
+- **Styles:** Luxury premium, Dark moody, Technical
+- **Backgrounds:** Dark studio
+- **Asset purpose:** Catalog image
+- **Input requirements:** No reference image is required for this fictional unbranded watch; use owned macro photography and product-edit mode for real inventory.
+- **Product invariants:**
+  - Preserve one rounded-rectangle brushed-platinum case with one ridged crown on the right.
+  - Preserve one petrol-green translucent dial, twelve silver baton markers, two main hands at 10:10, and one small seconds subdial at 6.
+  - Preserve one matching oxblood two-piece leather strap set, with both halves connected plausibly to the case and one complete buckle.
+- **Negative constraints:** No wrist, hand, second watch, extra crown, numeral, word, logo, date window, floating gear, melted case, detached strap, duplicated strap, mismatched buckle, readable text, brand, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0072](data/prompts/ec-0072-petrol-rectangle-watch-collector-still-life.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0071-deliveroo-summer-overhead"></a>
+
+### No. 3: Food and beverage — Charred Corn Tacos Summer Overhead: DELIVEROO SUMMER OVERHEAD
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Deliveroo](https://img.shields.io/badge/Platform-Deliveroo-6857ff)
+
+#### Mô tả
+
+A vibrant Deliveroo overhead listing with exactly three blue-corn tacos, one lime wedge, and fresh charred-corn, avocado, cheese, onion, cilantro, and chile-crema textures.
+
+> This title and description use the English fallback.
+
+**Catalog image · Deliveroo · 4:5**
+
+#### Prompt
+
+```text
+Use case: photorealistic-natural.
+Asset type: Deliveroo premium food listing image, portrait 4:5.
+Primary request: Create one ultra-photorealistic overhead food-editorial photograph of exactly three gourmet charred-corn tacos prepared for one premium delivery listing.
+Food: Show exactly three small blue-corn tortillas arranged in a loose diagonal. Each taco contains charred sweet-corn kernels, a thin avocado fan, crumbled white cheese, pickled-red-onion ribbons, a small cilantro sprig, and one restrained swipe of smoky orange chile crema. Keep ingredients fresh, edible, and naturally imperfect.
+Scene/backdrop: Place one matte deep-aubergine ceramic serving plate on a pale blush stone tabletop. Include exactly one small lime wedge beside the tacos and one folded cobalt linen napkin partly entering the upper corner. Add no cutlery, drink, or packaging.
+Style/medium: Use sophisticated restaurant-delivery photography with vibrant food-editorial color, realistic portioning, and appetizing texture.
+Composition/framing: Use a portrait 4:5 true overhead view. Keep the full plate visible; tacos do not overlap; all three tacos and the single lime wedge remain clearly countable; preserve balanced negative space for app cropping.
+Lighting/mood: Use hard-but-diffused summer window light casting one crisp diagonal shadow, fresh high contrast, natural saturation, and no greasy shine.
+Materials/textures: Render blistered blue-corn tortillas, lightly charred corn, creamy avocado, crumbly cheese, translucent onion, glossy ceramic, fine stone grain, and woven linen.
+Product invariants: Preserve exactly three tacos, one plate, one lime wedge, and one napkin; every taco retains the specified ingredient structure.
+Constraints: Keep the food physically edible, realistically scaled, fresh, and in contact with the plate; no ingredient floats outside plausible placement and no artificial steam effect.
+Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cutlery, beverage, delivery box, spilled filling, raw meat, inedible decoration, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Three blue-corn tacos with charred corn and avocado on an aubergine plate](assets/prompts/food-charred-corn-tacos/preview-1.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-29
+- **Languages:** en
+- **Nền tảng:** Deliveroo
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Food and beverage | Catalog image | 4:5 |
+
+- **Styles:** Food editorial, Bright playful, Editorial
+- **Backgrounds:** Natural material
+- **Asset purpose:** Catalog image
+- **Input requirements:** No reference image is required for this fictional menu item; use approved restaurant photography and verify the actual ingredients when adapting it to a live listing.
+- **Product invariants:**
+  - Preserve exactly three blue-corn tacos arranged separately on one deep-aubergine plate.
+  - Keep charred corn, avocado, white cheese, pickled red onion, cilantro, and orange chile crema visible in every taco.
+  - Keep exactly one lime wedge and one cobalt napkin with no cutlery, beverage, packaging, or additional food.
+- **Negative constraints:** No hand, person, fourth taco, missing taco, second plate, whole lime, extra lime, cutlery, beverage, delivery box, spilled filling, raw meat, inedible decoration, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0071](data/prompts/ec-0071-charred-corn-tacos-overhead.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0070-tmall-luxury-blue-hour-terminal"></a>
+
+### No. 4: Travel and luggage — Apricot Aluminum Carry-On Airport Hero: TMALL LUXURY BLUE-HOUR TERMINAL
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
+
+#### Mô tả
+
+A cinematic Tmall Luxury travel hero with one ribbed apricot aluminum carry-on, a straight two-rail handle, and four grounded spinner wheels in a blue-hour terminal.
+
+> This title and description use the English fallback.
+
+**Branded hero · Tmall Luxury · 5:8**
+
+#### Prompt
+
+```text
+Use case: ads-marketing.
+Asset type: Tmall Luxury travel campaign hero, portrait 5:8.
+Primary request: Create one ultra-photorealistic premium campaign photograph for exactly one fictional unbranded compact carry-on suitcase in a cinematic airport setting.
+Product design: Show one upright cabin suitcase with a ribbed burnt-apricot anodized-aluminum shell, four rounded graphite corner guards, one black recessed telescoping handle extended to a believable height with two straight rails, one slim black top carry handle, a centered seam, and exactly four small double-spinner wheel housings touching the floor. Show no lock, label, sticker, letter, or logo.
+Scene/backdrop: Use a quiet modern airport departure concourse before sunrise, with a deep teal terrazzo floor, one curved wall of frosted glass glowing pale blue, restrained amber ceiling reflections, and no gates, signs, seats, or people.
+Composition/framing: Use a portrait 5:8 eye-level three-quarter hero view. Show the entire suitcase from handle grip to all four grounded wheels, with the front and one side readable. Place the suitcase in the lower central area and keep generous luminous negative space above.
+Lighting/mood: Use blue-hour ambient light, one warm amber rim along the apricot ribs, controlled aluminum reflections, an elegant travel-luxury mood, and no excessive bloom.
+Materials/textures: Render brushed anodized aluminum, matte rubber guards, satin handle rails, realistic spinner wheels, polished terrazzo, and frosted architectural glass.
+Product invariants: Preserve exactly one suitcase, one shell, four corner guards, one telescoping handle with two rails, one top handle, and four grounded wheel housings.
+Constraints: Keep straight vertical geometry and continuous structural connections; the suitcase stands securely, handle rails remain parallel, all wheels attach plausibly, and no component is cropped.
+Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra wheel, missing wheel, bent handle, warped shell, travel sticker, readable signage, text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Burnt-apricot aluminum carry-on standing in a blue-hour airport concourse](assets/prompts/travel-apricot-carry-on/preview-1.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-29
+- **Languages:** en
+- **Nền tảng:** Tmall Luxury
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Travel and luggage | Branded hero | 5:8 |
+
+- **Styles:** Luxury premium, Cinematic, Architectural
+- **Backgrounds:** Lifestyle location
+- **Asset purpose:** Branded hero
+- **Input requirements:** No reference image is required for this fictional unbranded suitcase; use owned product photography when adapting it to real inventory.
+- **Product invariants:**
+  - Preserve one ribbed burnt-apricot anodized-aluminum cabin suitcase with four graphite corner guards.
+  - Preserve one extended black telescoping handle with two parallel rails and one slim black top handle.
+  - Preserve exactly four grounded spinner-wheel housings attached plausibly beneath the shell.
+- **Negative constraints:** No person, hand, second suitcase, luggage cart, floating wheel, extra wheel, missing wheel, bent handle, warped shell, sticker, label, lock, readable signage, text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0070](data/prompts/ec-0070-apricot-carry-on-airport-hero.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0069-amazon-fashion-volcanic-editorial"></a>
+
+### No. 5: Footwear — Mineral Trail Shoes Volcanic Editorial: AMAZON FASHION VOLCANIC EDITORIAL
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
+
+#### Mô tả
+
+An Amazon Fashion footwear still life featuring one matching mineral-gray trail-shoe pair across tactile black basalt and rust mineral dust.
+
+> This title and description use the English fallback.
+
+**Catalog image · Amazon Fashion · 4:5**
+
+#### Prompt
+
+```text
+Use case: product-mockup.
+Asset type: Amazon Fashion footwear editorial listing image, portrait 4:5.
+Primary request: Create one ultra-photorealistic premium still-life photograph of exactly one matching pair of fictional unbranded technical trail-running shoes.
+Product design: Show two shoes in mineral-gray engineered mesh with pale-sage fused overlays, one continuous burnt-orange heel pull tab per shoe, charcoal round laces threaded through six paired eyelets per shoe, a sculpted warm-white foam midsole, and a dark graphite lugged rubber outsole. Show no logo, text, letter, or symbol.
+Scene/backdrop: Use a sculptural volcanic-stone set with one low black basalt slab, fine rust-colored mineral dust, and a distant soft sage gradient backdrop. Add no plants or outdoor landscape.
+Composition/framing: Use a portrait 4:5 low three-quarter product view. Place one shoe upright in front at a slight outward angle and the matching shoe behind it in a complementary side profile. Keep both complete shoes, both soles, both heel tabs, and all laces visible; let the products fill about 70% of the frame.
+Lighting/mood: Use precise warm sunrise edge light with cool soft fill, premium athletic-editorial contrast, believable contact shadows, and subtle airborne dust only in the far background.
+Materials/textures: Render woven mesh, bonded overlays, matte lace fibers, fine foam cells, deep rubber tread, porous basalt, and dry mineral powder.
+Product invariants: Preserve exactly two matching shoes with the same design and color, six paired eyelets and one heel tab per shoe, continuous sole construction, and natural neatly threaded laces.
+Constraints: Keep footwear geometry commercially plausible; openings, tongues, toe boxes, midsoles, and outsoles must connect correctly; no floating shoe or impossible lace path.
+Avoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, extra lace, melted sole, distorted toe, mismatched pair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+```
+
+#### Ảnh xem trước
+
+##### Image 1
+
+![Matching mineral-gray trail shoes displayed on black basalt and rust mineral dust](assets/prompts/footwear-mineral-trail-shoes/preview-1.png)
+
+#### Chi tiết
+
+- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Nguồn:** Nội dung gốc của kho này
+- **Ngày xuất bản:** 2026-07-29
+- **Languages:** en
+- **Nền tảng:** Amazon Fashion
+- **Giấy phép:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Footwear | Catalog image | 4:5 |
+
+- **Styles:** Outdoor performance, Editorial, Natural organic
+- **Backgrounds:** Natural material
+- **Asset purpose:** Catalog image
+- **Input requirements:** No reference image is required for this fictional unbranded shoe design; use owned product photography when adapting it to a real SKU.
+- **Product invariants:**
+  - Preserve exactly one matching pair of mineral-gray mesh trail shoes with pale-sage overlays.
+  - Keep one burnt-orange heel tab, six paired eyelets, charcoal laces, warm-white midsole, and graphite lugged outsole per shoe.
+  - Keep both products complete and grounded with plausible openings, tongues, toe boxes, midsoles, outsoles, and lace paths.
+- **Negative constraints:** No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, extra lace, melted sole, distorted toe, mismatched pair, floating product, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0069](data/prompts/ec-0069-mineral-trail-shoes-volcanic-editorial.json)
+
+</details>
+
+**[🚀 Thử ngay →](https://www.pixpix.com/)**
+
+---
+
 <a id="featured-ec-0068-shopify-colorful-bathroom"></a>
 
-### No. 1: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: SHOPIFY COLORFUL BATHROOM
+### No. 6: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: SHOPIFY COLORFUL BATHROOM
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -575,395 +951,6 @@ Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf,
 
 ---
 
-<a id="featured-ec-0067-decathlon-studio-squat"></a>
-
-### No. 2: Fitness and wellness — Cobalt Adjustable Kettlebell Goblet Squat: DECATHLON STUDIO SQUAT
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
-
-#### Mô tả
-
-A dynamic Decathlon training campaign with a full-body athlete performing a controlled goblet squat while gripping one cobalt adjustable kettlebell naturally with both hands.
-
-> This title and description use the English fallback.
-
-**Lifestyle scene · Decathlon · 5:8**
-
-#### Prompt
-
-```text
-Use case: ads-marketing.
-Asset type: Decathlon vertical fitness social creative, portrait 5:8.
-Primary request: Create one ultra-photorealistic dynamic training photograph featuring exactly one healthy adult athlete using exactly one fictional unbranded adjustable kettlebell.
-Subject: Show one athletic adult woman in her late twenties performing a controlled two-handed goblet squat, holding one matte cobalt kettlebell securely at chest height by its broad handle. The kettlebell has a compact rounded body, one continuous dark handle, and a narrow apricot adjustment ring, with no numbers, labels, or display.
-Pose/anatomy: Keep the full body visible from head to shoes, feet planted shoulder-width, knees aligned over toes, neutral straight spine, elbows pointing down, both hands clearly gripping the same handle, five fingers per hand where visible, balanced weight, and natural shoulder and hip alignment.
-Wardrobe: Use a simple rust-red performance tank, deep navy leggings, and plain off-white trainers with no visible logos.
-Scene/backdrop: Use a raw concrete training studio with one cobalt floor lane, tall frosted windows, faint chalk haze, and no other equipment or people.
-Style/medium: Use premium performance-campaign photography with authentic exertion and restrained commercial retouching.
-Composition/framing: Use a vertical 5:8 low three-quarter view. Keep the complete athlete and kettlebell uncropped, place the product near the central third, use strong diagonal window light, and preserve generous headroom.
-Lighting/mood: Use cool daylight with warm skin highlights, crisp sculptural shadows, and controlled energy.
-Materials/textures: Render realistic skin pores and subtle perspiration, matte powder-coated metal, a ribbed rubber ring, technical fabric, and concrete grain.
-Product invariants: Preserve one person, one kettlebell, one continuous handle, one apricot ring, two arms, two hands, two legs, and two feet.
-Constraints: Keep all joints, fingers, grip, posture, floor contact, and product geometry anatomically and mechanically plausible.
-Avoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent kettlebell handle, floating weight, impossible squat, cropped feet, other equipment, mirror reflection, readable text, brand, logo, trademark, watermark, collage, frame, or border.
-```
-
-#### Ảnh xem trước
-
-##### Image 1
-
-![Adult athlete performing a goblet squat with a cobalt adjustable kettlebell](assets/prompts/fitness-cobalt-kettlebell/preview-1.png)
-
-#### Chi tiết
-
-- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **Nguồn:** Nội dung gốc của kho này
-- **Ngày xuất bản:** 2026-07-29
-- **Languages:** en
-- **Nền tảng:** Decathlon
-- **Giấy phép:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Fitness and wellness | Lifestyle scene | 5:8 |
-
-- **Styles:** Outdoor performance, Cinematic, Editorial
-- **Backgrounds:** Lifestyle location
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign.
-- **Product invariants:**
-  - Preserve exactly one matte cobalt kettlebell with one continuous dark handle and one narrow apricot adjustment ring.
-  - Keep exactly one adult athlete gripping the same handle securely with two natural hands.
-  - Keep the full body and both shoes visible, with aligned knees, planted feet, a neutral spine, and balanced squat posture.
-- **Negative constraints:** No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent handle, floating weight, impossible squat, cropped foot, other equipment, second person, mirror reflection, readable text, number, brand, logo, trademark, watermark, collage, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0067](data/prompts/ec-0067-cobalt-kettlebell-goblet-squat.json)
-
-</details>
-
-**[🚀 Thử ngay →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0066-shopee-color-playroom"></a>
-
-### No. 3: Toys and kids — Rainbow Wooden Balancing Stones Playroom: SHOPEE COLOR PLAYROOM
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopee](https://img.shields.io/badge/Platform-Shopee-6857ff)
-
-#### Mô tả
-
-A bright Shopee catalog creative with exactly eleven tactile wooden stones: eight in a gravity-aware tower and three loose pieces in a colorful contemporary playroom.
-
-> This title and description use the English fallback.
-
-**Catalog image · Shopee · 4:5**
-
-#### Prompt
-
-```text
-Use case: product-mockup.
-Asset type: Shopee kids-toy vertical catalog creative, portrait 4:5.
-Primary request: Create a bright premium product photograph of one fictional unbranded open-ended wooden balancing-stone toy set arranged as a playful but physically stable tower.
-Subject: Show exactly eleven faceted wooden balancing stones in graduated sizes using coral, saffron, sky blue, mint, plum, and natural beech, with visible wood grain and softly rounded safe edges. Arrange eight stones into one stable asymmetrical tower and place three loose stones on the floor beside it. Every stone must be fully visible and physically plausible, with no impossible hovering.
-Scene/backdrop: Use a sunny contemporary playroom with a warm cream floor, a large apricot color-block wall, one soft semicircle of aqua in the far background, no shelves, and no other toys.
-Style/medium: Use sophisticated children's-design catalog photography, bright playful color, real tactile wood, and gentle editorial polish.
-Composition/framing: Use a portrait 4:5 child-eye-level camera. Center the full tower in the lower two-thirds, keep all eleven stones visible, preserve clean negative space above, and crop no pieces.
-Lighting/mood: Use crisp soft daylight from one side, cheerful but restrained color, and natural contact shadows.
-Materials/textures: Render matte child-safe paint, subtle beech grain, gently sanded edges, warm plaster, and a clean linoleum floor.
-Product invariants: Preserve exactly eleven stones total, with eight in one tower and three loose beside it.
-Constraints: The tower must obey gravity with clear contact points; pieces are large enough to avoid a miniature appearance and have no holes, faces, or printed markings.
-Avoid: No child, adult, hands, blocks with letters, extra toys, second tower, floating piece, impossible balance, sharp edges, damaged paint, plastic texture, readable text, brand, logo, trademark, watermark, collage, frame, or border.
-```
-
-#### Ảnh xem trước
-
-##### Image 1
-
-![Eleven colorful wooden balancing stones arranged in a sunny playroom](assets/prompts/toys-rainbow-balancing-stones/preview-1.png)
-
-#### Chi tiết
-
-- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **Nguồn:** Nội dung gốc của kho này
-- **Ngày xuất bản:** 2026-07-29
-- **Languages:** en
-- **Nền tảng:** Shopee
-- **Giấy phép:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Toys and kids | Catalog image | 4:5 |
-
-- **Styles:** Bright playful, Handmade tactile, Editorial
-- **Backgrounds:** Color studio
-- **Asset purpose:** Catalog image
-- **Input requirements:** No reference image is required for this fictional unbranded toy; use owned product photography and verify applicable toy-safety claims when adapting it.
-- **Product invariants:**
-  - Preserve exactly eleven faceted wooden stones in coral, saffron, sky blue, mint, plum, and natural beech.
-  - Arrange exactly eight stones in one stable tower and exactly three loose stones on the floor.
-  - Keep every piece fully visible, with softly rounded edges, visible wood grain, and physically believable contact shadows.
-- **Negative constraints:** No child, adult, hand, letter block, extra toy, second tower, extra stone, missing stone, floating piece, impossible balance, sharp edge, damaged paint, plastic texture, face, hole, printed mark, readable text, brand, logo, trademark, watermark, collage, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0066](data/prompts/ec-0066-rainbow-balancing-stones-playroom.json)
-
-</details>
-
-**[🚀 Thử ngay →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0065-etsy-artisan-profile"></a>
-
-### No. 4: Jewelry — Baroque Pearl Earring Artisan Profile: ETSY ARTISAN PROFILE
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
-
-#### Mô tả
-
-An intimate Etsy artisan-jewelry profile that clearly shows one hammered-gold stud and baroque pearl attached naturally through a model's visible earlobe.
-
-> This title and description use the English fallback.
-
-**On-model · Etsy · 5:8**
-
-#### Prompt
-
-```text
-Use case: photorealistic-natural.
-Asset type: Etsy artisan-jewelry listing lifestyle image, portrait 5:8.
-Primary request: Create one ultra-photorealistic refined editorial side-profile portrait that clearly showcases exactly one fictional handmade pearl-drop earring worn by one adult woman. The jewelry is sold as a pair, but the photograph intentionally displays only the near-side earring.
-Subject: Show one adult woman in her early thirties in a clean right-facing side profile. The near-side left ear is fully visible from helix to earlobe. Her far ear and far-side earring are completely outside the camera view. Short dark curly hair is tucked securely behind the visible ear. Preserve natural skin texture, a calm expression, and anatomically plausible face, jaw, neck, ear, and shoulder.
-Jewelry: Show exactly one visible earring: one tiny irregular hammered-gold stud inserted through the visible earlobe, connected by one small gold loop to one baroque freshwater pearl drop. The attachment and gravity must be physically plausible.
-Wardrobe: Use a simple square-neck charcoal linen top, with no necklace and no other jewelry.
-Scene/backdrop: Use a muted terracotta plaster wall with a soft arched window shadow and no furniture or props.
-Style/medium: Create an elevated independent-designer editorial portrait that feels tactile and intimate, with subtle film grain, realistic pores, and fine hair.
-Composition/framing: Use a vertical 5:8 shoulder-up tight side profile. The subject faces right; place the visible ear and earring near the upper central third and render them tack sharp. Keep the entire earring unobstructed and show no hands.
-Lighting/mood: Use warm late-afternoon side light with soft fill, luminous pearl nacre, a controlled gold highlight, and quiet artisanal luxury.
-Materials/textures: Render real skin, individual curly hair strands, hammered recycled-gold texture, organic pearl nacre, woven linen, and limewashed plaster.
-Product invariants: Preserve exactly one visible stud, one connector loop, one pearl, one earring, and one fully visible ear; keep the far ear and other earring completely outside the frame.
-Constraints: The earring must attach through the visible earlobe; keep facial, ear, jaw, neck, and shoulder anatomy natural; avoid plastic skin.
-Avoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hands, necklace, rings, headwear, readable text, brand, logo, trademark, watermark, collage, frame, or border.
-```
-
-#### Ảnh xem trước
-
-##### Image 1
-
-![Adult model in side profile wearing one hammered-gold baroque pearl earring](assets/prompts/jewelry-baroque-pearl-profile/preview-1.png)
-
-#### Chi tiết
-
-- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **Nguồn:** Nội dung gốc của kho này
-- **Ngày xuất bản:** 2026-07-29
-- **Languages:** en
-- **Nền tảng:** Etsy
-- **Giấy phép:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Jewelry | On-model | 5:8 |
-
-- **Styles:** Handmade tactile, Editorial, Luxury premium
-- **Backgrounds:** Lifestyle location
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded design; when adapting it, provide owned jewelry photography and an approved model reference.
-- **Product invariants:**
-  - Preserve exactly one visible earring composed of one irregular hammered-gold stud, one small gold connector loop, and one baroque freshwater pearl.
-  - Keep the earring physically inserted through the one fully visible earlobe and hanging naturally under gravity.
-  - Keep the far ear and far-side earring completely outside the frame so no jewelry appears to float beside the jaw.
-- **Negative constraints:** No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hand, necklace, ring, headwear, plastic skin, readable text, brand, logo, trademark, watermark, collage, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0065](data/prompts/ec-0065-baroque-pearl-earring-profile.json)
-
-</details>
-
-**[🚀 Thử ngay →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0064-tiktok-neon-creator-desk"></a>
-
-### No. 5: Consumer electronics — Smoky Violet Earbuds Neon Creator-Desk Hero: TIKTOK SHOP NEON CREATOR DESK
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
-
-#### Mô tả
-
-A high-energy TikTok Shop electronics hero with two pearl-white earbuds seated inside a translucent smoky-violet charging case on a cobalt and magenta creator desk.
-
-> This title and description use the English fallback.
-
-**Social commerce ad · TikTok Shop · 4:5**
-
-#### Prompt
-
-```text
-Use case: ads-marketing.
-Asset type: TikTok Shop vertical social-commerce hero, portrait 4:5.
-Primary request: Create one ultra-photorealistic high-end campaign photograph for exactly one fictional unbranded pair of true-wireless earbuds and its open charging case.
-Scene/backdrop: Use a dark creator desk at blue hour, a glossy cobalt acrylic surface, one soft electric-violet light ribbon in the distant background, restrained haze, and no other electronics.
-Subject: Show one open pebble-shaped charging case in translucent smoky-violet polycarbonate with a brushed-silver inner hinge and exactly two small pearl-white stemless earbuds seated correctly inside. Both earbuds must have clean mirrored geometry and physically plausible speaker openings. Add one subtle circular pool of magenta light beneath the case.
-Style/medium: Use premium consumer-electronics photography with energetic social-native styling, realistic materials, and no cheap CGI appearance.
-Composition/framing: Use a low close three-quarter hero angle. Keep the complete case fully visible, centered slightly below the middle, filling roughly 55% of the frame, with generous dark negative space above and no cropped components.
-Lighting/mood: Use cobalt edge light, magenta underglow, one precise white highlight on the lid rim, cinematic contrast, rich blacks, and commercially readable product detail.
-Materials/textures: Render translucent polycarbonate, a satin-metal hinge, soft matte earbuds, glossy acrylic reflections, and clean condensation-free surfaces.
-Product invariants: Preserve exactly one open case, one connected lid, one hinge, two charging wells, and two earbuds.
-Constraints: Both earbuds must be fully supported in their charging wells; the lid must connect through one plausible hinge; keep symmetric product geometry and no floating pieces or cables.
-Avoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge, melted plastic, duplicated parts, dirt, condensation, readable text, letters, numbers, brand, logo, trademark, watermark, collage, split screen, frame, or border.
-```
-
-#### Ảnh xem trước
-
-##### Image 1
-
-![Translucent smoky-violet earbud charging case glowing on a cobalt creator desk](assets/prompts/electronics-smoky-violet-earbuds/preview-1.png)
-
-#### Chi tiết
-
-- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **Nguồn:** Nội dung gốc của kho này
-- **Ngày xuất bản:** 2026-07-29
-- **Languages:** en
-- **Nền tảng:** TikTok Shop
-- **Giấy phép:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Consumer electronics | Social commerce ad | 4:5 |
-
-- **Styles:** Social native, Cinematic, Dark moody
-- **Backgrounds:** Lifestyle location
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing.
-- **Product invariants:**
-  - Preserve one open pebble-shaped translucent smoky-violet charging case with one connected lid and one plausible brushed-silver hinge.
-  - Keep exactly two pearl-white stemless earbuds seated in two distinct charging wells.
-  - Keep the complete product uncropped with clean mirrored earbud geometry and no floating or duplicated components.
-- **Negative constraints:** No hands, people, phone, laptop, extra earbud, missing earbud, second case, warped hinge, melted plastic, duplicated part, cable, dirt, condensation, readable text, letter, number, brand, logo, trademark, watermark, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0064](data/prompts/ec-0064-smoky-violet-earbuds-neon-hero.json)
-
-</details>
-
-**[🚀 Thử ngay →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0063-chewy-morning-lifestyle"></a>
-
-### No. 6: Pet supplies — Sand Orthopedic Dog Bed Morning Lifestyle: CHEWY MORNING LIFESTYLE
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
-
-#### Mô tả
-
-A calm Chewy lifestyle scene that shows a sand-boucle orthopedic bed, moss quilted cushion, and healthy adult whippet with believable anatomy and cushion compression.
-
-> This title and description use the English fallback.
-
-**Lifestyle scene · Chewy · 5:8**
-
-#### Prompt
-
-```text
-Use case: photorealistic-natural.
-Asset type: Chewy premium pet-supplies lifestyle image, vertical 5:8.
-Primary request: Create one ultra-photorealistic calm lifestyle photograph featuring exactly one fictional unbranded orthopedic dog bed and one healthy adult whippet resting naturally on it.
-Product design: Use one low rectangular dog bed with softly rounded corners, a substantial sand-colored oatmeal-boucle outer bolster, one recessed moss-green quilted sleeping cushion, and one narrow rust-orange piping line around the upper edge. Show no label, zipper pull, logo, pattern, or text.
-Animal: Show exactly one adult whippet with a warm fawn coat, white chest, natural slim anatomy, two ears, two eyes, one muzzle, four anatomically plausible legs, four paws, and one tail. Place the dog in a relaxed sphinx-like pose with its chest on the cushion, front legs naturally together, hindquarters resting to one side, and head raised slightly toward an unseen window. Add no clothing, collar, toy, or blanket.
-Scene/backdrop: Use a quiet contemporary living room with limewashed warm-clay walls, a cobalt-blue floor, and one pale-oak console with two plain neutral ceramic forms in soft background blur. Keep the foreground free of extra furniture and pet objects.
-Composition/framing: Use a portrait 5:8 low eye-level view. Show the complete bed from all four corners with the dog fully supported inside it. Let the bed fill the lower two-thirds and place the dog's head near the upper-left third. Preserve clean wall space and clearly show bolster thickness, cushion quilting, and rust piping.
-Lighting/mood: Use gentle early-morning side light, long soft shadows, warm natural fur, a calm premium home-editorial mood, truthful texture, and subtle film grain.
-Materials/textures: Render oatmeal boucle loops, quilted matte cotton, fine rust piping, natural short dog fur, pale oak grain, limewashed plaster, and physically believable cushion compression.
-Product invariants: Preserve one four-corner bed, one moss cushion, one rust piping line, and one anatomically correct adult whippet.
-Constraints: Dog joints, paws, neck, tail, and body weight must be natural; no body part may fuse with the cushion; keep bed geometry continuous and commercially readable.
-Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, food bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### Ảnh xem trước
-
-##### Image 1
-
-![Adult whippet resting on a sand boucle orthopedic dog bed](assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png)
-
-#### Chi tiết
-
-- **Tác giả:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **Nguồn:** Nội dung gốc của kho này
-- **Ngày xuất bản:** 2026-07-29
-- **Languages:** en
-- **Nền tảng:** Chewy
-- **Giấy phép:** CC-BY-4.0
-
-<details>
-<summary><strong>Production details, product invariants, and provenance</strong></summary>
-
-| Mode | Industry | Use cases | Aspect ratio |
-|---|---|---|---|
-| `text-to-image` | Pet supplies | Lifestyle scene | 5:8 |
-
-- **Styles:** Quiet living, Natural organic, Editorial
-- **Backgrounds:** Home interior
-- **Asset purpose:** Social creative
-- **Input requirements:** No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing.
-- **Product invariants:**
-  - Preserve one low rectangular bed with four rounded sand-boucle bolsters, one recessed moss-green quilted cushion, and one narrow rust-orange piping line.
-  - Keep the bed continuous, correctly proportioned, and visibly compressed beneath the dog's weight.
-  - Keep exactly one healthy adult whippet with natural head, neck, torso, ears, legs, paws, and tail anatomy.
-- **Negative constraints:** No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
-
-**Provenance and rights**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **Product collection:** [ec-0063](data/prompts/ec-0063-sand-orthopedic-dog-bed-lifestyle.json)
-
-</details>
-
-**[🚀 Thử ngay →](https://www.pixpix.com/)**
-
----
-
 <a id="all-prompts"></a>
 
 ## Tất cả prompt
@@ -972,6 +959,11 @@ Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck,
 
 | Preview | Collection | Industry | Prompts |
 |---|---|---|---:|
+| [![Terracotta self-watering planter with dwarf olive tree in a cobalt-tiled courtyard](assets/prompts/garden-terracotta-olive-planter/preview-1.png)](catalog/ec-0073-terracotta-olive-planter-courtyard.md) | [**Terracotta Olive Planter Brutalist Courtyard**](catalog/ec-0073-terracotta-olive-planter-courtyard.md)<br>2026-07-29 | Garden and planters | **1** |
+| [![Rectangular platinum mechanical watch with petrol-green dial on dark marble](assets/prompts/watch-petrol-rectangle/preview-1.png)](catalog/ec-0072-petrol-rectangle-watch-collector-still-life.md) | [**Petrol Rectangle Watch Collector Still Life**](catalog/ec-0072-petrol-rectangle-watch-collector-still-life.md)<br>2026-07-29 | Watches | **1** |
+| [![Three blue-corn tacos with charred corn and avocado on an aubergine plate](assets/prompts/food-charred-corn-tacos/preview-1.png)](catalog/ec-0071-charred-corn-tacos-overhead.md) | [**Charred Corn Tacos Summer Overhead**](catalog/ec-0071-charred-corn-tacos-overhead.md)<br>2026-07-29 | Food and beverage | **1** |
+| [![Burnt-apricot aluminum carry-on standing in a blue-hour airport concourse](assets/prompts/travel-apricot-carry-on/preview-1.png)](catalog/ec-0070-apricot-carry-on-airport-hero.md) | [**Apricot Aluminum Carry-On Airport Hero**](catalog/ec-0070-apricot-carry-on-airport-hero.md)<br>2026-07-29 | Travel and luggage | **1** |
+| [![Matching mineral-gray trail shoes displayed on black basalt and rust mineral dust](assets/prompts/footwear-mineral-trail-shoes/preview-1.png)](catalog/ec-0069-mineral-trail-shoes-volcanic-editorial.md) | [**Mineral Trail Shoes Volcanic Editorial**](catalog/ec-0069-mineral-trail-shoes-volcanic-editorial.md)<br>2026-07-29 | Footwear | **1** |
 | [![Olive three-tier rolling storage cart in a rose-and-burgundy bathroom](assets/prompts/home-olive-storage-cart/preview-1.png)](catalog/ec-0068-olive-three-tier-cart-bathroom.md) | [**Olive Three-Tier Storage Cart Colorful Bathroom**](catalog/ec-0068-olive-three-tier-cart-bathroom.md)<br>2026-07-29 | Home and furniture | **1** |
 | [![Adult athlete performing a goblet squat with a cobalt adjustable kettlebell](assets/prompts/fitness-cobalt-kettlebell/preview-1.png)](catalog/ec-0067-cobalt-kettlebell-goblet-squat.md) | [**Cobalt Adjustable Kettlebell Goblet Squat**](catalog/ec-0067-cobalt-kettlebell-goblet-squat.md)<br>2026-07-29 | Fitness and wellness | **1** |
 | [![Eleven colorful wooden balancing stones arranged in a sunny playroom](assets/prompts/toys-rainbow-balancing-stones/preview-1.png)](catalog/ec-0066-rainbow-balancing-stones-playroom.md) | [**Rainbow Wooden Balancing Stones Playroom**](catalog/ec-0066-rainbow-balancing-stones-playroom.md)<br>2026-07-29 | Toys and kids | **1** |
@@ -1041,7 +1033,7 @@ Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck,
 | [![Technical jacket in a flash-lit fisheye streetwear scene](assets/prompts/fashion-jacket/preview-1.png)](catalog/ec-0002-social-native-technical-jacket-triptych.md) | [**Social-Native Technical Jacket Triptych**](catalog/ec-0002-social-native-technical-jacket-triptych.md)<br>2026-07-20 | Fashion | **3** |
 | [![Celadon serum framed by a sculptural arc of water](assets/prompts/beauty-serum/preview-1.png)](catalog/ec-0001-platform-native-serum-campaign-triptych.md) | [**Platform-Native Serum Art Direction Triptych**](catalog/ec-0001-platform-native-serum-campaign-triptych.md)<br>2026-07-20 | Beauty and skincare | **3** |
 
-> Total prompts: **245** · Open full collection: click any preview or collection title.
+> Total prompts: **250** · Open full collection: click any preview or collection title.
 
 <a id="how-to-contribute"></a>
 

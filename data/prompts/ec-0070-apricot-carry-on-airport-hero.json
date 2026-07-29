@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0070",
+  "slug": "apricot-carry-on-airport-hero",
+  "model": "gpt-image-2",
+  "title": "Apricot Aluminum Carry-On Airport Hero",
+  "description": "A cinematic Tmall Luxury travel hero with one ribbed apricot aluminum carry-on, a straight two-rail handle, and four grounded spinner wheels in a blue-hour terminal.",
+  "prompt": "Create a refined airport campaign image for one fictional unbranded aluminum carry-on, keeping the complete shell, handles, corner guards, and four-wheel structure physically plausible.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "travel-and-luggage",
+  "useCases": ["branded-hero"],
+  "styles": ["luxury-premium", "cinematic", "architectural"],
+  "backgrounds": ["lifestyle-location"],
+  "platforms": ["tmall-luxury"],
+  "aspectRatios": ["5:8"],
+  "assetPurpose": "branded-hero",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded suitcase; use owned product photography when adapting it to real inventory."
+  },
+  "productInvariants": [
+    "Preserve one ribbed burnt-apricot anodized-aluminum cabin suitcase with four graphite corner guards.",
+    "Preserve one extended black telescoping handle with two parallel rails and one slim black top handle.",
+    "Preserve exactly four grounded spinner-wheel housings attached plausibly beneath the shell."
+  ],
+  "negativePrompt": "No person, hand, second suitcase, luggage cart, floating wheel, extra wheel, missing wheel, bent handle, warped shell, sticker, label, lock, readable signage, text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "tmall-luxury-blue-hour-terminal",
+      "title": "TMALL LUXURY BLUE-HOUR TERMINAL",
+      "useCase": "branded-hero",
+      "assetPurpose": "branded-hero",
+      "platforms": ["tmall-luxury"],
+      "background": "lifestyle-location",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: ads-marketing.\nAsset type: Tmall Luxury travel campaign hero, portrait 5:8.\nPrimary request: Create one ultra-photorealistic premium campaign photograph for exactly one fictional unbranded compact carry-on suitcase in a cinematic airport setting.\nProduct design: Show one upright cabin suitcase with a ribbed burnt-apricot anodized-aluminum shell, four rounded graphite corner guards, one black recessed telescoping handle extended to a believable height with two straight rails, one slim black top carry handle, a centered seam, and exactly four small double-spinner wheel housings touching the floor. Show no lock, label, sticker, letter, or logo.\nScene/backdrop: Use a quiet modern airport departure concourse before sunrise, with a deep teal terrazzo floor, one curved wall of frosted glass glowing pale blue, restrained amber ceiling reflections, and no gates, signs, seats, or people.\nComposition/framing: Use a portrait 5:8 eye-level three-quarter hero view. Show the entire suitcase from handle grip to all four grounded wheels, with the front and one side readable. Place the suitcase in the lower central area and keep generous luminous negative space above.\nLighting/mood: Use blue-hour ambient light, one warm amber rim along the apricot ribs, controlled aluminum reflections, an elegant travel-luxury mood, and no excessive bloom.\nMaterials/textures: Render brushed anodized aluminum, matte rubber guards, satin handle rails, realistic spinner wheels, polished terrazzo, and frosted architectural glass.\nProduct invariants: Preserve exactly one suitcase, one shell, four corner guards, one telescoping handle with two rails, one top handle, and four grounded wheel housings.\nConstraints: Keep straight vertical geometry and continuous structural connections; the suitcase stands securely, handle rails remain parallel, all wheels attach plausibly, and no component is cropped.\nAvoid: No person, hand, second suitcase, luggage cart, floating wheel, extra wheel, missing wheel, bent handle, warped shell, travel sticker, readable signage, text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/travel-apricot-carry-on/preview-1.png",
+        "alt": "Burnt-apricot aluminum carry-on standing in a blue-hour airport concourse",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {"type": "original", "url": null, "permission": "repository-authored", "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.", "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]},
+  "license": "CC-BY-4.0",
+  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {"title": "杏橙色铝合金登机箱机场主视觉", "description": "面向 Tmall Luxury 的电影感旅行主视觉，在蓝调航站楼中完整展示杏橙色铝合金登机箱、双杆拉手与四个落地万向轮。"}
+  }
+}

@@ -12,7 +12,7 @@ A bright Shopee catalog creative with exactly eleven tactile wooden stones: eigh
 
 ### No. 1: Toys and kids — Rainbow Wooden Balancing Stones Playroom: SHOPEE COLOR PLAYROOM
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopee](https://img.shields.io/badge/Platform-Shopee-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopee](https://img.shields.io/badge/Platform-Shopee-6857ff)
 
 #### Description
 

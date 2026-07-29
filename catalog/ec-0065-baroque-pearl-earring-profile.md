@@ -12,7 +12,7 @@ An intimate Etsy artisan-jewelry profile that clearly shows one hammered-gold st
 
 ### No. 1: Jewelry — Baroque Pearl Earring Artisan Profile: ETSY ARTISAN PROFILE
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
 #### Description
 

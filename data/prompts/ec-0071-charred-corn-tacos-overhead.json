@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0071",
+  "slug": "charred-corn-tacos-overhead",
+  "model": "gpt-image-2",
+  "title": "Charred Corn Tacos Summer Overhead",
+  "description": "A vibrant Deliveroo overhead listing with exactly three blue-corn tacos, one lime wedge, and fresh charred-corn, avocado, cheese, onion, cilantro, and chile-crema textures.",
+  "prompt": "Create an appetizing overhead delivery-listing photograph for exactly three gourmet charred-corn tacos, preserving the food count, ingredient structure, serving plate, and realistic edible presentation.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "food-and-beverage",
+  "useCases": ["catalog-image"],
+  "styles": ["food-editorial", "bright-playful", "editorial"],
+  "backgrounds": ["natural-material"],
+  "platforms": ["deliveroo"],
+  "aspectRatios": ["4:5"],
+  "assetPurpose": "catalog-image",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional menu item; use approved restaurant photography and verify the actual ingredients when adapting it to a live listing."
+  },
+  "productInvariants": [
+    "Preserve exactly three blue-corn tacos arranged separately on one deep-aubergine plate.",
+    "Keep charred corn, avocado, white cheese, pickled red onion, cilantro, and orange chile crema visible in every taco.",
+    "Keep exactly one lime wedge and one cobalt napkin with no cutlery, beverage, packaging, or additional food."
+  ],
+  "negativePrompt": "No hand, person, fourth taco, missing taco, second plate, whole lime, extra lime, cutlery, beverage, delivery box, spilled filling, raw meat, inedible decoration, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "deliveroo-summer-overhead",
+      "title": "DELIVEROO SUMMER OVERHEAD",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": ["deliveroo"],
+      "background": "natural-material",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: Deliveroo premium food listing image, portrait 4:5.\nPrimary request: Create one ultra-photorealistic overhead food-editorial photograph of exactly three gourmet charred-corn tacos prepared for one premium delivery listing.\nFood: Show exactly three small blue-corn tortillas arranged in a loose diagonal. Each taco contains charred sweet-corn kernels, a thin avocado fan, crumbled white cheese, pickled-red-onion ribbons, a small cilantro sprig, and one restrained swipe of smoky orange chile crema. Keep ingredients fresh, edible, and naturally imperfect.\nScene/backdrop: Place one matte deep-aubergine ceramic serving plate on a pale blush stone tabletop. Include exactly one small lime wedge beside the tacos and one folded cobalt linen napkin partly entering the upper corner. Add no cutlery, drink, or packaging.\nStyle/medium: Use sophisticated restaurant-delivery photography with vibrant food-editorial color, realistic portioning, and appetizing texture.\nComposition/framing: Use a portrait 4:5 true overhead view. Keep the full plate visible; tacos do not overlap; all three tacos and the single lime wedge remain clearly countable; preserve balanced negative space for app cropping.\nLighting/mood: Use hard-but-diffused summer window light casting one crisp diagonal shadow, fresh high contrast, natural saturation, and no greasy shine.\nMaterials/textures: Render blistered blue-corn tortillas, lightly charred corn, creamy avocado, crumbly cheese, translucent onion, glossy ceramic, fine stone grain, and woven linen.\nProduct invariants: Preserve exactly three tacos, one plate, one lime wedge, and one napkin; every taco retains the specified ingredient structure.\nConstraints: Keep the food physically edible, realistically scaled, fresh, and in contact with the plate; no ingredient floats outside plausible placement and no artificial steam effect.\nAvoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cutlery, beverage, delivery box, spilled filling, raw meat, inedible decoration, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/food-charred-corn-tacos/preview-1.png",
+        "alt": "Three blue-corn tacos with charred corn and avocado on an aubergine plate",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {"type": "original", "url": null, "permission": "repository-authored", "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.", "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]},
+  "license": "CC-BY-4.0",
+  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {"title": "炙烤玉米塔可夏日俯拍图", "description": "面向 Deliveroo 的鲜明俯拍菜单图，精确展示三份蓝玉米塔可、一角青柠以及炙烤玉米、牛油果、奶酪、红洋葱和辣椒酱。"}
+  }
+}

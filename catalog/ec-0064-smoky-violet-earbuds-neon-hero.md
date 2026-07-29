@@ -12,7 +12,7 @@ A high-energy TikTok Shop electronics hero with two pearl-white earbuds seated i
 
 ### No. 1: Consumer electronics — Smoky Violet Earbuds Neon Creator-Desk Hero: TIKTOK SHOP NEON CREATOR DESK
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
 #### Description
 

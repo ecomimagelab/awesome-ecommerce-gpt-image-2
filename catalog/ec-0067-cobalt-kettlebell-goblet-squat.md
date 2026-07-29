@@ -12,7 +12,7 @@ A dynamic Decathlon training campaign with a full-body athlete performing a cont
 
 ### No. 1: Fitness and wellness — Cobalt Adjustable Kettlebell Goblet Squat: DECATHLON STUDIO SQUAT
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Decathlon](https://img.shields.io/badge/Platform-Decathlon-6857ff)
 
 #### Description
 

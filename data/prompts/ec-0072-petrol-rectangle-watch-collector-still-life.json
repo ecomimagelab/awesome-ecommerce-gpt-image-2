@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0072",
+  "slug": "petrol-rectangle-watch-collector-still-life",
+  "model": "gpt-image-2",
+  "title": "Petrol Rectangle Watch Collector Still Life",
+  "description": "A Chrono24 collector still life featuring one platinum rectangular watch with a translucent petrol-green mechanical dial and oxblood two-piece leather strap.",
+  "prompt": "Create a collector-grade still life for one fictional rectangular mechanical watch, preserving coherent dial geometry, case, crown, buckle, and standard two-piece leather-strap construction.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "watches",
+  "useCases": ["catalog-image"],
+  "styles": ["luxury-premium", "dark-moody", "technical"],
+  "backgrounds": ["dark-studio"],
+  "platforms": ["chrono24"],
+  "aspectRatios": ["4:5"],
+  "assetPurpose": "catalog-image",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded watch; use owned macro photography and product-edit mode for real inventory."
+  },
+  "productInvariants": [
+    "Preserve one rounded-rectangle brushed-platinum case with one ridged crown on the right.",
+    "Preserve one petrol-green translucent dial, twelve silver baton markers, two main hands at 10:10, and one small seconds subdial at 6.",
+    "Preserve one matching oxblood two-piece leather strap set, with both halves connected plausibly to the case and one complete buckle."
+  ],
+  "negativePrompt": "No wrist, hand, second watch, extra crown, numeral, word, logo, date window, floating gear, melted case, detached strap, duplicated strap, mismatched buckle, readable text, brand, trademark, watermark, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "chrono24-marble-collector",
+      "title": "CHRONO24 MARBLE COLLECTOR",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": ["chrono24"],
+      "background": "dark-studio",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: product-mockup.\nAsset type: Chrono24 collector watch editorial, portrait 4:5.\nPrimary request: Create one ultra-photorealistic high-watchmaking still life featuring exactly one fictional unbranded rectangular mechanical wristwatch.\nProduct design: Show one slim rounded-rectangle brushed-platinum case, a smoked sapphire crystal, a deep petrol-green translucent dial revealing a restrained mechanical movement, twelve short applied silver baton hour markers with no numerals, two silver dauphine hands fixed at 10:10, one small seconds subdial at 6 o'clock, one ridged crown on the right side, and one matching dark-oxblood alligator-texture two-piece leather strap set with tonal stitching and a single buckle. Show no logo, word, date window, or extra dial.\nScene/backdrop: Rest the watch diagonally across one dark green veined-marble step, with a second lower plane in muted burgundy lacquer and a soft charcoal gradient background. Add no jewelry or props.\nComposition/framing: Use a portrait 4:5 close three-quarter view. Show the complete case, crown, both strap halves, buckle, and adjustment holes; keep the dial face readable and the watch centered slightly above the middle. Do not crop through the case or buckle.\nLighting/mood: Use a narrow cool-white strip light tracing the platinum case and crystal, warm burgundy bounce under the strap, deep controlled shadows, and collector-grade luxury.\nMaterials/textures: Render brushed platinum, optical sapphire reflections, finely layered mechanical parts, a translucent dial, polished markers, leather grain, marble veins, and satin lacquer.\nProduct invariants: Preserve exactly one watch, one case, one crown, one matching two-piece strap set, twelve baton markers, two main hands at 10:10, and one small seconds subdial at 6.\nConstraints: Keep correct case-to-lug and strap connections; dial geometry is centered and coherent; hands originate from one center pinion; no gibberish markings; strap halves may curve naturally but cannot split or duplicate.\nAvoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date window, floating gear, melted case, broken strap, mismatched buckle, readable text, brand, trademark, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/watch-petrol-rectangle/preview-1.png",
+        "alt": "Rectangular platinum mechanical watch with petrol-green dial on dark marble",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {"type": "original", "url": null, "permission": "repository-authored", "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.", "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]},
+  "license": "CC-BY-4.0",
+  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {"title": "深青绿方形机械表收藏家静物图", "description": "面向 Chrono24 的收藏级静物图，展示铂金色方形表壳、深青绿透视机械表盘和酒红色两段式皮革表带。"}
+  }
+}

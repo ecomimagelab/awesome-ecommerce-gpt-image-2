@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0073",
+  "slug": "terracotta-olive-planter-courtyard",
+  "model": "gpt-image-2",
+  "title": "Terracotta Olive Planter Brutalist Courtyard",
+  "description": "A save-worthy Pinterest garden editorial with one terracotta fiberstone planter, cobalt water channel, continuous ring base, and naturally rooted dwarf olive tree.",
+  "prompt": "Create an architectural garden lifestyle image for one fictional self-watering planter and one dwarf olive tree, preserving the continuous ring base, cobalt channel, natural rooting, and plausible plant structure.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "garden-and-planters",
+  "useCases": ["lifestyle-scene"],
+  "styles": ["architectural", "natural-organic", "editorial"],
+  "backgrounds": ["outdoor-location"],
+  "platforms": ["pinterest"],
+  "aspectRatios": ["5:8"],
+  "assetPurpose": "social-creative",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded planter; use owned product and plant photography when adapting it to real inventory."
+  },
+  "productInvariants": [
+    "Preserve one low cylindrical matte terracotta-red fiberstone planter with a wide rounded rim.",
+    "Preserve one narrow cobalt recessed water channel and one single continuous circular pedestal base with no separate feet or wheels.",
+    "Preserve one naturally rooted dwarf olive tree with one trunk, plausible branching, silver-green leaves, and no fruit or flowers."
+  ],
+  "negativePrompt": "No person, hand, second plant, extra planter, fruit, flower, exposed root, floating leaf cluster, malformed trunk, separate foot, leg, wheel, saucer, watering can, chair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "pinterest-brutalist-courtyard",
+      "title": "PINTEREST BRUTALIST COURTYARD",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "social-creative",
+      "platforms": ["pinterest"],
+      "background": "outdoor-location",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: Pinterest home-and-garden save-worthy editorial, portrait 5:8.\nPrimary request: Create one ultra-photorealistic architectural lifestyle photograph featuring exactly one fictional unbranded sculptural self-watering planter and one healthy dwarf olive tree.\nProduct design: Show one large low cylindrical planter in matte terracotta-red fiberstone with a wide softly rounded rim, one narrow cobalt-blue recessed water-level channel around the lower third, and one single continuous low circular pedestal base fully supporting the planter. The pedestal is an unbroken ring, not individual feet. Show no logo, pattern, text, saucer, wheel, leg, foot, or visible plastic insert.\nPlant: Show exactly one young dwarf olive tree emerging from dark clean soil, with one natural trunk that branches plausibly into a compact airy crown of narrow silver-green leaves. Add no fruit, flower, second trunk, or exposed root.\nScene/backdrop: Use a sunlit brutalist courtyard with pale sand-colored board-formed concrete walls, a cobalt tiled floor, and one rounded arch opening revealing a soft peach sky. Add no furniture, person, or other plant.\nStyle/medium: Use elevated architectural garden editorial, save-worthy color blocking, warm Mediterranean modernism, and realistic photographic materials rather than CGI.\nComposition/framing: Use a portrait 5:8 low eye-level view. Show the complete planter, the entire continuous circular pedestal base, soil surface, entire trunk, and full tree crown with breathing room. Place the planter in the lower third and the crown through the middle.\nLighting/mood: Use clear late-afternoon sun creating sculptural leaf shadows, controlled highlights, terracotta-cobalt-silver-green harmony, and a calm premium atmosphere.\nMaterials/textures: Render matte fiberstone pores, a recessed glazed channel, dry clean soil, real bark, individual olive leaves, board-formed concrete, and handmade tiles.\nProduct invariants: Preserve exactly one planter, one tree, one trunk, one cobalt channel, and one continuous ring pedestal; keep the planter continuous, base fully grounded, and plant naturally rooted.\nConstraints: Branches and leaves grow plausibly; the tree does not merge with the wall; the complete product and circular base remain commercially readable.\nAvoid: No person, hand, second plant, extra planter, fruit, flower, exposed root, floating leaf cluster, malformed trunk, separate foot, leg, wheel, saucer, watering can, chair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/garden-terracotta-olive-planter/preview-1.png",
+        "alt": "Terracotta self-watering planter with dwarf olive tree in a cobalt-tiled courtyard",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "source": {"type": "original", "url": null, "permission": "repository-authored", "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.", "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]},
+  "license": "CC-BY-4.0",
+  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
+  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {"title": "陶土红橄榄树花器粗野主义庭院图", "description": "面向 Pinterest 的高收藏感花园编辑图，展示陶土红纤维石花器、钴蓝水位槽、连续环形底座和自然扎根的矮生橄榄树。"}
+  }
+}

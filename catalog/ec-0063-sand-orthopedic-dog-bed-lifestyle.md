@@ -12,7 +12,7 @@ A calm Chewy lifestyle scene that shows a sand-boucle orthopedic bed, moss quilt
 
 ### No. 1: Pet supplies — Sand Orthopedic Dog Bed Morning Lifestyle: CHEWY MORNING LIFESTYLE
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
 
 #### Description
 
