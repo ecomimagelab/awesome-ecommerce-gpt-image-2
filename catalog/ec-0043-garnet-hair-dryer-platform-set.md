@@ -162,7 +162,7 @@ Avoid: No model, smoke, glitter, text, extra attachment, levitating device, liqu
 
 ### No. 3: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: XIAOHONGSHU EVENING STYLE
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
 #### Description
 

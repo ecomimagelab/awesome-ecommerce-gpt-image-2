@@ -162,7 +162,7 @@ Avoid: No measurements, arrows, exploded parts, text, rider, extra wheel, smoke,
 
 ### No. 3: Cycling — Cobalt Carbon Gravel Bike Platform Set: INSTAGRAM GRAVEL SPRINT
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
 #### Description
 

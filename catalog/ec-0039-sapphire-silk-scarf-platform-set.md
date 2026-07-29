@@ -87,7 +87,7 @@ Avoid: No person, hanger, pin, knot, props, white clipping, or cropped corner. N
 
 ### No. 2: Fashion — Sapphire Silk Scarf Platform Set: INSTAGRAM WIND PORTRAIT
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
 #### Description
 

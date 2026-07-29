@@ -40,7 +40,7 @@
 - **使用场景**
   - [品牌首图](#usecases-branded-hero) · [生活方式场景](#usecases-lifestyle-scene) · [平台主图](#usecases-main-image) · [社交电商广告](#usecases-social-ad) · [模特上身](#usecases-on-model) · [功能卖点图](#usecases-feature-callout) · [目录商品图](#usecases-catalog-image) · [细节与微距](#usecases-detail-macro)
 - **电商平台**
-  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [小红书](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [天猫奢品](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [天猫](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [迪卡侬](#platforms-decathlon) · [户外零售](#platforms-outdoor-retail) · [Chewy](#platforms-chewy) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [eBay](#platforms-ebay) · [京东](#platforms-jd) · [美团](#platforms-meituan) · [Shopee](#platforms-shopee) · [Uber Eats](#platforms-uber-eats)
+  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [TikTok Shop](#platforms-tiktok-shop) · [Amazon](#platforms-amazon) · [小红书](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [天猫奢品](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [天猫](#platforms-tmall) · [Amazon Fashion](#platforms-amazon-fashion) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [Wayfair](#platforms-wayfair) · [Chewy](#platforms-chewy) · [迪卡侬](#platforms-decathlon) · [户外零售](#platforms-outdoor-retail) · [DoorDash](#platforms-doordash) · [Amazon A+](#platforms-amazon-a-plus) · [Chrono24](#platforms-chrono24) · [Deliveroo](#platforms-deliveroo) · [eBay](#platforms-ebay) · [京东](#platforms-jd) · [美团](#platforms-meituan) · [Shopee](#platforms-shopee) · [Uber Eats](#platforms-uber-eats)
 
 ---
 
@@ -83,13 +83,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 提示词总数 | **235** |
-| 商品系列 | **58** |
+| 提示词总数 | **240** |
+| 商品系列 | **63** |
 | ⭐ 精选提示词 | **6** |
-| 生成预览图 | **235** |
+| 生成预览图 | **240** |
 | 商品行业 | **22** |
 | 电商平台 | **29** |
-| 最后更新 | **2026-07-28** |
+| 最后更新 | **2026-07-29** |
 
 ---
 
@@ -99,45 +99,121 @@
 
 > 每次新发布的提示词都会优先完整展示在这里，并附上准确提示词和真实生成预览图。
 
-<a id="latest-ec-0058-amazon-instant-camera-main"></a>
+<a id="latest-ec-0063-chewy-morning-lifestyle"></a>
 
-### No. 1: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: AMAZON INSTANT CAMERA MAIN
+### No. 1: 宠物用品 — 沙色骨科宠物床晨光生活图: CHEWY MORNING LIFESTYLE
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
 
 #### 描述
 
-让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
+面向 Chewy 的安静生活方式场景，展示沙色圈绒骨科宠物床、苔绿色绗缝垫和身体结构自然的成年惠比特犬。
 
-**平台主图 · Amazon · 4:5**
+**生活方式场景 · Chewy · 5:8**
 
 #### 提示词
 
 ```text
-Use case: product-mockup.
-Asset type: main image for amazon.
-Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
-Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
-Scene/backdrop: Place the camera at a slight three-quarter angle on seamless pure #FFFFFF, with the strap resting in one neat loose curve beside the right edge.
-Composition/framing: Center the complete camera at about 76% frame fill; show the full body, lens, viewfinder, shutter button, print slot, strap attachment, and a restrained contact shadow.
-Lighting/mood: Broad high-key electronics softboxes, clean ivory color, controlled silver and optical-glass highlights, and neutral white balance.
-Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
-Constraints: Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No instant print, packaging, hand, prop, reflection pool, colored backdrop, cropped strap, extra button, or tilted horizon. No brand, text, logo, fake display, extra camera, extra lens, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped geometry, watermark, cheap CGI, collage, split screen, frame, or border.
+Use case: photorealistic-natural.
+Asset type: Chewy premium pet-supplies lifestyle image, vertical 5:8.
+Primary request: Create one ultra-photorealistic calm lifestyle photograph featuring exactly one fictional unbranded orthopedic dog bed and one healthy adult whippet resting naturally on it.
+Product design: Use one low rectangular dog bed with softly rounded corners, a substantial sand-colored oatmeal-boucle outer bolster, one recessed moss-green quilted sleeping cushion, and one narrow rust-orange piping line around the upper edge. Show no label, zipper pull, logo, pattern, or text.
+Animal: Show exactly one adult whippet with a warm fawn coat, white chest, natural slim anatomy, two ears, two eyes, one muzzle, four anatomically plausible legs, four paws, and one tail. Place the dog in a relaxed sphinx-like pose with its chest on the cushion, front legs naturally together, hindquarters resting to one side, and head raised slightly toward an unseen window. Add no clothing, collar, toy, or blanket.
+Scene/backdrop: Use a quiet contemporary living room with limewashed warm-clay walls, a cobalt-blue floor, and one pale-oak console with two plain neutral ceramic forms in soft background blur. Keep the foreground free of extra furniture and pet objects.
+Composition/framing: Use a portrait 5:8 low eye-level view. Show the complete bed from all four corners with the dog fully supported inside it. Let the bed fill the lower two-thirds and place the dog's head near the upper-left third. Preserve clean wall space and clearly show bolster thickness, cushion quilting, and rust piping.
+Lighting/mood: Use gentle early-morning side light, long soft shadows, warm natural fur, a calm premium home-editorial mood, truthful texture, and subtle film grain.
+Materials/textures: Render oatmeal boucle loops, quilted matte cotton, fine rust piping, natural short dog fur, pale oak grain, limewashed plaster, and physically believable cushion compression.
+Product invariants: Preserve one four-corner bed, one moss cushion, one rust piping line, and one anatomically correct adult whippet.
+Constraints: Dog joints, paws, neck, tail, and body weight must be natural; no body part may fuse with the cushion; keep bed geometry continuous and commercially readable.
+Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, food bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
 ```
 
 #### 生成预览图
 
 ##### 图片 1
 
-![Ivory and coral instant camera on pure white](assets/prompts/electronics-ivory-coral-instant-camera/preview-1.png)
+![Adult whippet resting on a sand boucle orthopedic dog bed](assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png)
 
 #### 详细信息
 
 - **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
 - **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-27
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** Chewy
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 宠物用品 | 生活方式场景 | 5:8 |
+
+- **视觉风格:** 静谧生活, 自然有机, 编辑大片
+- **背景类型:** 家居空间
+- **素材用途:** 社交创意
+- **输入要求:** No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing.
+- **商品保真项:**
+  - Preserve one low rectangular bed with four rounded sand-boucle bolsters, one recessed moss-green quilted cushion, and one narrow rust-orange piping line.
+  - Keep the bed continuous, correctly proportioned, and visibly compressed beneath the dog's weight.
+  - Keep exactly one healthy adult whippet with natural head, neck, torso, ears, legs, paws, and tail anatomy.
+- **负面约束:** No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0063](data/prompts/ec-0063-sand-orthopedic-dog-bed-lifestyle.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
+<a id="latest-ec-0062-amazon-dashboard-feature"></a>
+
+### No. 2: 汽车配件 — 石墨色磁吸手机支架仪表台功能图: AMAZON DASHBOARD FEATURE
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
+
+#### 描述
+
+面向 Amazon 的技术型副图，在静止车辆的晨光座舱中清楚展示磁吸面、球形关节、支臂、底座和手机的完整连接。
+
+**功能卖点图 · Amazon · 4:5**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: Amazon automotive-accessory feature image, portrait 4:5.
+Primary request: Create one ultra-photorealistic premium product photograph showing exactly one fictional unbranded magnetic smartphone dashboard mount in a real car interior.
+Product design: Use one compact mount with a circular matte-graphite magnetic face, one thin burnt-orange silicone grip ring, one short satin-aluminum ball-joint arm, and one low black adhesive dashboard base. Connect the circular face visibly and plausibly to the arm and base. Show no logo, letters, indicators, ports, or text.
+Supporting object: Attach exactly one fictional unbranded smartphone flat and centered on the magnetic face. Give it a plain black inactive screen and slim graphite frame, with no camera-brand detail, interface, notification, or readable text.
+Scene/backdrop: Place the mount in a clean contemporary car cockpit parked safely at dawn, with a charcoal fine-grain dashboard, one restrained strip of saddle-tan leather, blurred blue-gray windshield light, and no driver or passenger.
+Composition/framing: Use a portrait 4:5 close three-quarter product view from the passenger side. Show the complete phone, mount face, ball joint, arm, adhesive base, and every physical connection. Place the phone in the upper middle and keep the base fully visible on the dashboard. Use shallow depth of field while keeping the mount mechanism sharp.
+Lighting/mood: Balance cool dawn ambience with one precise warm rim light tracing the orange ring and aluminum joint. Maintain premium technical contrast, realistic glass reflections, and disciplined automotive retouching.
+Materials/textures: Render matte graphite polymer, soft orange silicone, satin aluminum, inactive black glass, dashboard grain, saddle leather, and physically plausible contact shadows.
+Product invariants: Preserve one phone, one circular face, one orange ring, one arm, one joint, and one base with correct scale and secure contact.
+Constraints: Keep phone edges straight, the vehicle stationary, and all geometry commercially believable; use only fictional unbranded design details.
+Avoid: No hand, person, road motion, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicated component, brand, logo, readable text, trademark, watermark, arrows, infographic labels, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Graphite magnetic phone mount installed on a dawn-lit dashboard](assets/prompts/automotive-graphite-phone-mount/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
 - **语言:** en
 - **适用平台:** Amazon
 - **许可证:** CC-BY-4.0
@@ -147,251 +223,25 @@ Avoid: No instant print, packaging, hand, prop, reflection pool, colored backdro
 
 | 生成模式 | 商品行业 | 使用场景 | 宽高比 |
 |---|---|---|---|
-| `text-to-image` | 消费电子 | 平台主图 | 4:5 |
+| `text-to-image` | 汽车配件 | 功能卖点图 | 4:5 |
 
-- **视觉风格:** 明亮活泼, 编辑大片, 社交原生
-- **背景类型:** 纯白背景
-- **素材用途:** 平台主图
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
-  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
-- **负面约束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
-<a id="latest-ec-0058-best-buy-lens-detail"></a>
-
-### No. 2: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: BEST BUY LENS DETAIL
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Best Buy](https://img.shields.io/badge/Platform-Best_Buy-6857ff)
-
-#### 描述
-
-让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
-
-**细节与微距 · Best Buy · 4:5**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: secondary image for best buy.
-Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
-Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
-Scene/backdrop: Stand the camera on a dark midnight-blue studio plinth with a cobalt-to-charcoal gradient and no other object.
-Composition/framing: Use a close low three-quarter electronics portrait while keeping the complete camera and strap attachment visible; make the lens, silver ring, viewfinder glass, coral texture, and front slot the visual hierarchy.
-Lighting/mood: Precise cobalt rim light, one soft coral reflection, crisp controlled specular highlights, rich shadow detail, and premium electronics merchandising.
-Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, and woven cream cotton with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
-Constraints: Keep the image photographic and product-led; show no technical claim, interface, annotation, or unverified feature.
-Avoid: No text callout, fake screen, exploded view, glowing lens, second camera, loose component, print, hand, colored button change, or cropped body. No brand, text, logo, extra lens, changed viewfinder position, missing strap, duplicate strap, impossible reflection, watermark, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Instant camera lens and coral leatherette in a dark electronics studio](assets/prompts/electronics-ivory-coral-instant-camera/preview-2.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-27
-- **语言:** en
-- **适用平台:** Best Buy
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 消费电子 | 细节与微距 | 4:5 |
-
-- **视觉风格:** 明亮活泼, 编辑大片, 社交原生
-- **背景类型:** 暗调影棚
-- **素材用途:** 商品副图
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
-  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
-- **负面约束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
-<a id="latest-ec-0058-shopify-riviera-travel-hero"></a>
-
-### No. 3: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: SHOPIFY RIVIERA TRAVEL HERO
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
-
-#### 描述
-
-让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
-
-**品牌首图 · Shopify · 5:8**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: branded hero for shopify.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera.
-Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
-Scene/backdrop: Rest the camera on a sun-warmed pale travertine ledge above a turquoise Mediterranean cove, beside one folded coral linen ribbon and one small natural seashell.
-Composition/framing: Build a vertical editorial hero with the complete camera in sharp focus in the lower-middle frame, the strap falling naturally along the stone, and clean sea-and-sky negative space above.
-Lighting/mood: Bright late-morning coastal sun, crisp graphic shadows, turquoise bounce, coral warmth, and polished travel-editorial energy.
-Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, porous travertine, linen, shell, sea, and skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
-Constraints: Keep the product dominant and complete, with an original fictional design and no implied travel or durability claim.
-Avoid: No person, hand, drink, sunglasses, second shell, instant print, readable signage, boat logo, extra camera, lens cap, open compartment, or strap knot. No brand, text, logo, changed color, missing strap, duplicate strap, watermark, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Ivory and coral instant camera on a Mediterranean travertine ledge](assets/prompts/electronics-ivory-coral-instant-camera/preview-3.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-27
-- **语言:** en
-- **适用平台:** Shopify
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 消费电子 | 品牌首图 | 5:8 |
-
-- **视觉风格:** 明亮活泼, 编辑大片, 社交原生
-- **背景类型:** 户外实景
-- **素材用途:** 品牌首图
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
-  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
-- **负面约束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
-<a id="latest-ec-0058-tiktok-adult-street-creator"></a>
-
-### No. 4: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: TIKTOK SHOP ADULT STREET CREATOR
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
-
-#### 描述
-
-让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
-
-**模特上身 · TikTok Shop · 5:8**
-
-#### 提示词
-
-```text
-Use case: photorealistic-natural.
-Asset type: social creative for tiktok shop.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one fictional unbranded instant camera in safe adult use.
-Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
-Scene/backdrop: A stylish adult creator stands safely on a wide pedestrian plaza at blue hour, holding the camera at chest height while looking through the upper-right viewfinder; the cream strap is secured around the right wrist.
-Composition/framing: Use a dynamic close vertical creator frame showing the adult from shoulders to waist, both complete hands, natural grip, unobstructed lens and coral panel, and soft city lights behind.
-Lighting/mood: Direct on-camera flash mixed with cobalt evening ambience, lively coral accents, authentic skin texture, and confident social-native energy.
-Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, fabric, pavement, and natural adult skin with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
-Constraints: Show only one adult, exactly two anatomically correct hands, a safe stationary pose away from traffic, fingers clear of the lens and print slot, and no fake social interface.
-Avoid: No child, roadway, moving vehicle, extra finger, missing finger, face distortion, unsafe grip, second camera, instant print, fake UI, engagement icons, text, brand, logo, changed product color, missing strap, floating strap, watermark, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Adult street creator safely using an ivory and coral instant camera](assets/prompts/electronics-ivory-coral-instant-camera/preview-4.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-27
-- **语言:** en
-- **适用平台:** TikTok Shop
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 消费电子 | 模特上身 | 5:8 |
-
-- **视觉风格:** 明亮活泼, 编辑大片, 社交原生
+- **视觉风格:** 技术表达, 高端奢华, 暗调氛围
 - **背景类型:** 生活方式实景
-- **素材用途:** 社交创意
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **素材用途:** 商品副图
+- **输入要求:** No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount.
 - **商品保真项:**
-  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
-  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
-- **负面约束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+  - Preserve one circular matte-graphite magnetic face with one thin burnt-orange silicone ring.
+  - Preserve one short satin-aluminum ball-joint arm and one low black adhesive dashboard base.
+  - Keep the phone centered on the face and show the face-to-arm, joint, and base connections clearly and plausibly.
+- **负面约束:** No hand, person, moving vehicle, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicate component, brand, logo, readable text, trademark, watermark, arrows, collage, split screen, frame, or border.
 
 **来源与版权**
 
 - Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
 - **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+- **商品系列:** [ec-0062](data/prompts/ec-0062-graphite-magnetic-phone-mount-feature.json)
 
 </details>
 
@@ -399,47 +249,47 @@ Avoid: No child, roadway, moving vehicle, extra finger, missing finger, face dis
 
 ---
 
-<a id="latest-ec-0058-pinterest-scrapbook-flatlay"></a>
+<a id="latest-ec-0061-doordash-summer-overhead"></a>
 
-### No. 5: 消费电子 — 象牙白与珊瑚红即时相机多平台套图: PINTEREST SCRAPBOOK FLAT LAY
+### No. 3: 食品与饮料 — 开心果冰淇淋瓷砖俯拍图: DOORDASH SUMMER OVERHEAD
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
 
 #### 描述
 
-让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。
+面向 DoorDash 的阳光俯拍创意，让一盒无文字开心果冰淇淋呈现诱人、鲜明且可直接用于社交电商的效果。
 
-**生活方式场景 · Pinterest · 4:5**
+**社交电商广告 · DoorDash · 4:5**
 
 #### 提示词
 
 ```text
 Use case: product-mockup.
-Asset type: social creative for pinterest.
-Primary request: Create one ultra-photorealistic portrait 4:5 e-commerce image featuring exactly one fictional unbranded instant camera.
-Product design: one compact instant camera with a matte warm-ivory rectangular body and softly rounded corners, one coral-red pebbled leatherette front panel, one centered circular black lens with a single brushed-silver ring, one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin print slot along the lower front edge, and one cream woven wrist strap attached only on the right side.
-Scene/backdrop: Arrange the camera on a pale birch tabletop beside exactly two blank white instant-photo cards, one loose coral linen ribbon, one small natural seashell, and three tiny dried blue flowers.
-Composition/framing: Use an organized overhead editorial flat lay with the complete camera as the largest object, its strap forming one graceful curve, the two blank cards offset below, and balanced negative space.
-Lighting/mood: Hard diagonal window sunlight, graphic plant-free shadows, warm birch bounce, vivid coral and powder-blue accents, and tactile saved-memory storytelling.
-Materials/textures: Render matte polymer, coral pebbled leatherette, brushed silver, dark optical glass, woven cream cotton, uncoated paper, birch grain, linen, shell, and dried petals with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same ivory rounded body, coral front panel, centered black lens with one silver ring, upper-right viewfinder, top-left coral button, lower slot, and right-side cream strap.
-Constraints: Keep both instant-photo cards completely blank and use only the listed prop counts; maintain an original fictional, unbranded product design.
-Avoid: No handwriting, printed photo, scrapbook text, sticker, tape, pen, hand, extra flower, second shell, second camera, cropped strap, fake brand, logo, watermark, changed product color, cheap CGI, collage, split screen, frame, or border.
+Asset type: DoorDash social-commerce food creative, portrait 4:5.
+Primary request: Create one ultra-photorealistic appetite-led overhead photograph featuring exactly one fictional unbranded tub of pistachio gelato.
+Product design: Use one open round paper gelato tub with a deep-plum exterior, a thin cream rim, and no label, logo, lettering, barcode, or sticker. Fill it with exactly three generous pistachio-green gelato scoops with natural spatula ridges, fine nut flecks, and slight realistic melting at the edges.
+Scene/backdrop: Arrange the tub on handmade glossy celadon-green square tiles with irregular grout lines. Add one folded saffron-yellow linen napkin, one small brushed-steel gelato spoon, exactly six scattered shelled pistachio kernels, and one narrow slash of hard sunlight. Add no other food or packaging.
+Composition/framing: Use a portrait 4:5 top-down crop. Place the tub slightly below center as the dominant object and keep its complete circular rim visible. Let the saffron napkin enter diagonally from the upper left, rest the spoon to the right without touching the tub, and use the six pistachios as a restrained visual trail. Preserve clean tile space and do not crop the product.
+Lighting/mood: Use bright Mediterranean noon light, crisp geometric shadows, glossy tile reflections, cold creamy gelato highlights, joyful editorial color blocking, and premium delivery-app campaign polish.
+Materials/textures: Render dense creamy gelato, matte paper, softly wrinkled linen, cool brushed steel, roasted nut texture, handmade glazed ceramic, and subtle condensation with believable food-photography detail.
+Product invariants: Preserve one deep-plum text-free tub, one cream rim, three green scoops, one spoon, one napkin, and six kernels.
+Constraints: Food must look edible and physically plausible; keep the tub round, upright, and commercially readable; use only fictional unbranded packaging.
+Avoid: No lid, cone, wafer, hand, person, second tub, extra spoon, mint leaf, flowers, fruit, dripping spill, melted puddle, fake garnish, duplicated nut, warped circle, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
 ```
 
 #### 生成预览图
 
 ##### 图片 1
 
-![Instant camera with blank photo cards in a bright scrapbook flat lay](assets/prompts/electronics-ivory-coral-instant-camera/preview-5.png)
+![Three scoops of pistachio gelato on sunlit celadon tiles](assets/prompts/food-pistachio-gelato/preview-1.png)
 
 #### 详细信息
 
 - **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
 - **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-27
+- **发布日期:** 2026-07-29
 - **语言:** en
-- **适用平台:** Pinterest
+- **适用平台:** DoorDash
 - **许可证:** CC-BY-4.0
 
 <details>
@@ -447,26 +297,174 @@ Avoid: No handwriting, printed photo, scrapbook text, sticker, tape, pen, hand, 
 
 | 生成模式 | 商品行业 | 使用场景 | 宽高比 |
 |---|---|---|---|
-| `text-to-image` | 消费电子 | 生活方式场景 | 4:5 |
+| `text-to-image` | 食品与饮料 | 社交电商广告 | 4:5 |
 
-- **视觉风格:** 明亮活泼, 编辑大片, 社交原生
+- **视觉风格:** 美食编辑, 明亮活泼, 社交原生
 - **背景类型:** 天然材质
 - **素材用途:** 社交创意
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
+- **输入要求:** No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item.
 - **商品保真项:**
-  - Preserve the matte warm-ivory rectangular body with softly rounded corners, coral-red pebbled front panel, and one centered circular black lens with a brushed-silver ring.
-  - Preserve one small dark rectangular viewfinder at the upper right, one coral shutter button on the top left, one thin lower print slot, and one cream woven wrist strap attached only on the right side.
-- **负面约束:** No brand, text, logo, fake display, extra camera, extra lens, extra shutter button, changed viewfinder position, changed body color, missing strap, duplicate strap, floating print, warped hands, child, unsafe street position, fake UI, or impossible reflection. No readable text, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
+  - Preserve one open round deep-plum paper tub with a thin cream rim and no label or text.
+  - Keep exactly three pistachio-green gelato scoops with natural scoop ridges, fine nut flecks, and slight realistic edge melting.
+  - Keep the stated prop counts: one spoon, one saffron napkin, and six shelled pistachio kernels.
+- **负面约束:** No lid, cone, wafer, hand, person, second tub, extra spoon, mint, flowers, fruit, dripping spill, melted puddle, fake garnish, warped container, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
 
 **来源与版权**
 
 - Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
 - [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
 - **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0058](data/prompts/ec-0058-ivory-coral-instant-camera-platform-set.json)
+- **商品系列:** [ec-0061](data/prompts/ec-0061-pistachio-gelato-tile-editorial.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
+<a id="latest-ec-0060-wayfair-dusk-interior"></a>
+
+### No. 4: 家居与家具 — 焦糖色弧形落地灯暮色室内图: WAYFAIR DUSK INTERIOR
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
+
+#### 描述
+
+面向 Wayfair 的情绪化家居场景，以结构合理的焦糖色与烟熏铬弧形灯为核心，呈现蓝调时刻的高质感室内氛围。
+
+**生活方式场景 · Wayfair · 5:8**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: Wayfair premium lifestyle listing image, vertical 5:8.
+Primary request: Create one ultra-photorealistic high-end interior photograph featuring exactly one fictional unbranded arc floor lamp as the hero product.
+Product design: Use one low cylindrical pale-travertine base, one slender continuous smoked-chrome stem that rises and curves in a clean arc, and one shallow wide mushroom-dome shade in glossy burnt-caramel lacquer with a warm ivory inner reflector. Show no switch, cord, logo, or text.
+Scene/backdrop: Build a sophisticated dusk living room with matte aubergine plaster walls, one low cobalt-blue boucle lounge chair, one cream wool rug, one plain walnut side block, and a narrow blue-hour window view. Keep the set sparse and architectural.
+Composition/framing: Use a tall 5:8 composition and show the complete lamp from base to shade without cropping. Place the base in the lower-right third, sweep the arc upward across the frame, and hover the caramel shade above the cobalt chair. Make the lamp the largest and brightest design element while retaining clean negative wall space.
+Lighting/mood: Switch the lamp on and cast one physically believable warm pool of light across the chair and rug, balanced by cool blue-hour window ambience. Preserve rich shadow detail and a calm premium design-magazine mood.
+Materials/textures: Render porous pale travertine, smoked reflective chrome with controlled highlights, glossy caramel lacquer, tactile cobalt boucle, matte aubergine plaster, cream wool, and walnut grain with realistic photographic depth.
+Product invariants: Preserve exactly one base, one continuous arc stem, one dome shade, one ivory reflector, and clean structural connections.
+Constraints: Exactly one lamp, one chair, and one side block; keep the lamp stable, correctly scaled, and commercially readable; use only fictional unbranded design details.
+Avoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, severed joint, visible cord, fake flame, person, plant, book, wall art, clutter, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Caramel arc floor lamp illuminating a cobalt chair at dusk](assets/prompts/home-caramel-arc-floor-lamp/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** Wayfair
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 家居与家具 | 生活方式场景 | 5:8 |
+
+- **视觉风格:** 建筑感, 暗调氛围, 静谧生活
+- **背景类型:** 家居空间
+- **素材用途:** 品牌首图
+- **输入要求:** No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp.
+- **商品保真项:**
+  - Preserve one pale-travertine cylindrical base, one continuous smoked-chrome arc, and one glossy burnt-caramel dome shade.
+  - Keep the stem-to-shade and stem-to-base connections visible, continuous, and structurally plausible.
+  - Maintain one warm ivory inner reflector and a physically believable downward pool of light.
+- **负面约束:** No second lamp, floating shade, severed connection, bent stem, extra bulb, visible cord, person, plant, clutter, fake flame, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0060](data/prompts/ec-0060-caramel-arc-floor-lamp-dusk-interior.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
+<a id="latest-ec-0059-sephora-poolside-portrait"></a>
+
+### No. 5: 美妆与护肤 — 珊瑚色防晒棒泳池人物图: SEPHORA POOLSIDE PORTRAIT
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
+
+#### 描述
+
+面向 Sephora 的明亮美妆人物图，让虚构的珊瑚色盖防晒棒在成年模特面部旁保持清晰、真实且易于识别。
+
+**模特上身 · Sephora · 5:8**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: premium social-commerce portrait for Sephora, vertical 5:8.
+Primary request: Create one ultra-photorealistic high-end beauty campaign image featuring one fictional unbranded mineral sunscreen stick and one elegant adult woman.
+Product design: Exactly one compact sunscreen stick in a warm-ivory rounded rectangular tube with a matte coral cap, one thin brushed-silver collar, no label, no logo, and no text. Keep the cap securely closed.
+Scene/backdrop: Use a sunlit modern poolside terrace with pale travertine, a narrow band of saturated turquoise water, and one soft coral architectural plane; add no signage or loose props.
+Subject/pose: Frame one adult woman with healthy natural skin in a simple cobalt sleeveless swim top. Use a relaxed three-quarter portrait from head to waist. One complete anatomically correct hand holds the closed sunscreen stick upright beside, but not touching, her cheek with a natural five-finger grip; keep the wrist, elbow, shoulder, and arm-to-torso connection plausible and visible. Let the other arm rest naturally without duplication or impossible overlap.
+Composition/framing: Keep the face, product, holding hand, wrist, elbow, and both shoulders visible. Place the model across the left two-thirds and balance her with clean turquoise negative space on the right. Do not crop the product or holding hand.
+Lighting/mood: Bright late-morning sun with controlled beauty-flash fill, graphic but believable pool reflections, luminous skin, visible fine pores, restrained premium retouching, and an energetic coral-cobalt-turquoise palette.
+Materials/textures: Render matte ivory polymer, coral soft-touch coating, brushed silver, natural adult skin, wet hair, travertine pores, and realistic pool light with physically believable surfaces and photographic depth.
+Product invariants: Preserve the one warm-ivory tube, coral closed cap, thin silver collar, blank face, and compact proportions.
+Constraints: Exactly one adult and one product; keep anatomy, grip, product scale, and contact shadows plausible; use only fictional unbranded design details.
+Avoid: No application gesture, open cap, exposed balm, second product, floating object, child, distorted face, crossed eyes, extra arm, extra hand, detached limb, cropped wrist, fused or missing fingers, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Adult model holding a coral-capped sunscreen stick beside a turquoise pool](assets/prompts/beauty-coral-sunscreen-stick/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** Sephora
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 美妆与护肤 | 模特上身 | 5:8 |
+
+- **视觉风格:** 编辑大片, 社交原生, 明亮活泼
+- **背景类型:** 户外实景
+- **素材用途:** 社交创意
+- **输入要求:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU.
+- **商品保真项:**
+  - Preserve one warm-ivory rounded rectangular tube, one matte coral cap, and one thin brushed-silver collar.
+  - Keep the cap closed and the package completely blank, with no label, logo, lettering, or added component.
+  - Keep the holding hand anatomically correct and the product separate from the face and fingers.
+- **负面约束:** No second product, open cap, exposed balm, application gesture, extra arm, extra hand, fused finger, missing finger, detached limb, distorted face, child, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0059](data/prompts/ec-0059-coral-sunscreen-stick-poolside-portrait.json)
 
 </details>
 
@@ -482,9 +480,382 @@ Avoid: No handwriting, printed photo, scrapbook text, sticker, tape, pen, hand, 
 
 > ⭐ 由团队精选，重点保证电商视觉质量与提示词可复现性。
 
+<a id="featured-ec-0063-chewy-morning-lifestyle"></a>
+
+### No. 1: 宠物用品 — 沙色骨科宠物床晨光生活图: CHEWY MORNING LIFESTYLE
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Chewy](https://img.shields.io/badge/Platform-Chewy-6857ff)
+
+#### 描述
+
+面向 Chewy 的安静生活方式场景，展示沙色圈绒骨科宠物床、苔绿色绗缝垫和身体结构自然的成年惠比特犬。
+
+**生活方式场景 · Chewy · 5:8**
+
+#### 提示词
+
+```text
+Use case: photorealistic-natural.
+Asset type: Chewy premium pet-supplies lifestyle image, vertical 5:8.
+Primary request: Create one ultra-photorealistic calm lifestyle photograph featuring exactly one fictional unbranded orthopedic dog bed and one healthy adult whippet resting naturally on it.
+Product design: Use one low rectangular dog bed with softly rounded corners, a substantial sand-colored oatmeal-boucle outer bolster, one recessed moss-green quilted sleeping cushion, and one narrow rust-orange piping line around the upper edge. Show no label, zipper pull, logo, pattern, or text.
+Animal: Show exactly one adult whippet with a warm fawn coat, white chest, natural slim anatomy, two ears, two eyes, one muzzle, four anatomically plausible legs, four paws, and one tail. Place the dog in a relaxed sphinx-like pose with its chest on the cushion, front legs naturally together, hindquarters resting to one side, and head raised slightly toward an unseen window. Add no clothing, collar, toy, or blanket.
+Scene/backdrop: Use a quiet contemporary living room with limewashed warm-clay walls, a cobalt-blue floor, and one pale-oak console with two plain neutral ceramic forms in soft background blur. Keep the foreground free of extra furniture and pet objects.
+Composition/framing: Use a portrait 5:8 low eye-level view. Show the complete bed from all four corners with the dog fully supported inside it. Let the bed fill the lower two-thirds and place the dog's head near the upper-left third. Preserve clean wall space and clearly show bolster thickness, cushion quilting, and rust piping.
+Lighting/mood: Use gentle early-morning side light, long soft shadows, warm natural fur, a calm premium home-editorial mood, truthful texture, and subtle film grain.
+Materials/textures: Render oatmeal boucle loops, quilted matte cotton, fine rust piping, natural short dog fur, pale oak grain, limewashed plaster, and physically believable cushion compression.
+Product invariants: Preserve one four-corner bed, one moss cushion, one rust piping line, and one anatomically correct adult whippet.
+Constraints: Dog joints, paws, neck, tail, and body weight must be natural; no body part may fuse with the cushion; keep bed geometry continuous and commercially readable.
+Avoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, food bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Adult whippet resting on a sand boucle orthopedic dog bed](assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** Chewy
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 宠物用品 | 生活方式场景 | 5:8 |
+
+- **视觉风格:** 静谧生活, 自然有机, 编辑大片
+- **背景类型:** 家居空间
+- **素材用途:** 社交创意
+- **输入要求:** No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing.
+- **商品保真项:**
+  - Preserve one low rectangular bed with four rounded sand-boucle bolsters, one recessed moss-green quilted cushion, and one narrow rust-orange piping line.
+  - Keep the bed continuous, correctly proportioned, and visibly compressed beneath the dog's weight.
+  - Keep exactly one healthy adult whippet with natural head, neck, torso, ears, legs, paws, and tail anatomy.
+- **负面约束:** No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0063](data/prompts/ec-0063-sand-orthopedic-dog-bed-lifestyle.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0062-amazon-dashboard-feature"></a>
+
+### No. 2: 汽车配件 — 石墨色磁吸手机支架仪表台功能图: AMAZON DASHBOARD FEATURE
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Amazon](https://img.shields.io/badge/Platform-Amazon-6857ff)
+
+#### 描述
+
+面向 Amazon 的技术型副图，在静止车辆的晨光座舱中清楚展示磁吸面、球形关节、支臂、底座和手机的完整连接。
+
+**功能卖点图 · Amazon · 4:5**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: Amazon automotive-accessory feature image, portrait 4:5.
+Primary request: Create one ultra-photorealistic premium product photograph showing exactly one fictional unbranded magnetic smartphone dashboard mount in a real car interior.
+Product design: Use one compact mount with a circular matte-graphite magnetic face, one thin burnt-orange silicone grip ring, one short satin-aluminum ball-joint arm, and one low black adhesive dashboard base. Connect the circular face visibly and plausibly to the arm and base. Show no logo, letters, indicators, ports, or text.
+Supporting object: Attach exactly one fictional unbranded smartphone flat and centered on the magnetic face. Give it a plain black inactive screen and slim graphite frame, with no camera-brand detail, interface, notification, or readable text.
+Scene/backdrop: Place the mount in a clean contemporary car cockpit parked safely at dawn, with a charcoal fine-grain dashboard, one restrained strip of saddle-tan leather, blurred blue-gray windshield light, and no driver or passenger.
+Composition/framing: Use a portrait 4:5 close three-quarter product view from the passenger side. Show the complete phone, mount face, ball joint, arm, adhesive base, and every physical connection. Place the phone in the upper middle and keep the base fully visible on the dashboard. Use shallow depth of field while keeping the mount mechanism sharp.
+Lighting/mood: Balance cool dawn ambience with one precise warm rim light tracing the orange ring and aluminum joint. Maintain premium technical contrast, realistic glass reflections, and disciplined automotive retouching.
+Materials/textures: Render matte graphite polymer, soft orange silicone, satin aluminum, inactive black glass, dashboard grain, saddle leather, and physically plausible contact shadows.
+Product invariants: Preserve one phone, one circular face, one orange ring, one arm, one joint, and one base with correct scale and secure contact.
+Constraints: Keep phone edges straight, the vehicle stationary, and all geometry commercially believable; use only fictional unbranded design details.
+Avoid: No hand, person, road motion, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicated component, brand, logo, readable text, trademark, watermark, arrows, infographic labels, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Graphite magnetic phone mount installed on a dawn-lit dashboard](assets/prompts/automotive-graphite-phone-mount/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** Amazon
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 汽车配件 | 功能卖点图 | 4:5 |
+
+- **视觉风格:** 技术表达, 高端奢华, 暗调氛围
+- **背景类型:** 生活方式实景
+- **素材用途:** 商品副图
+- **输入要求:** No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount.
+- **商品保真项:**
+  - Preserve one circular matte-graphite magnetic face with one thin burnt-orange silicone ring.
+  - Preserve one short satin-aluminum ball-joint arm and one low black adhesive dashboard base.
+  - Keep the phone centered on the face and show the face-to-arm, joint, and base connections clearly and plausibly.
+- **负面约束:** No hand, person, moving vehicle, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicate component, brand, logo, readable text, trademark, watermark, arrows, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0062](data/prompts/ec-0062-graphite-magnetic-phone-mount-feature.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0061-doordash-summer-overhead"></a>
+
+### No. 3: 食品与饮料 — 开心果冰淇淋瓷砖俯拍图: DOORDASH SUMMER OVERHEAD
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-DoorDash](https://img.shields.io/badge/Platform-DoorDash-6857ff)
+
+#### 描述
+
+面向 DoorDash 的阳光俯拍创意，让一盒无文字开心果冰淇淋呈现诱人、鲜明且可直接用于社交电商的效果。
+
+**社交电商广告 · DoorDash · 4:5**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: DoorDash social-commerce food creative, portrait 4:5.
+Primary request: Create one ultra-photorealistic appetite-led overhead photograph featuring exactly one fictional unbranded tub of pistachio gelato.
+Product design: Use one open round paper gelato tub with a deep-plum exterior, a thin cream rim, and no label, logo, lettering, barcode, or sticker. Fill it with exactly three generous pistachio-green gelato scoops with natural spatula ridges, fine nut flecks, and slight realistic melting at the edges.
+Scene/backdrop: Arrange the tub on handmade glossy celadon-green square tiles with irregular grout lines. Add one folded saffron-yellow linen napkin, one small brushed-steel gelato spoon, exactly six scattered shelled pistachio kernels, and one narrow slash of hard sunlight. Add no other food or packaging.
+Composition/framing: Use a portrait 4:5 top-down crop. Place the tub slightly below center as the dominant object and keep its complete circular rim visible. Let the saffron napkin enter diagonally from the upper left, rest the spoon to the right without touching the tub, and use the six pistachios as a restrained visual trail. Preserve clean tile space and do not crop the product.
+Lighting/mood: Use bright Mediterranean noon light, crisp geometric shadows, glossy tile reflections, cold creamy gelato highlights, joyful editorial color blocking, and premium delivery-app campaign polish.
+Materials/textures: Render dense creamy gelato, matte paper, softly wrinkled linen, cool brushed steel, roasted nut texture, handmade glazed ceramic, and subtle condensation with believable food-photography detail.
+Product invariants: Preserve one deep-plum text-free tub, one cream rim, three green scoops, one spoon, one napkin, and six kernels.
+Constraints: Food must look edible and physically plausible; keep the tub round, upright, and commercially readable; use only fictional unbranded packaging.
+Avoid: No lid, cone, wafer, hand, person, second tub, extra spoon, mint leaf, flowers, fruit, dripping spill, melted puddle, fake garnish, duplicated nut, warped circle, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Three scoops of pistachio gelato on sunlit celadon tiles](assets/prompts/food-pistachio-gelato/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** DoorDash
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 食品与饮料 | 社交电商广告 | 4:5 |
+
+- **视觉风格:** 美食编辑, 明亮活泼, 社交原生
+- **背景类型:** 天然材质
+- **素材用途:** 社交创意
+- **输入要求:** No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item.
+- **商品保真项:**
+  - Preserve one open round deep-plum paper tub with a thin cream rim and no label or text.
+  - Keep exactly three pistachio-green gelato scoops with natural scoop ridges, fine nut flecks, and slight realistic edge melting.
+  - Keep the stated prop counts: one spoon, one saffron napkin, and six shelled pistachio kernels.
+- **负面约束:** No lid, cone, wafer, hand, person, second tub, extra spoon, mint, flowers, fruit, dripping spill, melted puddle, fake garnish, warped container, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0061](data/prompts/ec-0061-pistachio-gelato-tile-editorial.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0060-wayfair-dusk-interior"></a>
+
+### No. 4: 家居与家具 — 焦糖色弧形落地灯暮色室内图: WAYFAIR DUSK INTERIOR
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Wayfair](https://img.shields.io/badge/Platform-Wayfair-6857ff)
+
+#### 描述
+
+面向 Wayfair 的情绪化家居场景，以结构合理的焦糖色与烟熏铬弧形灯为核心，呈现蓝调时刻的高质感室内氛围。
+
+**生活方式场景 · Wayfair · 5:8**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: Wayfair premium lifestyle listing image, vertical 5:8.
+Primary request: Create one ultra-photorealistic high-end interior photograph featuring exactly one fictional unbranded arc floor lamp as the hero product.
+Product design: Use one low cylindrical pale-travertine base, one slender continuous smoked-chrome stem that rises and curves in a clean arc, and one shallow wide mushroom-dome shade in glossy burnt-caramel lacquer with a warm ivory inner reflector. Show no switch, cord, logo, or text.
+Scene/backdrop: Build a sophisticated dusk living room with matte aubergine plaster walls, one low cobalt-blue boucle lounge chair, one cream wool rug, one plain walnut side block, and a narrow blue-hour window view. Keep the set sparse and architectural.
+Composition/framing: Use a tall 5:8 composition and show the complete lamp from base to shade without cropping. Place the base in the lower-right third, sweep the arc upward across the frame, and hover the caramel shade above the cobalt chair. Make the lamp the largest and brightest design element while retaining clean negative wall space.
+Lighting/mood: Switch the lamp on and cast one physically believable warm pool of light across the chair and rug, balanced by cool blue-hour window ambience. Preserve rich shadow detail and a calm premium design-magazine mood.
+Materials/textures: Render porous pale travertine, smoked reflective chrome with controlled highlights, glossy caramel lacquer, tactile cobalt boucle, matte aubergine plaster, cream wool, and walnut grain with realistic photographic depth.
+Product invariants: Preserve exactly one base, one continuous arc stem, one dome shade, one ivory reflector, and clean structural connections.
+Constraints: Exactly one lamp, one chair, and one side block; keep the lamp stable, correctly scaled, and commercially readable; use only fictional unbranded design details.
+Avoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, severed joint, visible cord, fake flame, person, plant, book, wall art, clutter, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Caramel arc floor lamp illuminating a cobalt chair at dusk](assets/prompts/home-caramel-arc-floor-lamp/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** Wayfair
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 家居与家具 | 生活方式场景 | 5:8 |
+
+- **视觉风格:** 建筑感, 暗调氛围, 静谧生活
+- **背景类型:** 家居空间
+- **素材用途:** 品牌首图
+- **输入要求:** No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp.
+- **商品保真项:**
+  - Preserve one pale-travertine cylindrical base, one continuous smoked-chrome arc, and one glossy burnt-caramel dome shade.
+  - Keep the stem-to-shade and stem-to-base connections visible, continuous, and structurally plausible.
+  - Maintain one warm ivory inner reflector and a physically believable downward pool of light.
+- **负面约束:** No second lamp, floating shade, severed connection, bent stem, extra bulb, visible cord, person, plant, clutter, fake flame, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0060](data/prompts/ec-0060-caramel-arc-floor-lamp-dusk-interior.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
+<a id="featured-ec-0059-sephora-poolside-portrait"></a>
+
+### No. 5: 美妆与护肤 — 珊瑚色防晒棒泳池人物图: SEPHORA POOLSIDE PORTRAIT
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Sephora](https://img.shields.io/badge/Platform-Sephora-6857ff)
+
+#### 描述
+
+面向 Sephora 的明亮美妆人物图，让虚构的珊瑚色盖防晒棒在成年模特面部旁保持清晰、真实且易于识别。
+
+**模特上身 · Sephora · 5:8**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: premium social-commerce portrait for Sephora, vertical 5:8.
+Primary request: Create one ultra-photorealistic high-end beauty campaign image featuring one fictional unbranded mineral sunscreen stick and one elegant adult woman.
+Product design: Exactly one compact sunscreen stick in a warm-ivory rounded rectangular tube with a matte coral cap, one thin brushed-silver collar, no label, no logo, and no text. Keep the cap securely closed.
+Scene/backdrop: Use a sunlit modern poolside terrace with pale travertine, a narrow band of saturated turquoise water, and one soft coral architectural plane; add no signage or loose props.
+Subject/pose: Frame one adult woman with healthy natural skin in a simple cobalt sleeveless swim top. Use a relaxed three-quarter portrait from head to waist. One complete anatomically correct hand holds the closed sunscreen stick upright beside, but not touching, her cheek with a natural five-finger grip; keep the wrist, elbow, shoulder, and arm-to-torso connection plausible and visible. Let the other arm rest naturally without duplication or impossible overlap.
+Composition/framing: Keep the face, product, holding hand, wrist, elbow, and both shoulders visible. Place the model across the left two-thirds and balance her with clean turquoise negative space on the right. Do not crop the product or holding hand.
+Lighting/mood: Bright late-morning sun with controlled beauty-flash fill, graphic but believable pool reflections, luminous skin, visible fine pores, restrained premium retouching, and an energetic coral-cobalt-turquoise palette.
+Materials/textures: Render matte ivory polymer, coral soft-touch coating, brushed silver, natural adult skin, wet hair, travertine pores, and realistic pool light with physically believable surfaces and photographic depth.
+Product invariants: Preserve the one warm-ivory tube, coral closed cap, thin silver collar, blank face, and compact proportions.
+Constraints: Exactly one adult and one product; keep anatomy, grip, product scale, and contact shadows plausible; use only fictional unbranded design details.
+Avoid: No application gesture, open cap, exposed balm, second product, floating object, child, distorted face, crossed eyes, extra arm, extra hand, detached limb, cropped wrist, fused or missing fingers, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Adult model holding a coral-capped sunscreen stick beside a turquoise pool](assets/prompts/beauty-coral-sunscreen-stick/preview-1.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-29
+- **语言:** en
+- **适用平台:** Sephora
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 美妆与护肤 | 模特上身 | 5:8 |
+
+- **视觉风格:** 编辑大片, 社交原生, 明亮活泼
+- **背景类型:** 户外实景
+- **素材用途:** 社交创意
+- **输入要求:** No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU.
+- **商品保真项:**
+  - Preserve one warm-ivory rounded rectangular tube, one matte coral cap, and one thin brushed-silver collar.
+  - Keep the cap closed and the package completely blank, with no label, logo, lettering, or added component.
+  - Keep the holding hand anatomically correct and the product separate from the face and fingers.
+- **负面约束:** No second product, open cap, exposed balm, application gesture, extra arm, extra hand, fused finger, missing finger, detached limb, distorted face, child, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0059](data/prompts/ec-0059-coral-sunscreen-stick-poolside-portrait.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
 <a id="featured-ec-0054-shopify-architectural-sunset"></a>
 
-### No. 1: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: SHOPIFY ARCHITECTURAL SUNSET
+### No. 6: 家居与家具 — 琥珀钴蓝雕塑玻璃花器多平台套图: SHOPIFY ARCHITECTURAL SUNSET
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -557,383 +928,6 @@ Avoid: No flowers, person, second vase, wall art, text, clutter, or sun flare ob
 
 ---
 
-<a id="featured-ec-0051-pinterest-sunlit-table"></a>
-
-### No. 2: 食品与饮料 — 森林绿陶瓷橄榄油瓶多平台套图: PINTEREST SUNLIT TABLE
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
-
-#### 描述
-
-让同一只森林绿陶瓷橄榄油瓶在食品零售、橄榄园 DTC、阳光 Pinterest 餐桌、成年厨师动作和收获工艺故事中保持一致。
-
-**生活方式场景 · Pinterest · 5:8**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: social creative for pinterest.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one premium olive-oil bottle with one stopper.
-Product design: one fictional unbranded 500 ml tall ceramic olive-oil bottle in deep forest-green satin glaze, with broad rounded shoulders, a narrow neck, one natural cork stopper capped by a small cobalt ceramic disc, a single thin ivory vertical brushstroke on the front, and no words.
-Scene/backdrop: Place the sealed bottle on a long sunlit linen table beside one shallow cream plate holding torn bread, a small saucer of golden oil, and six green olives.
-Composition/framing: Use a tall editorial dining composition with the bottle as hero, quiet negative space, honest crumbs, and diagonal afternoon shadows.
-Lighting/mood: Hard Mediterranean window sun, warm linen bounce, translucent oil glow, and natural food texture.
-Materials/textures: Render satin reactive ceramic glaze, natural cork, cobalt ceramic, olive oil, old stone, linen, and believable food surfaces with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same tall forest bottle, rounded shoulders, narrow neck, cork stopper, cobalt top disc, and single ivory brushstroke.
-Constraints: Keep the bottle sealed except in a safe pouring scene and never add claims or readable packaging. Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No people, second bottle, wine, readable menu, excessive food, flowers, oil spill, or bottle cropped. No brand, letters, extra bottle, glass body, metal pourer unless scene specifies open cork removal, missing brushstroke, blue glaze change, floating olives, excessive oil spill, child, unsafe flame, or deformed neck. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Forest olive oil bottle on a sunlit Mediterranean table](assets/prompts/food-forest-ceramic-olive-oil/preview-3.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-23
-- **语言:** en
-- **适用平台:** Pinterest
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 食品与饮料 | 生活方式场景 | 5:8 |
-
-- **视觉风格:** 美食编辑, 自然有机, 手作质感
-- **背景类型:** 天然材质
-- **素材用途:** 社交创意
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the 500 ml tall forest-green satin ceramic bottle, rounded shoulders, narrow neck, and single ivory brushstroke.
-  - Preserve the natural cork stopper capped with one small cobalt ceramic disc.
-- **负面约束:** No brand, letters, extra bottle, glass body, metal pourer unless scene specifies open cork removal, missing brushstroke, blue glaze change, floating olives, excessive oil spill, child, unsafe flame, or deformed neck. No readable text, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0051](data/prompts/ec-0051-forest-ceramic-olive-oil-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0048-instagram-gravel-sprint"></a>
-
-### No. 3: 骑行 — 钴蓝碳纤维砾石公路车多平台套图: INSTAGRAM GRAVEL SPRINT
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
-
-#### 描述
-
-让同一辆钴蓝碳纤维砾石公路车在白底零售、技术棚拍、成年骑手竞速、薄雾 DTC 景观和沙漠雕塑画面中保持一致。
-
-**模特上身 · Instagram Shop · 5:8**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: social creative for instagram shop.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one premium carbon gravel bicycle.
-Product design: one fictional unbranded carbon gravel bicycle with a satin deep-cobalt aero frame, a straight charcoal carbon fork, flared drop handlebars wrapped in burnt-orange tape, tan-wall 45 mm gravel tires, matte-black deep-section wheels, a compact black drivetrain, and one small orange bottle cage with no bottle.
-Scene/backdrop: An athletic adult rider wearing a plain cream helmet and charcoal kit sprints the bicycle along a pale gravel road through ochre hills.
-Composition/framing: Use a low panning side-front action frame with the complete bicycle, both wheels, rider's safe posture, hands on drops, and orange bar tape clearly visible.
-Lighting/mood: Hard sunrise side light, direct-flash lift, controlled gravel spray, natural adult anatomy, and energetic editorial motion.
-Materials/textures: Render satin carbon fiber, matte wheel rims, textured handlebar tape, tan rubber sidewalls, black metal drivetrain, and fine road dust with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same cobalt frame geometry, charcoal fork, orange flared-bar tape, tan-wall gravel tires, black deep wheels and drivetrain, and orange empty cage.
-Constraints: Keep bicycle mechanics plausible with two wheels, one saddle, aligned drivetrain, and safe adult riding poses. Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No child, missing helmet, extra cyclist, distorted limbs, warped wheel, logo kit, traffic, dangerous cliff, or product obscured by dust. No brand, text, motor, suspension fork, flat bars, extra bicycle, missing pedal, warped wheel, duplicate chain, bottle in cage, road-bike skinny tire, child rider, unsafe helmetless action, or impossible spoke geometry. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Adult cyclist sprinting on a cobalt gravel bicycle](assets/prompts/cycling-cobalt-carbon-gravel-bike/preview-3.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-23
-- **语言:** en
-- **适用平台:** Instagram Shop
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 骑行 | 模特上身 | 5:8 |
-
-- **视觉风格:** 技术表达, 户外机能, 编辑大片
-- **背景类型:** 户外实景
-- **素材用途:** 社交创意
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the satin deep-cobalt carbon frame, straight charcoal fork, flared bars, and burnt-orange tape.
-  - Preserve tan-wall 45 mm tires, matte-black deep wheels and drivetrain, and the small empty orange bottle cage.
-- **负面约束:** No brand, text, motor, suspension fork, flat bars, extra bicycle, missing pedal, warped wheel, duplicate chain, bottle in cage, road-bike skinny tire, child rider, unsafe helmetless action, or impossible spoke geometry. No readable text, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0048](data/prompts/ec-0048-cobalt-carbon-gravel-bike-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0043-xiaohongshu-evening-style"></a>
-
-### No. 4: 美妆与护肤 — 石榴红高速吹风机多平台套图: XIAOHONGSHU EVENING STYLE
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-小红书](https://img.shields.io/badge/Platform-%E5%B0%8F%E7%BA%A2%E4%B9%A6-6857ff)
-
-#### 描述
-
-让同一台石榴红高速吹风机在白底零售、镀铬美妆发布、成年模特梳妆造型、沙龙创作者动态和彩色静物中保持一致。
-
-**模特上身 · 小红书 · 5:8**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: social creative for xiaohongshu.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one premium hair dryer with its single concentrator nozzle.
-Product design: one fictional unbranded compact high-velocity hair dryer in deep satin garnet-red aluminum, with a short graphite-gray cylindrical barrel, a hollow circular rear intake, a slim straight handle, one small ivory oval control inset, a charcoal braided cord, and one detachable matching garnet concentrator nozzle.
-Scene/backdrop: An adult East Asian woman in a plain ivory tank uses the dryer with concentrator to smooth one side of her shoulder-length dark hair at a warm evening vanity; the counter is dry and uncluttered.
-Composition/framing: Frame a waist-up mirror-adjacent portrait without photographing through the mirror; show her natural hand grip, face, complete dryer, connected cord, and controlled hair movement.
-Lighting/mood: Warm practical lamp mixed with soft direct flash, natural adult skin and hair texture, garnet color separation, and candid creator polish.
-Materials/textures: Render satin anodized aluminum, graphite polymer, fine intake mesh, braided textile cord, and controlled beauty-device reflections with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same garnet short barrel, hollow rear ring, straight slim handle, ivory control inset, charcoal cord, and single concentrator nozzle.
-Constraints: Show only safe adult styling; keep the airflow device physically plausible and the cord connected. Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No child, wet counter, sink, bath, distorted fingers, extra dryer in reflection, hair covering intake, branded cosmetics, or extreme wind. No brand word, extra attachment, diffuser, cordless body, pistol grip, black color change, oversized nozzle, visible heating coil, flying hair covering product, child model, damaged cord, or unsafe proximity to water. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Adult woman styling her hair with a garnet hair dryer](assets/prompts/beauty-garnet-hair-dryer/preview-3.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-23
-- **语言:** en
-- **适用平台:** 小红书
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 美妆与护肤 | 模特上身 | 5:8 |
-
-- **视觉风格:** 高端奢华, 技术表达, 社交原生
-- **背景类型:** 生活方式实景
-- **素材用途:** 社交创意
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the deep satin garnet aluminum body, short graphite barrel, hollow circular rear intake, and slim straight handle.
-  - Preserve the ivory oval control inset, connected charcoal braided cord, and one matching concentrator nozzle.
-- **负面约束:** No brand word, extra attachment, diffuser, cordless body, pistol grip, black color change, oversized nozzle, visible heating coil, flying hair covering product, child model, damaged cord, or unsafe proximity to water. No readable text, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0043](data/prompts/ec-0043-garnet-hair-dryer-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0042-farfetch-courtyard-model"></a>
-
-### No. 5: 服装 — 陶土色亚麻西装多平台套图: FARFETCH COURTYARD MODEL
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
-
-#### 描述
-
-让同一件陶土色宽松亚麻西装在时装目录、庭院成年模特编辑、面料细节、暗调奢华和高收藏配色造型中保持一致。
-
-**模特上身 · Farfetch · 5:8**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: social creative for farfetch.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one relaxed linen blazer.
-Product design: one fictional unbranded women's single-breasted blazer in warm clay-red washed linen, with a relaxed hip-length cut, one natural horn two-hole button, soft notched lapels, two low patch pockets, a center back vent, tonal half lining, and sleeves designed to be casually rolled once.
-Scene/backdrop: An adult woman wears the blazer open over a plain black bandeau and high-waisted ivory trousers while standing in a sunlit travertine courtyard.
-Composition/framing: Use a full three-quarter fashion portrait with relaxed weight shift, one hand in a patch pocket, the other natural at her side, and the complete blazer silhouette visible.
-Lighting/mood: Hard late-afternoon sun, architectural shadow bands, direct-flash lift, real adult skin texture, and refined Mediterranean color.
-Materials/textures: Render visible washed-linen slub, soft tailoring, natural horn, matte tonal lining, and believable garment drape with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same clay-red color, relaxed hip length, single horn button, soft notched lapels, two patch pockets, center vent, and linen slub.
-Constraints: Keep the blazer single-breasted with one visible button and no branding; use adult models only. Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No child, extra blazer, bag, jewelry distraction, branded clothing, distorted fingers, hidden button, cropped hem, or exaggerated pose. No double-breasted closure, shoulder pads, gold buttons, chest logo, extra garment, cropped jacket, wool texture, missing pocket, pinstripe, hanger distortion, child model, or malformed hands. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Adult model wearing a clay linen blazer in a travertine courtyard](assets/prompts/fashion-clay-linen-blazer/preview-2.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-23
-- **语言:** en
-- **适用平台:** Farfetch
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 服装 | 模特上身 | 5:8 |
-
-- **视觉风格:** 编辑大片, 高端奢华, 自然有机
-- **背景类型:** 生活方式实景
-- **素材用途:** 社交创意
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the warm clay-red washed linen, relaxed hip-length cut, and soft notched lapels.
-  - Preserve one natural horn button, two low patch pockets, center back vent, tonal half lining, and rolled-once sleeves.
-- **负面约束:** No double-breasted closure, shoulder pads, gold buttons, chest logo, extra garment, cropped jacket, wool texture, missing pocket, pinstripe, hanger distortion, child model, or malformed hands. No readable text, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0042](data/prompts/ec-0042-clay-linen-blazer-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
-<a id="featured-ec-0039-instagram-wind-portrait"></a>
-
-### No. 6: 服装 — 宝石蓝真丝方巾多平台套图: INSTAGRAM WIND PORTRAIT
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
-
-#### 描述
-
-让同一条宝石蓝植物纹真丝方巾在精品目录、成年模特风动时装、漆面发布、工坊微距和画廊静物中保持一致。
-
-**模特上身 · Instagram Shop · 5:8**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: social creative for instagram shop.
-Primary request: Create one ultra-photorealistic portrait 5:8 e-commerce image featuring exactly one premium silk scarf.
-Product design: one fictional unbranded 90 cm square silk-twill scarf with a deep sapphire field, a hand-drawn ivory ginkgo-leaf border, four burnt-orange corner medallions, a narrow ivory outer keyline, and hand-rolled edges.
-Scene/backdrop: An elegant adult woman in a plain ivory sleeveless column dress stands against a muted moss-green plaster wall while a controlled breeze carries the scarf outward to camera right.
-Pose/anatomy: Use a relaxed three-quarter stance with the torso turned about 30 degrees toward camera and the face looking naturally toward camera. Keep both shoulders and both upper-arm-to-shoulder joints fully visible. Her right upper arm stays close to her side, her right elbow bends forward naturally about 90 degrees, and her right hand grips exactly one upper scarf corner in front of her right shoulder. Her left arm rests naturally along her torso with the complete left hand visible beside her hip. Show exactly two anatomically correct arms and two hands with believable wrists, elbows, fingers, and joint directions.
-Scarf placement: From the visibly gripped corner, let the scarf form one elegant wind curve entirely beside and in front of the body. Never let fabric hide a shoulder, elbow, wrist, or arm-to-torso connection, and never make a limb appear to emerge from behind the scarf.
-Composition/framing: Use a vertical three-quarter fashion portrait with the complete head, both shoulders, both elbows, both wrists, both hands, torso, and most of the scarf visible. Place the model in the left two-fifths and let the scarf flow into the right three-fifths; keep at least two orange medallions and enough border clearly readable.
-Lighting/mood: Warm directional window light with a crisp flash lift, natural adult skin, subtle film grain, and tactile moving silk.
-Materials/textures: Render lustrous silk twill, crisp hand-rolled hems, saturated ink, fluid drape, and realistic fold highlights with physically believable surfaces, disciplined commercial retouching, fine natural microtexture, and premium photographic depth.
-Product invariants: Preserve the same sapphire field, ivory ginkgo border, four burnt-orange corner medallions, square proportions, and narrow ivory keyline.
-Constraints: Keep the print geometry coherent across folds and never invent lettering or a monogram. Keep the product fully recognizable and commercially usable; use only fictional, unbranded design details.
-Avoid: No child, extra person, extra arm, extra hand, missing hand, hidden limb connection, impossible shoulder rotation, dislocated elbow, distorted or duplicated fingers, fused hand and cloth, fabric passing through the body, wind-obscured face, branded dress, hat, jewelry distraction, or flying detached fabric. No brand mark, letters, extra scarf, changed print, floral roses, fringe, polyester shine, torn hem, missing corner medallion, duplicated fabric, or impossible fold continuity. No readable text, brand name, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Adult model holding a sapphire silk scarf in motion](assets/prompts/fashion-sapphire-silk-scarf/preview-2.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-23
-- **语言:** en
-- **适用平台:** Instagram Shop
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 服装 | 模特上身 | 5:8 |
-
-- **视觉风格:** 高端奢华, 编辑大片, 社交原生
-- **背景类型:** 生活方式实景
-- **素材用途:** 社交创意
-- **输入要求:** No reference image is required for this fictional unbranded product; use product-edit mode with owned source photography when adapting a real SKU.
-- **商品保真项:**
-  - Preserve the sapphire silk square with ivory ginkgo border and four burnt-orange corner medallions.
-  - Preserve the narrow ivory keyline, hand-rolled edges, fluid silk-twill sheen, and 90 cm square proportions.
-- **负面约束:** No brand mark, letters, extra scarf, changed print, floral roses, fringe, polyester shine, torn hem, missing corner medallion, duplicated fabric, or impossible fold continuity. No readable text, logo, trademark, watermark, duplicate product, broken geometry, cheap CGI, collage, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated previews created for this repository after visual-pattern and open-source workflow research; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- [visual-research](https://github.com/buluslan/gpt-image2-ecommerce)
-- [visual-research](https://github.com/motiful/product-shots)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0039](data/prompts/ec-0039-sapphire-silk-scarf-platform-set.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
 <a id="all-prompts"></a>
 
 ## 全部提示词
@@ -942,6 +936,11 @@ Avoid: No child, extra person, extra arm, extra hand, missing hand, hidden limb 
 
 | 预览图 | 商品系列 | 商品行业 | 提示词数量 |
 |---|---|---|---:|
+| [![Adult whippet resting on a sand boucle orthopedic dog bed](assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png)](catalog/ec-0063-sand-orthopedic-dog-bed-lifestyle.md) | [**沙色骨科宠物床晨光生活图**](catalog/ec-0063-sand-orthopedic-dog-bed-lifestyle.md)<br>2026-07-29 | 宠物用品 | **1** |
+| [![Graphite magnetic phone mount installed on a dawn-lit dashboard](assets/prompts/automotive-graphite-phone-mount/preview-1.png)](catalog/ec-0062-graphite-magnetic-phone-mount-feature.md) | [**石墨色磁吸手机支架仪表台功能图**](catalog/ec-0062-graphite-magnetic-phone-mount-feature.md)<br>2026-07-29 | 汽车配件 | **1** |
+| [![Three scoops of pistachio gelato on sunlit celadon tiles](assets/prompts/food-pistachio-gelato/preview-1.png)](catalog/ec-0061-pistachio-gelato-tile-editorial.md) | [**开心果冰淇淋瓷砖俯拍图**](catalog/ec-0061-pistachio-gelato-tile-editorial.md)<br>2026-07-29 | 食品与饮料 | **1** |
+| [![Caramel arc floor lamp illuminating a cobalt chair at dusk](assets/prompts/home-caramel-arc-floor-lamp/preview-1.png)](catalog/ec-0060-caramel-arc-floor-lamp-dusk-interior.md) | [**焦糖色弧形落地灯暮色室内图**](catalog/ec-0060-caramel-arc-floor-lamp-dusk-interior.md)<br>2026-07-29 | 家居与家具 | **1** |
+| [![Adult model holding a coral-capped sunscreen stick beside a turquoise pool](assets/prompts/beauty-coral-sunscreen-stick/preview-1.png)](catalog/ec-0059-coral-sunscreen-stick-poolside-portrait.md) | [**珊瑚色防晒棒泳池人物图**](catalog/ec-0059-coral-sunscreen-stick-poolside-portrait.md)<br>2026-07-29 | 美妆与护肤 | **1** |
 | [![Ivory and coral instant camera on pure white](assets/prompts/electronics-ivory-coral-instant-camera/preview-1.png)](catalog/ec-0058-ivory-coral-instant-camera-platform-set.md) | [**象牙白与珊瑚红即时相机多平台套图**](catalog/ec-0058-ivory-coral-instant-camera-platform-set.md)<br>2026-07-27 | 消费电子 | **5** |
 | [![Blackened steel pruning shears on white](assets/prompts/garden-blackened-steel-pruning-shears/preview-1.png)](catalog/ec-0057-blackened-steel-pruning-shears-platform-set.md) | [**黑化钢园艺修枝剪多平台套图**](catalog/ec-0057-blackened-steel-pruning-shears-platform-set.md)<br>2026-07-23 | 园艺与花器 | **5** |
 | [![Marine outdoor cooler with coral latches on white](assets/prompts/outdoor-marine-coral-cooler/preview-1.png)](catalog/ec-0056-marine-coral-outdoor-cooler-platform-set.md) | [**海军蓝珊瑚扣户外保温箱多平台套图**](catalog/ec-0056-marine-coral-outdoor-cooler-platform-set.md)<br>2026-07-23 | 户外装备 | **5** |
@@ -1001,7 +1000,7 @@ Avoid: No child, extra person, extra arm, extra hand, missing hand, hidden limb 
 | [![Technical jacket in a flash-lit fisheye streetwear scene](assets/prompts/fashion-jacket/preview-1.png)](catalog/ec-0002-social-native-technical-jacket-triptych.md) | [**社交平台原生机能夹克三场景**](catalog/ec-0002-social-native-technical-jacket-triptych.md)<br>2026-07-20 | 服装 | **3** |
 | [![Celadon serum framed by a sculptural arc of water](assets/prompts/beauty-serum/preview-1.png)](catalog/ec-0001-platform-native-serum-campaign-triptych.md) | [**平台原生精华液三场景艺术指导**](catalog/ec-0001-platform-native-serum-campaign-triptych.md)<br>2026-07-20 | 美妆与护肤 | **3** |
 
-> 提示词总数: **235** · 查看完整系列: click any preview or collection title.
+> 提示词总数: **240** · 查看完整系列: click any preview or collection title.
 
 <a id="how-to-contribute"></a>
 
@@ -1052,4 +1051,4 @@ Avoid: No child, extra person, extra arm, extra hand, missing hand, hidden limb 
 
 **[🚀 在 PixPix 中体验](https://www.pixpix.com/)** • **[提交新提示词](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ 为仓库加 Star](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
 
-本 README 由程序自动生成。最后更新： 2026-07-28T00:00:00.000Z
+本 README 由程序自动生成。最后更新： 2026-07-29T00:00:00.000Z

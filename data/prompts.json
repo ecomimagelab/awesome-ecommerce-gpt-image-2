@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-07-28T00:00:00.000Z",
-  "promptCount": 58,
-  "variantCount": 235,
+  "updatedAt": "2026-07-29T00:00:00.000Z",
+  "promptCount": 63,
+  "variantCount": 240,
   "prompts": [
     {
       "$schema": "../schema.json",
@@ -9924,6 +9924,506 @@
         "zh": {
           "title": "象牙白与珊瑚红即时相机多平台套图",
           "description": "让同一台虚构即时相机在白底零售、镜头细节、地中海旅行主视觉、成年创作者使用场景和手账平铺中保持一致。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0059",
+      "slug": "coral-sunscreen-stick-poolside-portrait",
+      "model": "gpt-image-2",
+      "title": "Coral Sunscreen Stick Poolside Portrait",
+      "description": "A bright Sephora-oriented beauty portrait that keeps a fictional coral-capped sunscreen stick clear and believable beside an adult model's face.",
+      "prompt": "Create a premium poolside social-commerce portrait for one fictional unbranded mineral sunscreen stick, with natural adult skin, correct hand anatomy, and a coral-cobalt-turquoise summer palette.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "beauty",
+      "useCases": [
+        "on-model"
+      ],
+      "styles": [
+        "editorial",
+        "social-native",
+        "bright-playful"
+      ],
+      "backgrounds": [
+        "outdoor-location"
+      ],
+      "platforms": [
+        "sephora"
+      ],
+      "aspectRatios": [
+        "5:8"
+      ],
+      "assetPurpose": "social-creative",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU."
+      },
+      "productInvariants": [
+        "Preserve one warm-ivory rounded rectangular tube, one matte coral cap, and one thin brushed-silver collar.",
+        "Keep the cap closed and the package completely blank, with no label, logo, lettering, or added component.",
+        "Keep the holding hand anatomically correct and the product separate from the face and fingers."
+      ],
+      "negativePrompt": "No second product, open cap, exposed balm, application gesture, extra arm, extra hand, fused finger, missing finger, detached limb, distorted face, child, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "sephora-poolside-portrait",
+          "title": "SEPHORA POOLSIDE PORTRAIT",
+          "useCase": "on-model",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "sephora"
+          ],
+          "background": "outdoor-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: product-mockup.\nAsset type: premium social-commerce portrait for Sephora, vertical 5:8.\nPrimary request: Create one ultra-photorealistic high-end beauty campaign image featuring one fictional unbranded mineral sunscreen stick and one elegant adult woman.\nProduct design: Exactly one compact sunscreen stick in a warm-ivory rounded rectangular tube with a matte coral cap, one thin brushed-silver collar, no label, no logo, and no text. Keep the cap securely closed.\nScene/backdrop: Use a sunlit modern poolside terrace with pale travertine, a narrow band of saturated turquoise water, and one soft coral architectural plane; add no signage or loose props.\nSubject/pose: Frame one adult woman with healthy natural skin in a simple cobalt sleeveless swim top. Use a relaxed three-quarter portrait from head to waist. One complete anatomically correct hand holds the closed sunscreen stick upright beside, but not touching, her cheek with a natural five-finger grip; keep the wrist, elbow, shoulder, and arm-to-torso connection plausible and visible. Let the other arm rest naturally without duplication or impossible overlap.\nComposition/framing: Keep the face, product, holding hand, wrist, elbow, and both shoulders visible. Place the model across the left two-thirds and balance her with clean turquoise negative space on the right. Do not crop the product or holding hand.\nLighting/mood: Bright late-morning sun with controlled beauty-flash fill, graphic but believable pool reflections, luminous skin, visible fine pores, restrained premium retouching, and an energetic coral-cobalt-turquoise palette.\nMaterials/textures: Render matte ivory polymer, coral soft-touch coating, brushed silver, natural adult skin, wet hair, travertine pores, and realistic pool light with physically believable surfaces and photographic depth.\nProduct invariants: Preserve the one warm-ivory tube, coral closed cap, thin silver collar, blank face, and compact proportions.\nConstraints: Exactly one adult and one product; keep anatomy, grip, product scale, and contact shadows plausible; use only fictional unbranded design details.\nAvoid: No application gesture, open cap, exposed balm, second product, floating object, child, distorted face, crossed eyes, extra arm, extra hand, detached limb, cropped wrist, fused or missing fingers, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/beauty-coral-sunscreen-stick/preview-1.png",
+            "alt": "Adult model holding a coral-capped sunscreen stick beside a turquoise pool",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "珊瑚色防晒棒泳池人物图",
+          "description": "面向 Sephora 的明亮美妆人物图，让虚构的珊瑚色盖防晒棒在成年模特面部旁保持清晰、真实且易于识别。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0060",
+      "slug": "caramel-arc-floor-lamp-dusk-interior",
+      "model": "gpt-image-2",
+      "title": "Caramel Arc Floor Lamp Dusk Interior",
+      "description": "A moody Wayfair lifestyle image built around one structurally plausible caramel-and-chrome arc lamp in a richly colored blue-hour room.",
+      "prompt": "Create a premium dusk interior for one fictional unbranded arc floor lamp, preserving its travertine base, smoked-chrome curve, caramel dome shade, and believable pool of light.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "home-and-furniture",
+      "useCases": [
+        "lifestyle-scene"
+      ],
+      "styles": [
+        "architectural",
+        "dark-moody",
+        "quiet-living"
+      ],
+      "backgrounds": [
+        "home-interior"
+      ],
+      "platforms": [
+        "wayfair"
+      ],
+      "aspectRatios": [
+        "5:8"
+      ],
+      "assetPurpose": "branded-hero",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp."
+      },
+      "productInvariants": [
+        "Preserve one pale-travertine cylindrical base, one continuous smoked-chrome arc, and one glossy burnt-caramel dome shade.",
+        "Keep the stem-to-shade and stem-to-base connections visible, continuous, and structurally plausible.",
+        "Maintain one warm ivory inner reflector and a physically believable downward pool of light."
+      ],
+      "negativePrompt": "No second lamp, floating shade, severed connection, bent stem, extra bulb, visible cord, person, plant, clutter, fake flame, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "wayfair-dusk-interior",
+          "title": "WAYFAIR DUSK INTERIOR",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "wayfair"
+          ],
+          "background": "home-interior",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: product-mockup.\nAsset type: Wayfair premium lifestyle listing image, vertical 5:8.\nPrimary request: Create one ultra-photorealistic high-end interior photograph featuring exactly one fictional unbranded arc floor lamp as the hero product.\nProduct design: Use one low cylindrical pale-travertine base, one slender continuous smoked-chrome stem that rises and curves in a clean arc, and one shallow wide mushroom-dome shade in glossy burnt-caramel lacquer with a warm ivory inner reflector. Show no switch, cord, logo, or text.\nScene/backdrop: Build a sophisticated dusk living room with matte aubergine plaster walls, one low cobalt-blue boucle lounge chair, one cream wool rug, one plain walnut side block, and a narrow blue-hour window view. Keep the set sparse and architectural.\nComposition/framing: Use a tall 5:8 composition and show the complete lamp from base to shade without cropping. Place the base in the lower-right third, sweep the arc upward across the frame, and hover the caramel shade above the cobalt chair. Make the lamp the largest and brightest design element while retaining clean negative wall space.\nLighting/mood: Switch the lamp on and cast one physically believable warm pool of light across the chair and rug, balanced by cool blue-hour window ambience. Preserve rich shadow detail and a calm premium design-magazine mood.\nMaterials/textures: Render porous pale travertine, smoked reflective chrome with controlled highlights, glossy caramel lacquer, tactile cobalt boucle, matte aubergine plaster, cream wool, and walnut grain with realistic photographic depth.\nProduct invariants: Preserve exactly one base, one continuous arc stem, one dome shade, one ivory reflector, and clean structural connections.\nConstraints: Exactly one lamp, one chair, and one side block; keep the lamp stable, correctly scaled, and commercially readable; use only fictional unbranded design details.\nAvoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, severed joint, visible cord, fake flame, person, plant, book, wall art, clutter, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/home-caramel-arc-floor-lamp/preview-1.png",
+            "alt": "Caramel arc floor lamp illuminating a cobalt chair at dusk",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "焦糖色弧形落地灯暮色室内图",
+          "description": "面向 Wayfair 的情绪化家居场景，以结构合理的焦糖色与烟熏铬弧形灯为核心，呈现蓝调时刻的高质感室内氛围。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0061",
+      "slug": "pistachio-gelato-tile-editorial",
+      "model": "gpt-image-2",
+      "title": "Pistachio Gelato Tile Editorial",
+      "description": "A sunny DoorDash overhead creative that makes one text-free pistachio gelato tub feel appetizing, graphic, and immediately shoppable.",
+      "prompt": "Create a bright Mediterranean overhead delivery creative for one fictional unbranded pistachio gelato tub, with controlled prop counts and realistic edible texture.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "food-and-beverage",
+      "useCases": [
+        "social-ad"
+      ],
+      "styles": [
+        "food-editorial",
+        "bright-playful",
+        "social-native"
+      ],
+      "backgrounds": [
+        "natural-material"
+      ],
+      "platforms": [
+        "doordash"
+      ],
+      "aspectRatios": [
+        "4:5"
+      ],
+      "assetPurpose": "social-creative",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item."
+      },
+      "productInvariants": [
+        "Preserve one open round deep-plum paper tub with a thin cream rim and no label or text.",
+        "Keep exactly three pistachio-green gelato scoops with natural scoop ridges, fine nut flecks, and slight realistic edge melting.",
+        "Keep the stated prop counts: one spoon, one saffron napkin, and six shelled pistachio kernels."
+      ],
+      "negativePrompt": "No lid, cone, wafer, hand, person, second tub, extra spoon, mint, flowers, fruit, dripping spill, melted puddle, fake garnish, warped container, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "doordash-summer-overhead",
+          "title": "DOORDASH SUMMER OVERHEAD",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "doordash"
+          ],
+          "background": "natural-material",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: product-mockup.\nAsset type: DoorDash social-commerce food creative, portrait 4:5.\nPrimary request: Create one ultra-photorealistic appetite-led overhead photograph featuring exactly one fictional unbranded tub of pistachio gelato.\nProduct design: Use one open round paper gelato tub with a deep-plum exterior, a thin cream rim, and no label, logo, lettering, barcode, or sticker. Fill it with exactly three generous pistachio-green gelato scoops with natural spatula ridges, fine nut flecks, and slight realistic melting at the edges.\nScene/backdrop: Arrange the tub on handmade glossy celadon-green square tiles with irregular grout lines. Add one folded saffron-yellow linen napkin, one small brushed-steel gelato spoon, exactly six scattered shelled pistachio kernels, and one narrow slash of hard sunlight. Add no other food or packaging.\nComposition/framing: Use a portrait 4:5 top-down crop. Place the tub slightly below center as the dominant object and keep its complete circular rim visible. Let the saffron napkin enter diagonally from the upper left, rest the spoon to the right without touching the tub, and use the six pistachios as a restrained visual trail. Preserve clean tile space and do not crop the product.\nLighting/mood: Use bright Mediterranean noon light, crisp geometric shadows, glossy tile reflections, cold creamy gelato highlights, joyful editorial color blocking, and premium delivery-app campaign polish.\nMaterials/textures: Render dense creamy gelato, matte paper, softly wrinkled linen, cool brushed steel, roasted nut texture, handmade glazed ceramic, and subtle condensation with believable food-photography detail.\nProduct invariants: Preserve one deep-plum text-free tub, one cream rim, three green scoops, one spoon, one napkin, and six kernels.\nConstraints: Food must look edible and physically plausible; keep the tub round, upright, and commercially readable; use only fictional unbranded packaging.\nAvoid: No lid, cone, wafer, hand, person, second tub, extra spoon, mint leaf, flowers, fruit, dripping spill, melted puddle, fake garnish, duplicated nut, warped circle, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/food-pistachio-gelato/preview-1.png",
+            "alt": "Three scoops of pistachio gelato on sunlit celadon tiles",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "开心果冰淇淋瓷砖俯拍图",
+          "description": "面向 DoorDash 的阳光俯拍创意，让一盒无文字开心果冰淇淋呈现诱人、鲜明且可直接用于社交电商的效果。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0062",
+      "slug": "graphite-magnetic-phone-mount-feature",
+      "model": "gpt-image-2",
+      "title": "Graphite Magnetic Phone Mount Dashboard Feature",
+      "description": "A technical Amazon secondary image that clearly shows the complete magnetic face, joint, arm, base, and phone inside a stationary dawn-lit cockpit.",
+      "prompt": "Create a premium automotive feature image for one fictional magnetic dashboard phone mount, showing every structural connection with a blank-screen phone in a parked car.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "automotive-accessories",
+      "useCases": [
+        "feature-callout"
+      ],
+      "styles": [
+        "technical",
+        "luxury-premium",
+        "dark-moody"
+      ],
+      "backgrounds": [
+        "lifestyle-location"
+      ],
+      "platforms": [
+        "amazon"
+      ],
+      "aspectRatios": [
+        "4:5"
+      ],
+      "assetPurpose": "secondary-image",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount."
+      },
+      "productInvariants": [
+        "Preserve one circular matte-graphite magnetic face with one thin burnt-orange silicone ring.",
+        "Preserve one short satin-aluminum ball-joint arm and one low black adhesive dashboard base.",
+        "Keep the phone centered on the face and show the face-to-arm, joint, and base connections clearly and plausibly."
+      ],
+      "negativePrompt": "No hand, person, moving vehicle, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicate component, brand, logo, readable text, trademark, watermark, arrows, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "amazon-dashboard-feature",
+          "title": "AMAZON DASHBOARD FEATURE",
+          "useCase": "feature-callout",
+          "assetPurpose": "secondary-image",
+          "platforms": [
+            "amazon"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: product-mockup.\nAsset type: Amazon automotive-accessory feature image, portrait 4:5.\nPrimary request: Create one ultra-photorealistic premium product photograph showing exactly one fictional unbranded magnetic smartphone dashboard mount in a real car interior.\nProduct design: Use one compact mount with a circular matte-graphite magnetic face, one thin burnt-orange silicone grip ring, one short satin-aluminum ball-joint arm, and one low black adhesive dashboard base. Connect the circular face visibly and plausibly to the arm and base. Show no logo, letters, indicators, ports, or text.\nSupporting object: Attach exactly one fictional unbranded smartphone flat and centered on the magnetic face. Give it a plain black inactive screen and slim graphite frame, with no camera-brand detail, interface, notification, or readable text.\nScene/backdrop: Place the mount in a clean contemporary car cockpit parked safely at dawn, with a charcoal fine-grain dashboard, one restrained strip of saddle-tan leather, blurred blue-gray windshield light, and no driver or passenger.\nComposition/framing: Use a portrait 4:5 close three-quarter product view from the passenger side. Show the complete phone, mount face, ball joint, arm, adhesive base, and every physical connection. Place the phone in the upper middle and keep the base fully visible on the dashboard. Use shallow depth of field while keeping the mount mechanism sharp.\nLighting/mood: Balance cool dawn ambience with one precise warm rim light tracing the orange ring and aluminum joint. Maintain premium technical contrast, realistic glass reflections, and disciplined automotive retouching.\nMaterials/textures: Render matte graphite polymer, soft orange silicone, satin aluminum, inactive black glass, dashboard grain, saddle leather, and physically plausible contact shadows.\nProduct invariants: Preserve one phone, one circular face, one orange ring, one arm, one joint, and one base with correct scale and secure contact.\nConstraints: Keep phone edges straight, the vehicle stationary, and all geometry commercially believable; use only fictional unbranded design details.\nAvoid: No hand, person, road motion, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicated component, brand, logo, readable text, trademark, watermark, arrows, infographic labels, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/automotive-graphite-phone-mount/preview-1.png",
+            "alt": "Graphite magnetic phone mount installed on a dawn-lit dashboard",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "石墨色磁吸手机支架仪表台功能图",
+          "description": "面向 Amazon 的技术型副图，在静止车辆的晨光座舱中清楚展示磁吸面、球形关节、支臂、底座和手机的完整连接。"
+        }
+      }
+    },
+    {
+      "$schema": "../schema.json",
+      "schemaVersion": 2,
+      "id": "ec-0063",
+      "slug": "sand-orthopedic-dog-bed-lifestyle",
+      "model": "gpt-image-2",
+      "title": "Sand Orthopedic Dog Bed Morning Lifestyle",
+      "description": "A calm Chewy lifestyle scene that shows a sand-boucle orthopedic bed, moss quilted cushion, and healthy adult whippet with believable anatomy and cushion compression.",
+      "prompt": "Create a quiet morning pet-supplies lifestyle image for one fictional orthopedic dog bed and one healthy adult whippet, prioritizing natural anatomy and readable bed construction.",
+      "language": "en",
+      "mode": "text-to-image",
+      "category": "pet-supplies",
+      "useCases": [
+        "lifestyle-scene"
+      ],
+      "styles": [
+        "quiet-living",
+        "natural-organic",
+        "editorial"
+      ],
+      "backgrounds": [
+        "home-interior"
+      ],
+      "platforms": [
+        "chewy"
+      ],
+      "aspectRatios": [
+        "5:8"
+      ],
+      "assetPurpose": "social-creative",
+      "inputRequirements": {
+        "referenceImages": 0,
+        "instructions": "No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing."
+      },
+      "productInvariants": [
+        "Preserve one low rectangular bed with four rounded sand-boucle bolsters, one recessed moss-green quilted cushion, and one narrow rust-orange piping line.",
+        "Keep the bed continuous, correctly proportioned, and visibly compressed beneath the dog's weight.",
+        "Keep exactly one healthy adult whippet with natural head, neck, torso, ears, legs, paws, and tail anatomy."
+      ],
+      "negativePrompt": "No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+      "variants": [
+        {
+          "id": "chewy-morning-lifestyle",
+          "title": "CHEWY MORNING LIFESTYLE",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "chewy"
+          ],
+          "background": "home-interior",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: photorealistic-natural.\nAsset type: Chewy premium pet-supplies lifestyle image, vertical 5:8.\nPrimary request: Create one ultra-photorealistic calm lifestyle photograph featuring exactly one fictional unbranded orthopedic dog bed and one healthy adult whippet resting naturally on it.\nProduct design: Use one low rectangular dog bed with softly rounded corners, a substantial sand-colored oatmeal-boucle outer bolster, one recessed moss-green quilted sleeping cushion, and one narrow rust-orange piping line around the upper edge. Show no label, zipper pull, logo, pattern, or text.\nAnimal: Show exactly one adult whippet with a warm fawn coat, white chest, natural slim anatomy, two ears, two eyes, one muzzle, four anatomically plausible legs, four paws, and one tail. Place the dog in a relaxed sphinx-like pose with its chest on the cushion, front legs naturally together, hindquarters resting to one side, and head raised slightly toward an unseen window. Add no clothing, collar, toy, or blanket.\nScene/backdrop: Use a quiet contemporary living room with limewashed warm-clay walls, a cobalt-blue floor, and one pale-oak console with two plain neutral ceramic forms in soft background blur. Keep the foreground free of extra furniture and pet objects.\nComposition/framing: Use a portrait 5:8 low eye-level view. Show the complete bed from all four corners with the dog fully supported inside it. Let the bed fill the lower two-thirds and place the dog's head near the upper-left third. Preserve clean wall space and clearly show bolster thickness, cushion quilting, and rust piping.\nLighting/mood: Use gentle early-morning side light, long soft shadows, warm natural fur, a calm premium home-editorial mood, truthful texture, and subtle film grain.\nMaterials/textures: Render oatmeal boucle loops, quilted matte cotton, fine rust piping, natural short dog fur, pale oak grain, limewashed plaster, and physically believable cushion compression.\nProduct invariants: Preserve one four-corner bed, one moss cushion, one rust piping line, and one anatomically correct adult whippet.\nConstraints: Dog joints, paws, neck, tail, and body weight must be natural; no body part may fuse with the cushion; keep bed geometry continuous and commercially readable.\nAvoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, food bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png",
+            "alt": "Adult whippet resting on a sand boucle orthopedic dog bed",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+          }
+        }
+      ],
+      "author": {
+        "name": "Ecommerce GPT Image Prompts Studio",
+        "url": "https://github.com/ecomimagelab"
+      },
+      "source": {
+        "type": "original",
+        "url": null,
+        "permission": "repository-authored",
+        "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+        "references": [
+          {
+            "type": "visual-research",
+            "url": "docs/VISUAL_RESEARCH.md"
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "platformPolicy": {
+        "status": "design-guidance-only",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+        "reviewedAt": null,
+        "sources": []
+      },
+      "review": {
+        "status": "approved",
+        "rights": "reviewed",
+        "promptQuality": "reviewed",
+        "previewQuality": "reviewed",
+        "reviewedAt": "2026-07-29"
+      },
+      "featured": true,
+      "publishedAt": "2026-07-29",
+      "translations": {
+        "zh": {
+          "title": "沙色骨科宠物床晨光生活图",
+          "description": "面向 Chewy 的安静生活方式场景，展示沙色圈绒骨科宠物床、苔绿色绗缝垫和身体结构自然的成年惠比特犬。"
         }
       }
     }

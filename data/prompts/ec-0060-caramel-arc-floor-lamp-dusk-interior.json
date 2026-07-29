@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0060",
+  "slug": "caramel-arc-floor-lamp-dusk-interior",
+  "model": "gpt-image-2",
+  "title": "Caramel Arc Floor Lamp Dusk Interior",
+  "description": "A moody Wayfair lifestyle image built around one structurally plausible caramel-and-chrome arc lamp in a richly colored blue-hour room.",
+  "prompt": "Create a premium dusk interior for one fictional unbranded arc floor lamp, preserving its travertine base, smoked-chrome curve, caramel dome shade, and believable pool of light.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "home-and-furniture",
+  "useCases": [
+    "lifestyle-scene"
+  ],
+  "styles": [
+    "architectural",
+    "dark-moody",
+    "quiet-living"
+  ],
+  "backgrounds": [
+    "home-interior"
+  ],
+  "platforms": [
+    "wayfair"
+  ],
+  "aspectRatios": [
+    "5:8"
+  ],
+  "assetPurpose": "branded-hero",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp."
+  },
+  "productInvariants": [
+    "Preserve one pale-travertine cylindrical base, one continuous smoked-chrome arc, and one glossy burnt-caramel dome shade.",
+    "Keep the stem-to-shade and stem-to-base connections visible, continuous, and structurally plausible.",
+    "Maintain one warm ivory inner reflector and a physically believable downward pool of light."
+  ],
+  "negativePrompt": "No second lamp, floating shade, severed connection, bent stem, extra bulb, visible cord, person, plant, clutter, fake flame, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "wayfair-dusk-interior",
+      "title": "WAYFAIR DUSK INTERIOR",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "branded-hero",
+      "platforms": [
+        "wayfair"
+      ],
+      "background": "home-interior",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: product-mockup.\nAsset type: Wayfair premium lifestyle listing image, vertical 5:8.\nPrimary request: Create one ultra-photorealistic high-end interior photograph featuring exactly one fictional unbranded arc floor lamp as the hero product.\nProduct design: Use one low cylindrical pale-travertine base, one slender continuous smoked-chrome stem that rises and curves in a clean arc, and one shallow wide mushroom-dome shade in glossy burnt-caramel lacquer with a warm ivory inner reflector. Show no switch, cord, logo, or text.\nScene/backdrop: Build a sophisticated dusk living room with matte aubergine plaster walls, one low cobalt-blue boucle lounge chair, one cream wool rug, one plain walnut side block, and a narrow blue-hour window view. Keep the set sparse and architectural.\nComposition/framing: Use a tall 5:8 composition and show the complete lamp from base to shade without cropping. Place the base in the lower-right third, sweep the arc upward across the frame, and hover the caramel shade above the cobalt chair. Make the lamp the largest and brightest design element while retaining clean negative wall space.\nLighting/mood: Switch the lamp on and cast one physically believable warm pool of light across the chair and rug, balanced by cool blue-hour window ambience. Preserve rich shadow detail and a calm premium design-magazine mood.\nMaterials/textures: Render porous pale travertine, smoked reflective chrome with controlled highlights, glossy caramel lacquer, tactile cobalt boucle, matte aubergine plaster, cream wool, and walnut grain with realistic photographic depth.\nProduct invariants: Preserve exactly one base, one continuous arc stem, one dome shade, one ivory reflector, and clean structural connections.\nConstraints: Exactly one lamp, one chair, and one side block; keep the lamp stable, correctly scaled, and commercially readable; use only fictional unbranded design details.\nAvoid: No duplicate lamp, extra bulb, impossible floating shade, bent stem, severed joint, visible cord, fake flame, person, plant, book, wall art, clutter, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-caramel-arc-floor-lamp/preview-1.png",
+        "alt": "Caramel arc floor lamp illuminating a cobalt chair at dusk",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-29"
+  },
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "焦糖色弧形落地灯暮色室内图",
+      "description": "面向 Wayfair 的情绪化家居场景，以结构合理的焦糖色与烟熏铬弧形灯为核心，呈现蓝调时刻的高质感室内氛围。"
+    }
+  }
+}

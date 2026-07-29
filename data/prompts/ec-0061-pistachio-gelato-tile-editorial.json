@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0061",
+  "slug": "pistachio-gelato-tile-editorial",
+  "model": "gpt-image-2",
+  "title": "Pistachio Gelato Tile Editorial",
+  "description": "A sunny DoorDash overhead creative that makes one text-free pistachio gelato tub feel appetizing, graphic, and immediately shoppable.",
+  "prompt": "Create a bright Mediterranean overhead delivery creative for one fictional unbranded pistachio gelato tub, with controlled prop counts and realistic edible texture.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "food-and-beverage",
+  "useCases": [
+    "social-ad"
+  ],
+  "styles": [
+    "food-editorial",
+    "bright-playful",
+    "social-native"
+  ],
+  "backgrounds": [
+    "natural-material"
+  ],
+  "platforms": [
+    "doordash"
+  ],
+  "aspectRatios": [
+    "4:5"
+  ],
+  "assetPurpose": "social-creative",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item."
+  },
+  "productInvariants": [
+    "Preserve one open round deep-plum paper tub with a thin cream rim and no label or text.",
+    "Keep exactly three pistachio-green gelato scoops with natural scoop ridges, fine nut flecks, and slight realistic edge melting.",
+    "Keep the stated prop counts: one spoon, one saffron napkin, and six shelled pistachio kernels."
+  ],
+  "negativePrompt": "No lid, cone, wafer, hand, person, second tub, extra spoon, mint, flowers, fruit, dripping spill, melted puddle, fake garnish, warped container, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "doordash-summer-overhead",
+      "title": "DOORDASH SUMMER OVERHEAD",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "doordash"
+      ],
+      "background": "natural-material",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: product-mockup.\nAsset type: DoorDash social-commerce food creative, portrait 4:5.\nPrimary request: Create one ultra-photorealistic appetite-led overhead photograph featuring exactly one fictional unbranded tub of pistachio gelato.\nProduct design: Use one open round paper gelato tub with a deep-plum exterior, a thin cream rim, and no label, logo, lettering, barcode, or sticker. Fill it with exactly three generous pistachio-green gelato scoops with natural spatula ridges, fine nut flecks, and slight realistic melting at the edges.\nScene/backdrop: Arrange the tub on handmade glossy celadon-green square tiles with irregular grout lines. Add one folded saffron-yellow linen napkin, one small brushed-steel gelato spoon, exactly six scattered shelled pistachio kernels, and one narrow slash of hard sunlight. Add no other food or packaging.\nComposition/framing: Use a portrait 4:5 top-down crop. Place the tub slightly below center as the dominant object and keep its complete circular rim visible. Let the saffron napkin enter diagonally from the upper left, rest the spoon to the right without touching the tub, and use the six pistachios as a restrained visual trail. Preserve clean tile space and do not crop the product.\nLighting/mood: Use bright Mediterranean noon light, crisp geometric shadows, glossy tile reflections, cold creamy gelato highlights, joyful editorial color blocking, and premium delivery-app campaign polish.\nMaterials/textures: Render dense creamy gelato, matte paper, softly wrinkled linen, cool brushed steel, roasted nut texture, handmade glazed ceramic, and subtle condensation with believable food-photography detail.\nProduct invariants: Preserve one deep-plum text-free tub, one cream rim, three green scoops, one spoon, one napkin, and six kernels.\nConstraints: Food must look edible and physically plausible; keep the tub round, upright, and commercially readable; use only fictional unbranded packaging.\nAvoid: No lid, cone, wafer, hand, person, second tub, extra spoon, mint leaf, flowers, fruit, dripping spill, melted puddle, fake garnish, duplicated nut, warped circle, readable text, brand, logo, trademark, watermark, menu UI, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/food-pistachio-gelato/preview-1.png",
+        "alt": "Three scoops of pistachio gelato on sunlit celadon tiles",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-29"
+  },
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "开心果冰淇淋瓷砖俯拍图",
+      "description": "面向 DoorDash 的阳光俯拍创意，让一盒无文字开心果冰淇淋呈现诱人、鲜明且可直接用于社交电商的效果。"
+    }
+  }
+}

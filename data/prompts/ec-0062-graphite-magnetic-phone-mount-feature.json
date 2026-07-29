@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0062",
+  "slug": "graphite-magnetic-phone-mount-feature",
+  "model": "gpt-image-2",
+  "title": "Graphite Magnetic Phone Mount Dashboard Feature",
+  "description": "A technical Amazon secondary image that clearly shows the complete magnetic face, joint, arm, base, and phone inside a stationary dawn-lit cockpit.",
+  "prompt": "Create a premium automotive feature image for one fictional magnetic dashboard phone mount, showing every structural connection with a blank-screen phone in a parked car.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "automotive-accessories",
+  "useCases": [
+    "feature-callout"
+  ],
+  "styles": [
+    "technical",
+    "luxury-premium",
+    "dark-moody"
+  ],
+  "backgrounds": [
+    "lifestyle-location"
+  ],
+  "platforms": [
+    "amazon"
+  ],
+  "aspectRatios": [
+    "4:5"
+  ],
+  "assetPurpose": "secondary-image",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount."
+  },
+  "productInvariants": [
+    "Preserve one circular matte-graphite magnetic face with one thin burnt-orange silicone ring.",
+    "Preserve one short satin-aluminum ball-joint arm and one low black adhesive dashboard base.",
+    "Keep the phone centered on the face and show the face-to-arm, joint, and base connections clearly and plausibly."
+  ],
+  "negativePrompt": "No hand, person, moving vehicle, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicate component, brand, logo, readable text, trademark, watermark, arrows, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "amazon-dashboard-feature",
+      "title": "AMAZON DASHBOARD FEATURE",
+      "useCase": "feature-callout",
+      "assetPurpose": "secondary-image",
+      "platforms": [
+        "amazon"
+      ],
+      "background": "lifestyle-location",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: product-mockup.\nAsset type: Amazon automotive-accessory feature image, portrait 4:5.\nPrimary request: Create one ultra-photorealistic premium product photograph showing exactly one fictional unbranded magnetic smartphone dashboard mount in a real car interior.\nProduct design: Use one compact mount with a circular matte-graphite magnetic face, one thin burnt-orange silicone grip ring, one short satin-aluminum ball-joint arm, and one low black adhesive dashboard base. Connect the circular face visibly and plausibly to the arm and base. Show no logo, letters, indicators, ports, or text.\nSupporting object: Attach exactly one fictional unbranded smartphone flat and centered on the magnetic face. Give it a plain black inactive screen and slim graphite frame, with no camera-brand detail, interface, notification, or readable text.\nScene/backdrop: Place the mount in a clean contemporary car cockpit parked safely at dawn, with a charcoal fine-grain dashboard, one restrained strip of saddle-tan leather, blurred blue-gray windshield light, and no driver or passenger.\nComposition/framing: Use a portrait 4:5 close three-quarter product view from the passenger side. Show the complete phone, mount face, ball joint, arm, adhesive base, and every physical connection. Place the phone in the upper middle and keep the base fully visible on the dashboard. Use shallow depth of field while keeping the mount mechanism sharp.\nLighting/mood: Balance cool dawn ambience with one precise warm rim light tracing the orange ring and aluminum joint. Maintain premium technical contrast, realistic glass reflections, and disciplined automotive retouching.\nMaterials/textures: Render matte graphite polymer, soft orange silicone, satin aluminum, inactive black glass, dashboard grain, saddle leather, and physically plausible contact shadows.\nProduct invariants: Preserve one phone, one circular face, one orange ring, one arm, one joint, and one base with correct scale and secure contact.\nConstraints: Keep phone edges straight, the vehicle stationary, and all geometry commercially believable; use only fictional unbranded design details.\nAvoid: No hand, person, road motion, navigation UI, fake interface, charging cable, vent clip, suction cup, second mount, floating phone, missing joint, impossible attachment, bent screen, duplicated component, brand, logo, readable text, trademark, watermark, arrows, infographic labels, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/automotive-graphite-phone-mount/preview-1.png",
+        "alt": "Graphite magnetic phone mount installed on a dawn-lit dashboard",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-29"
+  },
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "石墨色磁吸手机支架仪表台功能图",
+      "description": "面向 Amazon 的技术型副图，在静止车辆的晨光座舱中清楚展示磁吸面、球形关节、支臂、底座和手机的完整连接。"
+    }
+  }
+}

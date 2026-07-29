@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0063",
+  "slug": "sand-orthopedic-dog-bed-lifestyle",
+  "model": "gpt-image-2",
+  "title": "Sand Orthopedic Dog Bed Morning Lifestyle",
+  "description": "A calm Chewy lifestyle scene that shows a sand-boucle orthopedic bed, moss quilted cushion, and healthy adult whippet with believable anatomy and cushion compression.",
+  "prompt": "Create a quiet morning pet-supplies lifestyle image for one fictional orthopedic dog bed and one healthy adult whippet, prioritizing natural anatomy and readable bed construction.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "pet-supplies",
+  "useCases": [
+    "lifestyle-scene"
+  ],
+  "styles": [
+    "quiet-living",
+    "natural-organic",
+    "editorial"
+  ],
+  "backgrounds": [
+    "home-interior"
+  ],
+  "platforms": [
+    "chewy"
+  ],
+  "aspectRatios": [
+    "5:8"
+  ],
+  "assetPurpose": "social-creative",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing."
+  },
+  "productInvariants": [
+    "Preserve one low rectangular bed with four rounded sand-boucle bolsters, one recessed moss-green quilted cushion, and one narrow rust-orange piping line.",
+    "Keep the bed continuous, correctly proportioned, and visibly compressed beneath the dog's weight.",
+    "Keep exactly one healthy adult whippet with natural head, neck, torso, ears, legs, paws, and tail anatomy."
+  ],
+  "negativePrompt": "No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "chewy-morning-lifestyle",
+      "title": "CHEWY MORNING LIFESTYLE",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "chewy"
+      ],
+      "background": "home-interior",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: Chewy premium pet-supplies lifestyle image, vertical 5:8.\nPrimary request: Create one ultra-photorealistic calm lifestyle photograph featuring exactly one fictional unbranded orthopedic dog bed and one healthy adult whippet resting naturally on it.\nProduct design: Use one low rectangular dog bed with softly rounded corners, a substantial sand-colored oatmeal-boucle outer bolster, one recessed moss-green quilted sleeping cushion, and one narrow rust-orange piping line around the upper edge. Show no label, zipper pull, logo, pattern, or text.\nAnimal: Show exactly one adult whippet with a warm fawn coat, white chest, natural slim anatomy, two ears, two eyes, one muzzle, four anatomically plausible legs, four paws, and one tail. Place the dog in a relaxed sphinx-like pose with its chest on the cushion, front legs naturally together, hindquarters resting to one side, and head raised slightly toward an unseen window. Add no clothing, collar, toy, or blanket.\nScene/backdrop: Use a quiet contemporary living room with limewashed warm-clay walls, a cobalt-blue floor, and one pale-oak console with two plain neutral ceramic forms in soft background blur. Keep the foreground free of extra furniture and pet objects.\nComposition/framing: Use a portrait 5:8 low eye-level view. Show the complete bed from all four corners with the dog fully supported inside it. Let the bed fill the lower two-thirds and place the dog's head near the upper-left third. Preserve clean wall space and clearly show bolster thickness, cushion quilting, and rust piping.\nLighting/mood: Use gentle early-morning side light, long soft shadows, warm natural fur, a calm premium home-editorial mood, truthful texture, and subtle film grain.\nMaterials/textures: Render oatmeal boucle loops, quilted matte cotton, fine rust piping, natural short dog fur, pale oak grain, limewashed plaster, and physically believable cushion compression.\nProduct invariants: Preserve one four-corner bed, one moss cushion, one rust piping line, and one anatomically correct adult whippet.\nConstraints: Dog joints, paws, neck, tail, and body weight must be natural; no body part may fuse with the cushion; keep bed geometry continuous and commercially readable.\nAvoid: No puppy, second animal, extra leg, extra paw, missing paw, twisted neck, duplicated ear, malformed muzzle, human hand, person, collar, toy, blanket, food bowl, plant, extra bed, torn fabric, floating dog, readable text, brand, logo, trademark, watermark, cheap CGI, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/pet-sand-orthopedic-dog-bed/preview-1.png",
+        "alt": "Adult whippet resting on a sand boucle orthopedic dog bed",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-29"
+  },
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "沙色骨科宠物床晨光生活图",
+      "description": "面向 Chewy 的安静生活方式场景，展示沙色圈绒骨科宠物床、苔绿色绗缝垫和身体结构自然的成年惠比特犬。"
+    }
+  }
+}

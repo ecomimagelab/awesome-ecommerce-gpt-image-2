@@ -87,7 +87,7 @@ Avoid: No model, visible mannequin, trousers, shirt, hanger, accessories, wrinkl
 
 ### No. 2: Fashion — Clay Linen Blazer Platform Set: FARFETCH COURTYARD MODEL
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Farfetch](https://img.shields.io/badge/Platform-Farfetch-6857ff)
 
 #### Description
 

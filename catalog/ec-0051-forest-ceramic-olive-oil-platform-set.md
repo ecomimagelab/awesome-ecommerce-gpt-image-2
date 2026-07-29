@@ -162,7 +162,7 @@ Avoid: No person, basket, text, second bottle, branch touching bottle, floating 
 
 ### No. 3: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: PINTEREST SUNLIT TABLE
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
 #### Description
 

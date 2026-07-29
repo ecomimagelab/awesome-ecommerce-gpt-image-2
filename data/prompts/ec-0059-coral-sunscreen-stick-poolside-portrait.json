@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0059",
+  "slug": "coral-sunscreen-stick-poolside-portrait",
+  "model": "gpt-image-2",
+  "title": "Coral Sunscreen Stick Poolside Portrait",
+  "description": "A bright Sephora-oriented beauty portrait that keeps a fictional coral-capped sunscreen stick clear and believable beside an adult model's face.",
+  "prompt": "Create a premium poolside social-commerce portrait for one fictional unbranded mineral sunscreen stick, with natural adult skin, correct hand anatomy, and a coral-cobalt-turquoise summer palette.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "beauty",
+  "useCases": [
+    "on-model"
+  ],
+  "styles": [
+    "editorial",
+    "social-native",
+    "bright-playful"
+  ],
+  "backgrounds": [
+    "outdoor-location"
+  ],
+  "platforms": [
+    "sephora"
+  ],
+  "aspectRatios": [
+    "5:8"
+  ],
+  "assetPurpose": "social-creative",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU."
+  },
+  "productInvariants": [
+    "Preserve one warm-ivory rounded rectangular tube, one matte coral cap, and one thin brushed-silver collar.",
+    "Keep the cap closed and the package completely blank, with no label, logo, lettering, or added component.",
+    "Keep the holding hand anatomically correct and the product separate from the face and fingers."
+  ],
+  "negativePrompt": "No second product, open cap, exposed balm, application gesture, extra arm, extra hand, fused finger, missing finger, detached limb, distorted face, child, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "sephora-poolside-portrait",
+      "title": "SEPHORA POOLSIDE PORTRAIT",
+      "useCase": "on-model",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "sephora"
+      ],
+      "background": "outdoor-location",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: product-mockup.\nAsset type: premium social-commerce portrait for Sephora, vertical 5:8.\nPrimary request: Create one ultra-photorealistic high-end beauty campaign image featuring one fictional unbranded mineral sunscreen stick and one elegant adult woman.\nProduct design: Exactly one compact sunscreen stick in a warm-ivory rounded rectangular tube with a matte coral cap, one thin brushed-silver collar, no label, no logo, and no text. Keep the cap securely closed.\nScene/backdrop: Use a sunlit modern poolside terrace with pale travertine, a narrow band of saturated turquoise water, and one soft coral architectural plane; add no signage or loose props.\nSubject/pose: Frame one adult woman with healthy natural skin in a simple cobalt sleeveless swim top. Use a relaxed three-quarter portrait from head to waist. One complete anatomically correct hand holds the closed sunscreen stick upright beside, but not touching, her cheek with a natural five-finger grip; keep the wrist, elbow, shoulder, and arm-to-torso connection plausible and visible. Let the other arm rest naturally without duplication or impossible overlap.\nComposition/framing: Keep the face, product, holding hand, wrist, elbow, and both shoulders visible. Place the model across the left two-thirds and balance her with clean turquoise negative space on the right. Do not crop the product or holding hand.\nLighting/mood: Bright late-morning sun with controlled beauty-flash fill, graphic but believable pool reflections, luminous skin, visible fine pores, restrained premium retouching, and an energetic coral-cobalt-turquoise palette.\nMaterials/textures: Render matte ivory polymer, coral soft-touch coating, brushed silver, natural adult skin, wet hair, travertine pores, and realistic pool light with physically believable surfaces and photographic depth.\nProduct invariants: Preserve the one warm-ivory tube, coral closed cap, thin silver collar, blank face, and compact proportions.\nConstraints: Exactly one adult and one product; keep anatomy, grip, product scale, and contact shadows plausible; use only fictional unbranded design details.\nAvoid: No application gesture, open cap, exposed balm, second product, floating object, child, distorted face, crossed eyes, extra arm, extra hand, detached limb, cropped wrist, fused or missing fingers, jewelry distraction, readable text, brand, logo, trademark, watermark, fake UI, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/beauty-coral-sunscreen-stick/preview-1.png",
+        "alt": "Adult model holding a coral-capped sunscreen stick beside a turquoise pool",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-29"
+  },
+  "featured": true,
+  "publishedAt": "2026-07-29",
+  "translations": {
+    "zh": {
+      "title": "珊瑚色防晒棒泳池人物图",
+      "description": "面向 Sephora 的明亮美妆人物图，让虚构的珊瑚色盖防晒棒在成年模特面部旁保持清晰、真实且易于识别。"
+    }
+  }
+}
