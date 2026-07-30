@@ -1,6 +1,6 @@
 <!-- AUTO-GENERATED FILE. EDIT data/prompts/*.json OR scripts/generate-readmes.mjs INSTEAD. -->
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)
 
 # Smoke-Violet Fragrance Platform Set
 
@@ -71,7 +71,7 @@ Create one ultra-photorealistic portrait 4:5 Sephora-style clean catalog photogr
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -136,7 +136,7 @@ Create one cinematic ultra-photorealistic portrait 4:5 luxury fragrance launch p
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -201,7 +201,7 @@ Create one ultra-photorealistic portrait 5:8 Shopify fragrance hero photograph o
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -269,7 +269,7 @@ Create one polished portrait 4:5 Instagram Shop beauty editorial featuring exact
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -334,10 +334,10 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest fragrance sti
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
 </details>
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)

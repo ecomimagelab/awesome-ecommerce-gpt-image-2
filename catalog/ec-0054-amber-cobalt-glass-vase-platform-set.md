@@ -1,6 +1,6 @@
 <!-- AUTO-GENERATED FILE. EDIT data/prompts/*.json OR scripts/generate-readmes.mjs INSTEAD. -->
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)
 
 # Amber-and-Cobalt Sculptural Glass Vase Platform Set
 
@@ -81,7 +81,7 @@ Avoid: No flower, water, hand, packaging, second vase, harsh clipping, or hidden
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -156,7 +156,7 @@ Avoid: No flowers, person, second vase, wall art, text, clutter, or sun flare ob
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -231,7 +231,7 @@ Avoid: No flowers, books, extra vase, text, clutter, chair overlapping vase, or 
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -309,7 +309,7 @@ Avoid: No child, extra fingers, extra vase, water spill, logo apron, flowers hid
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -384,10 +384,10 @@ Avoid: No active molten glass, person, fire touching vase, written tools, extra 
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
 </details>
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)

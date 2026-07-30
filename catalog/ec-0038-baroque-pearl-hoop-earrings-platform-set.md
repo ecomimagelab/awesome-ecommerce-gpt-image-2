@@ -1,6 +1,6 @@
 <!-- AUTO-GENERATED FILE. EDIT data/prompts/*.json OR scripts/generate-readmes.mjs INSTEAD. -->
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)
 
 # Baroque Pearl Hoop Earrings Platform Set
 
@@ -81,7 +81,7 @@ Avoid: No stand, hand, ear, flowers, shell, card, packaging, harsh reflection, o
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -156,7 +156,7 @@ Avoid: No smoke, glitter, text, floating pearls, red metal, extra jewelry, or th
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -231,7 +231,7 @@ Avoid: No unfinished parts, pliers touching jewelry, glue, fingerprints, extra p
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -309,7 +309,7 @@ Avoid: No child, extra piercing, other jewelry, covered earring, distorted ear, 
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -384,10 +384,10 @@ Avoid: No real shell animal, sand, ocean cliché, text, flowers, extra pearl, or
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
 </details>
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)

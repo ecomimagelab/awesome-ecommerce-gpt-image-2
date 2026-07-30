@@ -10,7 +10,7 @@ const prompts = approvedPrompts();
 const data = buildIndex(loadPrompts());
 
 const REPO_URL = "https://github.com/ecomimagelab/ecommerce-gpt-image-prompts";
-const PIXPIX_URL = "https://www.pixpix.com/";
+const PIXPIX_URL = "https://www.pixpix.com/gpt-image-2?source=github";
 const SUBMIT_URL = `${REPO_URL}/issues/new?template=submit-prompt.yml`;
 const FEATURED_LIMIT = 6;
 const LATEST_LIMIT = 5;

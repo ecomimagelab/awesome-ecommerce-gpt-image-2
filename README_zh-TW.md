@@ -18,9 +18,9 @@
 
 ## ✨ 在 PixPix 中體驗
 
-[![ecommerce-gpt-image-prompts cover](assets/cover.png)](https://www.pixpix.com/)
+[![ecommerce-gpt-image-prompts cover](assets/cover.png)](https://www.pixpix.com/gpt-image-2?source=github)
 
-**[🚀 開啟 PixPix 立即創作 →](https://www.pixpix.com/)**
+**[🚀 開啟 PixPix 立即創作 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 將本庫任意提示詞複製到 PixPix，即可生成或編輯電商圖片和影片。
 
@@ -169,7 +169,7 @@ Avoid: No person, hand, desk, lamp, plant, second chair, pedestal, headrest, ext
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -245,7 +245,7 @@ Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -319,7 +319,7 @@ Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date wind
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -394,7 +394,7 @@ Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cut
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -468,7 +468,7 @@ Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra whe
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -550,7 +550,7 @@ Avoid: No person, hand, desk, lamp, plant, second chair, pedestal, headrest, ext
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -626,7 +626,7 @@ Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -700,7 +700,7 @@ Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date wind
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -775,7 +775,7 @@ Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cut
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -849,7 +849,7 @@ Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra whe
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -923,7 +923,7 @@ Avoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, 
 
 </details>
 
-**[🚀 立即體驗 →](https://www.pixpix.com/)**
+**[🚀 立即體驗 →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -1045,7 +1045,7 @@ Submit a prompt through the GitHub Issue form. Maintainers review attribution, r
 
 ## 致謝
 
-- [PixPix](https://www.pixpix.com/) — 每條提示詞統一連結的即時創作入口。
+- [PixPix](https://www.pixpix.com/gpt-image-2?source=github) — 每條提示詞統一連結的即時創作入口。
 - [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) — 本 GitHub-first 提示詞庫的展示形式參考。
 - [Open-source visual research](docs/VISUAL_RESEARCH.md)
 
@@ -1059,6 +1059,6 @@ Submit a prompt through the GitHub Issue form. Maintainers review attribution, r
 
 ---
 
-**[🚀 在 PixPix 中體驗](https://www.pixpix.com/)** • **[提交新提示詞](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ 為倉庫加 Star](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
+**[🚀 在 PixPix 中體驗](https://www.pixpix.com/gpt-image-2?source=github)** • **[提交新提示詞](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ 為倉庫加 Star](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
 
 本 README 由程式自動生成。最後更新： 2026-07-30T00:00:00.000Z

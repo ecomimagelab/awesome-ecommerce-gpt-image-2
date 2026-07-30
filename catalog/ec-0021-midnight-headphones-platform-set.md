@@ -1,6 +1,6 @@
 <!-- AUTO-GENERATED FILE. EDIT data/prompts/*.json OR scripts/generate-readmes.mjs INSTEAD. -->
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)
 
 # Midnight Headphones Platform Set
 
@@ -70,7 +70,7 @@ Create one ultra-photorealistic portrait 4:5 catalog photograph of a fictional u
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -134,7 +134,7 @@ Create one dramatic ultra-photorealistic portrait 4:5 feature image of the same 
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -198,9 +198,9 @@ Create one portrait 4:5 social-native photorealistic campaign frame of one adult
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)

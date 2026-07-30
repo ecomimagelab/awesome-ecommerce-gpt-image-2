@@ -1,6 +1,6 @@
 <!-- AUTO-GENERATED FILE. EDIT data/prompts/*.json OR scripts/generate-readmes.mjs INSTEAD. -->
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)
 
 # Graphite Magnetic Phone Mount Dashboard Feature
 
@@ -81,7 +81,7 @@ Avoid: No hand, person, road motion, navigation UI, fake interface, charging cab
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -145,7 +145,7 @@ Use case: catalog-image. Create an eBay automotive accessory catalog image, port
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -209,9 +209,9 @@ Use case: social-creative. Create a TikTok Shop automotive image, portrait 5:8, 
 
 </details>
 
-**[🚀 Try it now →](https://www.pixpix.com/)**
+**[🚀 Try it now →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
 
-[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
+[← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/gpt-image-2?source=github)

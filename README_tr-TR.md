@@ -18,9 +18,9 @@
 
 ## ✨ PixPix’te dene
 
-[![ecommerce-gpt-image-prompts cover](assets/cover.png)](https://www.pixpix.com/)
+[![ecommerce-gpt-image-prompts cover](assets/cover.png)](https://www.pixpix.com/gpt-image-2?source=github)
 
-**[🚀 PixPix’i aç ve şimdi oluştur →](https://www.pixpix.com/)**
+**[🚀 PixPix’i aç ve şimdi oluştur →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 Copy any prompt from this library into PixPix to create or edit e-commerce images and videos.
 
@@ -171,7 +171,7 @@ Avoid: No person, hand, desk, lamp, plant, second chair, pedestal, headrest, ext
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -249,7 +249,7 @@ Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -325,7 +325,7 @@ Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date wind
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -402,7 +402,7 @@ Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cut
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -478,7 +478,7 @@ Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra whe
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -562,7 +562,7 @@ Avoid: No person, hand, desk, lamp, plant, second chair, pedestal, headrest, ext
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -640,7 +640,7 @@ Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -716,7 +716,7 @@ Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date wind
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -793,7 +793,7 @@ Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cut
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -869,7 +869,7 @@ Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra whe
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -945,7 +945,7 @@ Avoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, 
 
 </details>
 
-**[🚀 Şimdi dene →](https://www.pixpix.com/)**
+**[🚀 Şimdi dene →](https://www.pixpix.com/gpt-image-2?source=github)**
 
 ---
 
@@ -1067,7 +1067,7 @@ Repository-authored content is licensed under [CC BY 4.0](LICENSE). Individual e
 
 ## Teşekkürler
 
-- [PixPix](https://www.pixpix.com/) — the immediate creation destination linked from every prompt entry.
+- [PixPix](https://www.pixpix.com/gpt-image-2?source=github) — the immediate creation destination linked from every prompt entry.
 - [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) — presentation benchmark for this GitHub-first library.
 - [Open-source visual research](docs/VISUAL_RESEARCH.md)
 
@@ -1081,6 +1081,6 @@ Repository-authored content is licensed under [CC BY 4.0](LICENSE). Individual e
 
 ---
 
-**[🚀 PixPix’te dene](https://www.pixpix.com/)** • **[Submit a New Prompt](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ Star this repo](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
+**[🚀 PixPix’te dene](https://www.pixpix.com/gpt-image-2?source=github)** • **[Submit a New Prompt](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts/issues/new?template=submit-prompt.yml)** • **[⭐ Star this repo](https://github.com/ecomimagelab/ecommerce-gpt-image-prompts)**
 
 This README is automatically generated. Last updated: 2026-07-30T00:00:00.000Z

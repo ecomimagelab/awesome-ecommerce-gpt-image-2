@@ -5,7 +5,7 @@ import {locales} from "./i18n.mjs";
 import {approvedPrompts} from "./lib/catalog.mjs";
 
 const root = process.cwd();
-const pixPixUrl = "https://www.pixpix.com/";
+const pixPixUrl = "https://www.pixpix.com/gpt-image-2?source=github";
 const prompts = approvedPrompts();
 const entryCount = prompts.reduce((sum, prompt) => sum + prompt.variants.length, 0);
 const featuredCount = Math.min(6, prompts.filter((prompt) => prompt.featured).length);
