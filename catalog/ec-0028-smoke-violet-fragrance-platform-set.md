@@ -6,7 +6,9 @@
 
 Moves one smoke-violet fragrance bottle through clean beauty retail, dark luxury launch, wet-stone DTC storytelling, social beauty, and a collectible Pinterest still life.
 
-> 5 production-ready prompts · Beauty and skincare · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Beauty and skincare · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0028-sephora-clean-catalog"></a>
 
@@ -203,9 +205,12 @@ Create one ultra-photorealistic portrait 5:8 Shopify fragrance hero photograph o
 
 ---
 
-<a id="prompt-ec-0028-instagram-evening-beauty"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Beauty and skincare — Smoke-Violet Fragrance Platform Set: INSTAGRAM EVENING BEAUTY
+<a id="bonus-ec-0028-instagram-evening-beauty"></a>
+
+### No. 1: Beauty and skincare — Smoke-Violet Fragrance Platform Set: INSTAGRAM EVENING BEAUTY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -268,9 +273,9 @@ Create one polished portrait 4:5 Instagram Shop beauty editorial featuring exact
 
 ---
 
-<a id="prompt-ec-0028-pinterest-scent-still-life"></a>
+<a id="bonus-ec-0028-pinterest-scent-still-life"></a>
 
-### No. 5: Beauty and skincare — Smoke-Violet Fragrance Platform Set: PINTEREST SCENT STILL LIFE
+### No. 2: Beauty and skincare — Smoke-Violet Fragrance Platform Set: PINTEREST SCENT STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -332,5 +337,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest fragrance sti
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

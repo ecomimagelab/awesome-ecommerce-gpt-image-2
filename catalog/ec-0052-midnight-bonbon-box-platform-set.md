@@ -6,7 +6,9 @@
 
 Preserves one twelve-piece midnight bonbon box across grocery catalog, dark DTC reveal, adult gifting, chocolatier craft, and bold Pinterest still life.
 
-> 5 production-ready prompts · Food and beverage · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Food and beverage · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0052-amazon-grocery-box-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No child, extra box, ribbon, logo clothing, distorted fingers, readable c
 
 ---
 
-<a id="prompt-ec-0052-tiktok-chocolatier-finish"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Food and beverage — Midnight Botanical Bonbon Box Platform Set: TIKTOK SHOP CHOCOLATIER FINISH
+<a id="bonus-ec-0052-tiktok-chocolatier-finish"></a>
+
+### No. 1: Food and beverage — Midnight Botanical Bonbon Box Platform Set: TIKTOK SHOP CHOCOLATIER FINISH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, bare hand touching food, extra fingers, more than twelve pieces
 
 ---
 
-<a id="prompt-ec-0052-pinterest-cobalt-cocoa"></a>
+<a id="bonus-ec-0052-pinterest-cobalt-cocoa"></a>
 
-### No. 5: Food and beverage — Midnight Botanical Bonbon Box Platform Set: PINTEREST COBALT COCOA
+### No. 2: Food and beverage — Midnight Botanical Bonbon Box Platform Set: PINTEREST COBALT COCOA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No loose chocolate, fruit, flowers, text, extra box, cropped grid, or sca
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

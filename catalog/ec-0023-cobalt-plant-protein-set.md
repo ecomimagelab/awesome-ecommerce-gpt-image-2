@@ -6,7 +6,9 @@
 
 Creates a claim-free wellness package system for marketplace clarity, kinetic training content, and a bright social breakfast recipe.
 
-> 3 production-ready prompts · Fitness and wellness · Published 2026-07-22
+> 3 primary previews · Fitness and wellness · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0023-amazon-claim-free-main-image"></a>
 
@@ -199,5 +201,6 @@ Create one refined portrait 4:5 social-commerce breakfast flat lay centered on t
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

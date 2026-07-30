@@ -6,7 +6,9 @@
 
 Preserves one cobalt carbon gravel bike across clean retail, technical studio, adult race action, misty DTC landscape, and desert sculpture.
 
-> 5 production-ready prompts · Cycling · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Cycling · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0048-amazon-sports-bike-side"></a>
 
@@ -233,9 +235,12 @@ Avoid: No child, missing helmet, extra cyclist, distorted limbs, warped wheel, l
 
 ---
 
-<a id="prompt-ec-0048-shopify-mist-forest"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Cycling — Cobalt Carbon Gravel Bike Platform Set: SHOPIFY MIST FOREST
+<a id="bonus-ec-0048-shopify-mist-forest"></a>
+
+### No. 1: Cycling — Cobalt Carbon Gravel Bike Platform Set: SHOPIFY MIST FOREST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No visible support, luggage, bottle, mud covering frame, extra bike, fog 
 
 ---
 
-<a id="prompt-ec-0048-pinterest-desert-sculpture"></a>
+<a id="bonus-ec-0048-pinterest-desert-sculpture"></a>
 
-### No. 5: Cycling — Cobalt Carbon Gravel Bike Platform Set: PINTEREST DESERT SCULPTURE
+### No. 2: Cycling — Cobalt Carbon Gravel Bike Platform Set: PINTEREST DESERT SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No rider, cactus touching bicycle, text, extra bike, water bottle, floati
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

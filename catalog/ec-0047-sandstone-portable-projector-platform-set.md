@@ -6,7 +6,9 @@
 
 Keeps one compact sandstone projector consistent across clean retail, feature lighting, architectural living, adult movie night, and outdoor Pinterest cinema.
 
-> 5 production-ready prompts · Consumer electronics · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Consumer electronics · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0047-amazon-projector-clean-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No people, television, readable screen, sofa clutter, candles, extra remo
 
 ---
 
-<a id="prompt-ec-0047-tiktok-adult-movie-night"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Consumer electronics — Sandstone Portable Projector Platform Set: TIKTOK SHOP MOVIE NIGHT
+<a id="bonus-ec-0047-tiktok-adult-movie-night"></a>
+
+### No. 1: Consumer electronics — Sandstone Portable Projector Platform Set: TIKTOK SHOP MOVIE NIGHT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No children, copyrighted film, readable subtitles, alcohol, phone screens
 
 ---
 
-<a id="prompt-ec-0047-pinterest-desert-cinema"></a>
+<a id="bonus-ec-0047-pinterest-desert-cinema"></a>
 
-### No. 5: Consumer electronics — Sandstone Portable Projector Platform Set: PINTEREST DESERT CINEMA
+### No. 2: Consumer electronics — Sandstone Portable Projector Platform Set: PINTEREST DESERT CINEMA
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No lens facing the viewer, no beam behind the projector, no sideways scre
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

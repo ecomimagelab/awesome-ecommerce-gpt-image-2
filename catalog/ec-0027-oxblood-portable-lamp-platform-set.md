@@ -6,7 +6,9 @@
 
 Preserves one oxblood-and-brass portable lamp across an Amazon Home listing, a blue-hour Shopify hero, and a sun-striped Pinterest interior.
 
-> 3 production-ready prompts · Home and furniture · Published 2026-07-22
+> 3 primary previews · Home and furniture · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0027-amazon-home-clean-catalog"></a>
 
@@ -202,5 +204,6 @@ Create one ultra-photorealistic portrait 5:8 Pinterest interior-editorial still 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

@@ -6,7 +6,9 @@
 
 Combines TikTok street energy, brutalist fashion detail, and a clean Shopify ghost-mannequin hero for the same jacket.
 
-> 3 production-ready prompts · Fashion · Published 2026-07-20
+> 3 primary previews · Fashion · Published 2026-07-20
+
+## Primary prompts
 
 <a id="prompt-ec-0002-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

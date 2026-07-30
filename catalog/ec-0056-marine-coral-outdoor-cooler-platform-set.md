@@ -6,7 +6,9 @@
 
 Preserves one rugged marine cooler across clean retail, ice-detail performance, rocky-shore DTC, adult camp lifestyle, and colorful tailgate still life.
 
-> 5 production-ready prompts · Outdoor gear · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Outdoor gear · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0056-amazon-cooler-clean-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No person, waves touching cooler, fish, boat, extra gear, text, open lid,
 
 ---
 
-<a id="prompt-ec-0056-instagram-adult-camp"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: INSTAGRAM ADULT CAMP
+<a id="bonus-ec-0056-instagram-adult-camp"></a>
+
+### No. 1: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: INSTAGRAM ADULT CAMP
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, alcohol, logo clothing, extra cooler, campfire near product, di
 
 ---
 
-<a id="prompt-ec-0056-pinterest-tailgate-color"></a>
+<a id="bonus-ec-0056-pinterest-tailgate-color"></a>
 
-### No. 5: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: PINTEREST TAILGATE COLOR
+### No. 2: Outdoor gear — Marine-and-Coral Outdoor Cooler Platform Set: PINTEREST TAILGATE COLOR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No vehicle logo, license plate, alcohol, extra cooler, food, text, open l
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

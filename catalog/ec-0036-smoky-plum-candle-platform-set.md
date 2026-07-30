@@ -6,7 +6,9 @@
 
 Builds a five-image home-fragrance story around one smoky-plum three-wick candle: white retail, hand-poured provenance, dark spa, flash-lit evening, and color-block Pinterest art.
 
-> 5 production-ready prompts · Home and furniture · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Home and furniture · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0036-amazon-home-candle-main"></a>
 
@@ -203,9 +205,12 @@ Create one cinematic ultra-photorealistic portrait 5:8 Shopify home-fragrance he
 
 ---
 
-<a id="prompt-ec-0036-instagram-evening-table"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Home and furniture — Smoky-Plum Candle Platform Set: INSTAGRAM SHOP EVENING TABLE
+<a id="bonus-ec-0036-instagram-evening-table"></a>
+
+### No. 1: Home and furniture — Smoky-Plum Candle Platform Set: INSTAGRAM SHOP EVENING TABLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -268,9 +273,9 @@ Create one polished ultra-photorealistic portrait 4:5 Instagram Shop evening-tab
 
 ---
 
-<a id="prompt-ec-0036-pinterest-plum-apricot-art"></a>
+<a id="bonus-ec-0036-pinterest-plum-apricot-art"></a>
 
-### No. 5: Home and furniture — Smoky-Plum Candle Platform Set: PINTEREST PLUM-APRICOT ART
+### No. 2: Home and furniture — Smoky-Plum Candle Platform Set: PINTEREST PLUM-APRICOT ART
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -332,5 +337,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest home-fragranc
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

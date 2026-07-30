@@ -6,7 +6,9 @@
 
 Creates a ceremonial luxury launch, an atelier craftsmanship macro, and a water-caustic editorial for one emerald ring.
 
-> 3 production-ready prompts · Jewelry · Published 2026-07-20
+> 3 primary previews · Jewelry · Published 2026-07-20
+
+## Primary prompts
 
 <a id="prompt-ec-0006-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: pristine clean jewelry surfaces; no smudges or f
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

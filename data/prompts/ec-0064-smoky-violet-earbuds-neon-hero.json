@@ -10,12 +10,30 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "consumer-electronics",
-  "useCases": ["social-ad"],
-  "styles": ["social-native", "cinematic", "dark-moody"],
-  "backgrounds": ["lifestyle-location"],
-  "platforms": ["tiktok-shop"],
-  "aspectRatios": ["4:5"],
-  "assetPurpose": "social-creative",
+  "useCases": [
+    "social-ad",
+    "catalog-image"
+  ],
+  "styles": [
+    "social-native",
+    "cinematic",
+    "dark-moody"
+  ],
+  "backgrounds": [
+    "lifestyle-location",
+    "soft-studio",
+    "dark-studio"
+  ],
+  "platforms": [
+    "tiktok-shop",
+    "best-buy",
+    "jd"
+  ],
+  "aspectRatios": [
+    "4:5",
+    "5:8"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing."
@@ -32,7 +50,9 @@
       "title": "TIKTOK SHOP NEON CREATOR DESK",
       "useCase": "social-ad",
       "assetPurpose": "social-creative",
-      "platforms": ["tiktok-shop"],
+      "platforms": [
+        "tiktok-shop"
+      ],
       "background": "lifestyle-location",
       "aspectRatio": "4:5",
       "prompt": "Use case: ads-marketing.\nAsset type: TikTok Shop vertical social-commerce hero, portrait 4:5.\nPrimary request: Create one ultra-photorealistic high-end campaign photograph for exactly one fictional unbranded pair of true-wireless earbuds and its open charging case.\nScene/backdrop: Use a dark creator desk at blue hour, a glossy cobalt acrylic surface, one soft electric-violet light ribbon in the distant background, restrained haze, and no other electronics.\nSubject: Show one open pebble-shaped charging case in translucent smoky-violet polycarbonate with a brushed-silver inner hinge and exactly two small pearl-white stemless earbuds seated correctly inside. Both earbuds must have clean mirrored geometry and physically plausible speaker openings. Add one subtle circular pool of magenta light beneath the case.\nStyle/medium: Use premium consumer-electronics photography with energetic social-native styling, realistic materials, and no cheap CGI appearance.\nComposition/framing: Use a low close three-quarter hero angle. Keep the complete case fully visible, centered slightly below the middle, filling roughly 55% of the frame, with generous dark negative space above and no cropped components.\nLighting/mood: Use cobalt edge light, magenta underglow, one precise white highlight on the lid rim, cinematic contrast, rich blacks, and commercially readable product detail.\nMaterials/textures: Render translucent polycarbonate, a satin-metal hinge, soft matte earbuds, glossy acrylic reflections, and clean condensation-free surfaces.\nProduct invariants: Preserve exactly one open case, one connected lid, one hinge, two charging wells, and two earbuds.\nConstraints: Both earbuds must be fully supported in their charging wells; the lid must connect through one plausible hinge; keep symmetric product geometry and no floating pieces or cables.\nAvoid: No hands, people, phone, laptop, extra earbuds, second case, warped hinge, melted plastic, duplicated parts, dirt, condensation, readable text, letters, numbers, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
@@ -43,15 +63,61 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "best-buy-clean-catalog",
+      "title": "BEST BUY CLEAN CATALOG",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "best-buy"
+      ],
+      "background": "soft-studio",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: catalog-image. Create a Best Buy premium electronics catalog image, portrait 4:5. Show exactly one open smoky-violet translucent charging case with exactly two pearl-white in-ear earbuds seated correctly in left and right charging wells. Preserve the oval case, transparent violet lid, brushed-silver inner rim and hinge, white bud shells, silicone tips, and black acoustic grilles. Use a seamless light cool-gray studio with no props. Center a three-quarter view with the whole connected lid and base visible and both charging wells readable. Use a neutral softbox, subtle lavender edge light, realistic materials, and grounded shadow. No extra bud, missing bud, detached lid, floating part, cable, phone, hand, text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/electronics-smoky-violet-earbuds/preview-2.png",
+        "alt": "Open smoky-violet charging case with two white earbuds on cool gray",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "jd-indigo-launch",
+      "title": "JD INDIGO LAUNCH",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "jd"
+      ],
+      "background": "dark-studio",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create a JD premium electronics launch image, portrait 5:8. Show exactly one open smoky-violet transparent charging case with exactly two pearl-white earbuds seated correctly in their wells. Preserve the oval translucent lid, brushed-silver inner rim and hinge, white shells, silicone tips, and black grilles. Place the case on one smoked-glass rectangular plinth against a deep graphite-to-indigo gradient with one restrained electric-cyan vertical light bar in the far background. Keep the whole connected case, lid, and both buds visible. Use sharp technical rim light, violet glass caustics, and a small cyan reflection. No extra bud, detached lid, cable, phone, hand, letters, readable text, logo, brand, watermark, clutter, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/electronics-smoky-violet-earbuds/preview-3.png",
+        "alt": "Smoky-violet earbuds case on a glass plinth with cyan launch lighting",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
   "source": {
     "type": "original",
     "url": null,
     "permission": "repository-authored",
     "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
-    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
   },
   "license": "CC-BY-4.0",
   "platformPolicy": {
@@ -60,7 +126,13 @@
     "reviewedAt": null,
     "sources": []
   },
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {

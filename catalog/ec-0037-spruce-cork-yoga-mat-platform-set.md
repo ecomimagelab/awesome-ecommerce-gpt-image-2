@@ -6,7 +6,9 @@
 
 Keeps one spruce natural-rubber yoga mat recognizable across white retail, architectural wellness, energetic studio movement, quiet home practice, and a desert Pinterest retreat.
 
-> 5 production-ready prompts · Fitness and wellness · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Fitness and wellness · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0037-amazon-sports-mat-main"></a>
 
@@ -203,9 +205,12 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop fitness frame
 
 ---
 
-<a id="prompt-ec-0037-xiaohongshu-sunrise-stretch"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: XIAOHONGSHU SUNRISE STRETCH
+<a id="bonus-ec-0037-xiaohongshu-sunrise-stretch"></a>
+
+### No. 1: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: XIAOHONGSHU SUNRISE STRETCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -268,9 +273,9 @@ Create one calm ultra-photorealistic portrait 4:5 Xiaohongshu home-wellness imag
 
 ---
 
-<a id="prompt-ec-0037-pinterest-desert-retreat"></a>
+<a id="bonus-ec-0037-pinterest-desert-retreat"></a>
 
-### No. 5: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: PINTEREST DESERT RETREAT
+### No. 2: Fitness and wellness — Spruce-and-Cork Yoga Mat Platform Set: PINTEREST DESERT RETREAT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -332,5 +337,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest wellness-retr
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

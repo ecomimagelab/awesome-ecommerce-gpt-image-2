@@ -6,7 +6,9 @@
 
 A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.
 
-> 1 production-ready prompts · Home and furniture · Published 2026-07-29
+> 3 primary previews · Home and furniture · Published 2026-07-29
+
+## Primary prompts
 
 <a id="prompt-ec-0068-shopify-colorful-bathroom"></a>
 
@@ -83,5 +85,134 @@ Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf,
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+<a id="prompt-ec-0068-amazon-home-empty-main"></a>
+
+### No. 2: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: AMAZON HOME EMPTY MAIN IMAGE
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Amazon Home](https://img.shields.io/badge/Platform-Amazon_Home-6857ff)
+
+#### Description
+
+A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.
+
+**Marketplace main image · Amazon Home · 4:5**
+
+#### Prompt
+
+```text
+Use case: marketplace-main-image. Create an Amazon Home main image, portrait 4:5. Show exactly one empty rolling storage cart with matte olive-green tubular frame, exactly three shallow rectangular trays with rounded corners, two raised loop handles, four straight legs, and exactly four burnt-orange caster wheels attached at the leg bottoms. Use pure #FFFFFF with no props. Center a front three-quarter view, showing the complete cart from handle tops to all wheels and all three trays. Use a neutral studio softbox, fine powder-coat texture, and soft grounding shadow. Keep the frame level and physically connected. No contents, person, extra wheel, missing tray, bent frame, lettering, logo, brand, watermark, collage, or border.
+```
+
+#### Generated previews
+
+##### Image 1
+
+![Empty olive three-tier rolling cart with four orange casters on white](../assets/prompts/home-olive-storage-cart/preview-2.png)
+
+#### Details
+
+- **Author:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Source:** Original creation for this repository
+- **Published:** 2026-07-29
+- **Languages:** en
+- **Platforms:** Amazon Home
+- **License:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Home and furniture | Marketplace main image | 4:5 |
+
+- **Styles:** Architectural, Quiet living, Editorial
+- **Backgrounds:** Pure white
+- **Asset purpose:** Marketplace main image
+- **Input requirements:** No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront.
+- **Product invariants:**
+  - Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.
+  - Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.
+  - Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous.
+- **Negative constraints:** No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](../docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0068](../data/prompts/ec-0068-olive-three-tier-cart-bathroom.json)
+
+</details>
+
+**[🚀 Try it now →](https://www.pixpix.com/)**
+
+---
+
+<a id="prompt-ec-0068-pinterest-cobalt-utility-nook"></a>
+
+### No. 3: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: PINTEREST COBALT UTILITY NOOK
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+
+#### Description
+
+A design-led Shopify home-organization hero featuring a structurally complete olive steel cart with three trays and four orange caster wheels in a rose-and-burgundy bathroom.
+
+**Lifestyle scene · Pinterest · 5:8**
+
+#### Prompt
+
+```text
+Use case: lifestyle-scene. Create a Pinterest home-organization image, portrait 5:8. Show exactly one olive-green three-tier rolling cart with two loop handles, four legs, and four attached burnt-orange caster wheels. Place it in a cobalt-blue utility nook with a pale-peach terrazzo floor. Style the trays neatly with folded ivory towels, rolled sage towels, two blank amber pump bottles, and one wooden body brush; keep every item contained in a tray. Show the full cart from handles to all four wheels in a front three-quarter view with clean architectural negative space. Use crisp afternoon sun, graphic shadow, and a refined olive-cobalt-apricot palette. No person, labels, readable text, logo, brand, watermark, extra wheel, bent frame, collage, or border.
+```
+
+#### Generated previews
+
+##### Image 1
+
+![Olive three-tier cart organized with towels and amber bottles in a cobalt nook](../assets/prompts/home-olive-storage-cart/preview-3.png)
+
+#### Details
+
+- **Author:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **Source:** Original creation for this repository
+- **Published:** 2026-07-29
+- **Languages:** en
+- **Platforms:** Pinterest
+- **License:** CC-BY-4.0
+
+<details>
+<summary><strong>Production details, product invariants, and provenance</strong></summary>
+
+| Mode | Industry | Use cases | Aspect ratio |
+|---|---|---|---|
+| `text-to-image` | Home and furniture | Lifestyle scene | 5:8 |
+
+- **Styles:** Architectural, Quiet living, Editorial
+- **Backgrounds:** Home interior
+- **Asset purpose:** Branded hero
+- **Input requirements:** No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront.
+- **Product invariants:**
+  - Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.
+  - Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.
+  - Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous.
+- **Negative constraints:** No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
+
+**Provenance and rights**
+
+- Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed.
+- Original prompt and generated preview created for this repository; no external preview asset is included.
+- [visual-research](../docs/VISUAL_RESEARCH.md)
+- **Platform-policy status:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **Product collection:** [ec-0068](../data/prompts/ec-0068-olive-three-tier-cart-bathroom.json)
+
+</details>
+
+**[🚀 Try it now →](https://www.pixpix.com/)**
+
+---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

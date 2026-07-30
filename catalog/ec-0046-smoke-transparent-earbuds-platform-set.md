@@ -6,7 +6,9 @@
 
 Preserves one smoke-transparent earbud set across clean electronics retail, technical detail, dark launch, adult commute, and refractive still life.
 
-> 5 production-ready prompts · Consumer electronics · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Consumer electronics · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0046-amazon-electronics-open-case"></a>
 
@@ -233,9 +235,12 @@ Avoid: No neon text, smoke cloud, extra case, floating product, gemstones, gold 
 
 ---
 
-<a id="prompt-ec-0046-instagram-adult-subway"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: INSTAGRAM ADULT SUBWAY
+<a id="bonus-ec-0046-instagram-adult-subway"></a>
+
+### No. 1: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: INSTAGRAM ADULT SUBWAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No second earbud inside the case, no third earbud, no two occupied cradle
 
 ---
 
-<a id="prompt-ec-0046-pinterest-ice-refraction"></a>
+<a id="bonus-ec-0046-pinterest-ice-refraction"></a>
 
-### No. 5: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: PINTEREST ICE REFRACTION
+### No. 2: Consumer electronics — Smoke-Transparent Wireless Earbuds Platform Set: PINTEREST ICE REFRACTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No real melting ice, water on electronics, extra bud, text, floating case
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

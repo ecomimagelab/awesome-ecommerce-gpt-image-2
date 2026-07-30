@@ -10,12 +10,31 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "jewelry",
-  "useCases": ["on-model"],
-  "styles": ["handmade-tactile", "editorial", "luxury-premium"],
-  "backgrounds": ["lifestyle-location"],
-  "platforms": ["etsy"],
-  "aspectRatios": ["5:8"],
-  "assetPurpose": "social-creative",
+  "useCases": [
+    "on-model",
+    "catalog-image",
+    "social-ad"
+  ],
+  "styles": [
+    "handmade-tactile",
+    "editorial",
+    "luxury-premium"
+  ],
+  "backgrounds": [
+    "lifestyle-location",
+    "soft-studio",
+    "graphic-set"
+  ],
+  "platforms": [
+    "etsy",
+    "farfetch",
+    "pinterest"
+  ],
+  "aspectRatios": [
+    "5:8",
+    "4:5"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded design; when adapting it, provide owned jewelry photography and an approved model reference."
@@ -32,7 +51,9 @@
       "title": "ETSY ARTISAN PROFILE",
       "useCase": "on-model",
       "assetPurpose": "social-creative",
-      "platforms": ["etsy"],
+      "platforms": [
+        "etsy"
+      ],
       "background": "lifestyle-location",
       "aspectRatio": "5:8",
       "prompt": "Use case: photorealistic-natural.\nAsset type: Etsy artisan-jewelry listing lifestyle image, portrait 5:8.\nPrimary request: Create one ultra-photorealistic refined editorial side-profile portrait that clearly showcases exactly one fictional handmade pearl-drop earring worn by one adult woman. The jewelry is sold as a pair, but the photograph intentionally displays only the near-side earring.\nSubject: Show one adult woman in her early thirties in a clean right-facing side profile. The near-side left ear is fully visible from helix to earlobe. Her far ear and far-side earring are completely outside the camera view. Short dark curly hair is tucked securely behind the visible ear. Preserve natural skin texture, a calm expression, and anatomically plausible face, jaw, neck, ear, and shoulder.\nJewelry: Show exactly one visible earring: one tiny irregular hammered-gold stud inserted through the visible earlobe, connected by one small gold loop to one baroque freshwater pearl drop. The attachment and gravity must be physically plausible.\nWardrobe: Use a simple square-neck charcoal linen top, with no necklace and no other jewelry.\nScene/backdrop: Use a muted terracotta plaster wall with a soft arched window shadow and no furniture or props.\nStyle/medium: Create an elevated independent-designer editorial portrait that feels tactile and intimate, with subtle film grain, realistic pores, and fine hair.\nComposition/framing: Use a vertical 5:8 shoulder-up tight side profile. The subject faces right; place the visible ear and earring near the upper central third and render them tack sharp. Keep the entire earring unobstructed and show no hands.\nLighting/mood: Use warm late-afternoon side light with soft fill, luminous pearl nacre, a controlled gold highlight, and quiet artisanal luxury.\nMaterials/textures: Render real skin, individual curly hair strands, hammered recycled-gold texture, organic pearl nacre, woven linen, and limewashed plaster.\nProduct invariants: Preserve exactly one visible stud, one connector loop, one pearl, one earring, and one fully visible ear; keep the far ear and other earring completely outside the frame.\nConstraints: The earring must attach through the visible earlobe; keep facial, ear, jaw, neck, and shoulder anatomy natural; avoid plastic skin.\nAvoid: No second earring, floating jewelry, earring on cheek or jaw, extra ear, malformed ear, duplicated pearl, asymmetrical jaw, twisted neck, fused hair and earring, hands, necklace, rings, headwear, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
@@ -43,15 +64,61 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "farfetch-pair-catalog",
+      "title": "FARFETCH PAIR CATALOG",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "farfetch"
+      ],
+      "background": "soft-studio",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: catalog-image. Create a Farfetch luxury jewelry catalog image, portrait 4:5. Show exactly one matching pair—exactly two complete earrings—off-model. Each earring has one small hammered round yellow-gold stud, one tiny circular connector ring, and one irregular luminous white baroque pearl drop with organic asymmetry. Arrange the two earrings parallel on a seamless warm-ivory background, fronts visible, not touching, with complete silhouettes. Use centered close macro framing, generous clean margin, a large diffused softbox, crisp pearl nacre, restrained gold highlights, and very soft contact shadows. No model, ear, hand, necklace, extra pearl, gemstone, lettering, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/jewelry-baroque-pearl-profile/preview-2.png",
+        "alt": "Matching pair of hammered gold and baroque pearl drop earrings on ivory",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-oxblood-pedestal",
+      "title": "PINTEREST OXBLOOD PEDESTAL",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "graphic-set",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create a Pinterest luxury jewelry campaign image, portrait 5:8. Show exactly one complete earring off-model on a small oxblood-red lacquer pedestal against warm terracotta. The earring consists of one hammered round yellow-gold stud, one connector ring, and one irregular luminous white baroque pearl. Keep the full earring sharply focused with sophisticated close-macro scale and large clean negative space. Use narrow warm sunlight plus soft fill to reveal gold texture and pearly nacre. No model, ear, face, hand, second earring, loose pearl, flower, chain, readable text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/jewelry-baroque-pearl-profile/preview-3.png",
+        "alt": "Single hammered gold and baroque pearl earring on an oxblood pedestal",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
   "source": {
     "type": "original",
     "url": null,
     "permission": "repository-authored",
     "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
-    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
   },
   "license": "CC-BY-4.0",
   "platformPolicy": {
@@ -60,7 +127,13 @@
     "reviewedAt": null,
     "sources": []
   },
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {

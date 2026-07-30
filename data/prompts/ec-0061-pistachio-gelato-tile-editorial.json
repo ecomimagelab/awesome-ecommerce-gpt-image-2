@@ -11,7 +11,8 @@
   "mode": "text-to-image",
   "category": "food-and-beverage",
   "useCases": [
-    "social-ad"
+    "social-ad",
+    "catalog-image"
   ],
   "styles": [
     "food-editorial",
@@ -19,15 +20,20 @@
     "social-native"
   ],
   "backgrounds": [
-    "natural-material"
+    "natural-material",
+    "lifestyle-location",
+    "graphic-set"
   ],
   "platforms": [
-    "doordash"
+    "doordash",
+    "deliveroo",
+    "pinterest"
   ],
   "aspectRatios": [
-    "4:5"
+    "4:5",
+    "5:8"
   ],
-  "assetPurpose": "social-creative",
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item."
@@ -56,6 +62,44 @@
         "alt": "Three scoops of pistachio gelato on sunlit celadon tiles",
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "deliveroo-night-counter",
+      "title": "DELIVEROO NIGHT COUNTER",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "deliveroo"
+      ],
+      "background": "lifestyle-location",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: food-listing. Create a Deliveroo premium dessert listing, portrait 4:5. Show exactly one open deep-plum blank paper gelato tub with a thin cream rim and exactly three pistachio-green scoops, natural scoop ridges, fine nut flecks, and slight realistic edge melting. Place it on a dark burgundy stone cafe counter against a softly blurred cobalt tile wall. Add exactly one small brushed-steel teaspoon at right and exactly five shelled pistachio kernels in one separated foreground row. Use a low close three-quarter view with the entire tub visible and all three scoops countable. Light with warm amber from above and a cool cobalt rim. No hand, person, extra or missing scoop, second tub, cone, wafer, fruit, flowers, napkin, sauce, readable text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/food-pistachio-gelato/preview-2.png",
+        "alt": "Three-scoop pistachio gelato tub with spoon and five kernels on a burgundy counter",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-cobalt-tile",
+      "title": "PINTEREST COBALT TILE",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "graphic-set",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create a Pinterest dessert macro editorial, portrait 5:8. Show exactly one open deep-plum blank paper tub with a thin cream rim and exactly three pistachio-green gelato scoops with natural ridges, nut flecks, and gentle edge melting. Place it on one cobalt handmade-tile ledge against a pale-apricot wall. Add exactly one long silver spoon and exactly six separated shelled pistachio kernels, all visible and countable. Keep the complete tub and all three scoops visible with clean apricot negative space above. Use crisp afternoon sun, a deep geometric shadow, and saturated plum-pistachio-cobalt color. No hand, person, extra scoop, second tub, cone, wafer, fruit, flower, readable text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/food-pistachio-gelato/preview-3.png",
+        "alt": "Three-scoop pistachio gelato on cobalt tile against an apricot wall",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
       }
     }
   ],
@@ -87,7 +131,7 @@
     "rights": "reviewed",
     "promptQuality": "reviewed",
     "previewQuality": "reviewed",
-    "reviewedAt": "2026-07-29"
+    "reviewedAt": "2026-07-30"
   },
   "featured": true,
   "publishedAt": "2026-07-29",

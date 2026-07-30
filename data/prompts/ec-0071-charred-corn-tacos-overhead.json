@@ -10,12 +10,30 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "food-and-beverage",
-  "useCases": ["catalog-image"],
-  "styles": ["food-editorial", "bright-playful", "editorial"],
-  "backgrounds": ["natural-material"],
-  "platforms": ["deliveroo"],
-  "aspectRatios": ["4:5"],
-  "assetPurpose": "catalog-image",
+  "useCases": [
+    "catalog-image",
+    "social-ad"
+  ],
+  "styles": [
+    "food-editorial",
+    "bright-playful",
+    "editorial"
+  ],
+  "backgrounds": [
+    "natural-material",
+    "soft-studio",
+    "graphic-set"
+  ],
+  "platforms": [
+    "deliveroo",
+    "doordash",
+    "pinterest"
+  ],
+  "aspectRatios": [
+    "4:5",
+    "5:8"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional menu item; use approved restaurant photography and verify the actual ingredients when adapting it to a live listing."
@@ -32,7 +50,9 @@
       "title": "DELIVEROO SUMMER OVERHEAD",
       "useCase": "catalog-image",
       "assetPurpose": "catalog-image",
-      "platforms": ["deliveroo"],
+      "platforms": [
+        "deliveroo"
+      ],
       "background": "natural-material",
       "aspectRatio": "4:5",
       "prompt": "Use case: photorealistic-natural.\nAsset type: Deliveroo premium food listing image, portrait 4:5.\nPrimary request: Create one ultra-photorealistic overhead food-editorial photograph of exactly three gourmet charred-corn tacos prepared for one premium delivery listing.\nFood: Show exactly three small blue-corn tortillas arranged in a loose diagonal. Each taco contains charred sweet-corn kernels, a thin avocado fan, crumbled white cheese, pickled-red-onion ribbons, a small cilantro sprig, and one restrained swipe of smoky orange chile crema. Keep ingredients fresh, edible, and naturally imperfect.\nScene/backdrop: Place one matte deep-aubergine ceramic serving plate on a pale blush stone tabletop. Include exactly one small lime wedge beside the tacos and one folded cobalt linen napkin partly entering the upper corner. Add no cutlery, drink, or packaging.\nStyle/medium: Use sophisticated restaurant-delivery photography with vibrant food-editorial color, realistic portioning, and appetizing texture.\nComposition/framing: Use a portrait 4:5 true overhead view. Keep the full plate visible; tacos do not overlap; all three tacos and the single lime wedge remain clearly countable; preserve balanced negative space for app cropping.\nLighting/mood: Use hard-but-diffused summer window light casting one crisp diagonal shadow, fresh high contrast, natural saturation, and no greasy shine.\nMaterials/textures: Render blistered blue-corn tortillas, lightly charred corn, creamy avocado, crumbly cheese, translucent onion, glossy ceramic, fine stone grain, and woven linen.\nProduct invariants: Preserve exactly three tacos, one plate, one lime wedge, and one napkin; every taco retains the specified ingredient structure.\nConstraints: Keep the food physically edible, realistically scaled, fresh, and in contact with the plate; no ingredient floats outside plausible placement and no artificial steam effect.\nAvoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cutlery, beverage, delivery box, spilled filling, raw meat, inedible decoration, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
@@ -43,16 +63,82 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "doordash-ivory-platter",
+      "title": "DOORDASH IVORY PLATTER",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "doordash"
+      ],
+      "background": "soft-studio",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: food-listing. Create a DoorDash premium restaurant listing, portrait 4:5. Show exactly three charcoal-blue corn-tortilla tacos. Each taco contains charred yellow corn, neat avocado slices, pink pickled onion, crumbled white cheese, one cilantro sprig, and restrained burnt-orange creamy sauce. Arrange all three open tacos in a diagonal row on one matte warm-ivory oval plate and add exactly one lime wedge at the plate edge. Use a pale warm-gray stone background with no cloth or props. Frame high at three-quarter view so the complete plate and all three tacos are visible and countable. Use bright diffused daylight and fresh realistic food texture. No hand, person, extra taco, bowl, cutlery, napkin, text, logo, brand, watermark, spill, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/food-charred-corn-tacos/preview-2.png",
+        "alt": "Three charred corn tacos and one lime wedge on a warm-ivory platter",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-cobalt-platter",
+      "title": "PINTEREST COBALT PLATTER",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "graphic-set",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create a Pinterest late-night food editorial, portrait 5:8. Show exactly three charcoal-blue corn-tortilla tacos, each with charred yellow corn, avocado fan, pink pickled onion, crumbled white cheese, cilantro, and burnt-orange creamy sauce. Arrange the three tacos on one glossy cobalt oval platter on a saturated oxblood-red tabletop. Add exactly one lime wedge and no other props. Use a near-overhead diagonal composition with the complete platter and all three tacos visible and countable. Light with direct on-camera flash plus one warm side light for crisp glossy highlights. No hand, person, extra taco, bowl, cutlery, napkin, text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/food-charred-corn-tacos/preview-3.png",
+        "alt": "Three charred corn tacos on a cobalt platter over an oxblood-red table",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
-  "source": {"type": "original", "url": null, "permission": "repository-authored", "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.", "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
   "license": "CC-BY-4.0",
-  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {
-    "zh": {"title": "炙烤玉米塔可夏日俯拍图", "description": "面向 Deliveroo 的鲜明俯拍菜单图，精确展示三份蓝玉米塔可、一角青柠以及炙烤玉米、牛油果、奶酪、红洋葱和辣椒酱。"}
+    "zh": {
+      "title": "炙烤玉米塔可夏日俯拍图",
+      "description": "面向 Deliveroo 的鲜明俯拍菜单图，精确展示三份蓝玉米塔可、一角青柠以及炙烤玉米、牛油果、奶酪、红洋葱和辣椒酱。"
+    }
   }
 }

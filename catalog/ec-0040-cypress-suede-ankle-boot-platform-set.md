@@ -6,7 +6,9 @@
 
 Carries one cypress suede ankle-boot pair through clean retail, brutalist editorial, night street movement, artisan detail, and a graphic saved-look still life.
 
-> 5 production-ready prompts · Footwear · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Footwear · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0040-amazon-fashion-clean-pair"></a>
 
@@ -233,9 +235,12 @@ Avoid: No child, extra feet, twisted ankle, hidden boot, logo clothing, puddle c
 
 ---
 
-<a id="prompt-ec-0040-shopify-suede-atelier"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Footwear — Cypress Suede Ankle Boot Platform Set: SHOPIFY SUEDE ATELIER
+<a id="bonus-ec-0040-shopify-suede-atelier"></a>
+
+### No. 1: Footwear — Cypress Suede Ankle Boot Platform Set: SHOPIFY SUEDE ATELIER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No cobbler hands, glue, loose sole, excess tools, text, damage, or extra 
 
 ---
 
-<a id="prompt-ec-0040-pinterest-rust-cobalt-still"></a>
+<a id="bonus-ec-0040-pinterest-rust-cobalt-still"></a>
 
-### No. 5: Footwear — Cypress Suede Ankle Boot Platform Set: PINTEREST RUST COBALT STILL
+### No. 2: Footwear — Cypress Suede Ankle Boot Platform Set: PINTEREST RUST COBALT STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No model, flowers, bag, text, duplicate boot, levitation, or paper edge c
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

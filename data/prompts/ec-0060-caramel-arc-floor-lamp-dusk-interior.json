@@ -11,7 +11,8 @@
   "mode": "text-to-image",
   "category": "home-and-furniture",
   "useCases": [
-    "lifestyle-scene"
+    "lifestyle-scene",
+    "catalog-image"
   ],
   "styles": [
     "architectural",
@@ -19,15 +20,19 @@
     "quiet-living"
   ],
   "backgrounds": [
-    "home-interior"
+    "home-interior",
+    "pure-white"
   ],
   "platforms": [
-    "wayfair"
+    "wayfair",
+    "amazon-home",
+    "pinterest"
   ],
   "aspectRatios": [
-    "5:8"
+    "5:8",
+    "4:5"
   ],
-  "assetPurpose": "branded-hero",
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp."
@@ -56,6 +61,44 @@
         "alt": "Caramel arc floor lamp illuminating a cobalt chair at dusk",
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "amazon-home-clean-catalog",
+      "title": "AMAZON HOME CLEAN CATALOG",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "amazon-home"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: catalog-image. Create an Amazon Home catalog image, portrait 4:5, of exactly one floor lamp. Preserve one pale-travertine cylindrical base, one continuous slender smoked-chrome arc rising from the base, one glossy burnt-caramel dome shade connected at the arc end, and one warm-ivory inner reflector. Use a seamless warm-white cyclorama with no furniture or props. Show the full lamp from base bottom to arc apex and complete shade in a centered three-quarter view with generous margins. Use a broad softbox, narrow chrome edge light, controlled caramel reflection, one believable warm downward pool, and a soft grounding shadow. No detached shade, broken arc, bent stem, floating base, cord, switch, readable text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-caramel-arc-floor-lamp/preview-2.png",
+        "alt": "Caramel arc floor lamp isolated in a warm-white studio",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-reading-corner",
+      "title": "PINTEREST READING CORNER",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "branded-hero",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "home-interior",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: lifestyle-scene. Create a Pinterest interior editorial, portrait 5:8, featuring exactly one caramel arc floor lamp. Preserve the pale-travertine cylindrical base, continuous smoked-chrome arc, glossy burnt-caramel dome shade, warm-ivory inner reflector, proportions, and all physical connections. Set it in a pale-sage plaster reading corner with a burgundy floor, one low cream-boucle lounge chair, and one plain closed cobalt book on the seat. Show the entire lamp from base to arc and shade; the chair stays secondary and never blocks the lamp. Use late-morning side sun, one long arched shadow, soft warm lamp glow, and refined color-blocked interior-magazine styling. No person, hand, second lamp, table, plant, vase, artwork, detached shade, broken arc, cord, text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-caramel-arc-floor-lamp/preview-3.png",
+        "alt": "Caramel arc lamp in a sage, burgundy, cobalt, and cream reading corner",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
       }
     }
   ],
@@ -87,7 +130,7 @@
     "rights": "reviewed",
     "promptQuality": "reviewed",
     "previewQuality": "reviewed",
-    "reviewedAt": "2026-07-29"
+    "reviewedAt": "2026-07-30"
   },
   "featured": true,
   "publishedAt": "2026-07-29",

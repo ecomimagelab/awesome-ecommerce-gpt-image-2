@@ -6,7 +6,9 @@
 
 Keeps one forged pruning shear consistent across retail, blacksmith provenance, rose-garden detail, adult gardening action, and organized tool flat lay.
 
-> 5 production-ready prompts · Garden and planters · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Garden and planters · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0057-amazon-garden-shears-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No human hand, blood, thorn touching handle, extra tool, open blade beyon
 
 ---
 
-<a id="prompt-ec-0057-tiktok-adult-gardener"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Garden and planters — Blackened-Steel Pruning Shears Platform Set: TIKTOK SHOP ADULT GARDENER
+<a id="bonus-ec-0057-tiktok-adult-gardener"></a>
+
+### No. 1: Garden and planters — Blackened-Steel Pruning Shears Platform Set: TIKTOK SHOP ADULT GARDENER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, bare fingers near blade, extra fingers, severed thick branch, l
 
 ---
 
-<a id="prompt-ec-0057-pinterest-tool-flatlay"></a>
+<a id="bonus-ec-0057-pinterest-tool-flatlay"></a>
 
-### No. 5: Garden and planters — Blackened-Steel Pruning Shears Platform Set: PINTEREST TOOL FLAT LAY
+### No. 2: Garden and planters — Blackened-Steel Pruning Shears Platform Set: PINTEREST TOOL FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No text tag, extra tool, soil covering blade, gloves, flowers, duplicate 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

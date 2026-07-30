@@ -6,7 +6,9 @@
 
 Preserves one jade refillable cream jar through Sephora catalog, wet-stone DTC, dark luxury, adult skincare ritual, and botanical Pinterest color.
 
-> 5 production-ready prompts · Beauty and skincare · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Beauty and skincare · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0044-sephora-clean-jar"></a>
 
@@ -233,9 +235,12 @@ Avoid: No Chinese characters, gold dragon motif, smoke, extra lid, floating jar,
 
 ---
 
-<a id="prompt-ec-0044-instagram-adult-skin-ritual"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Beauty and skincare — Jade Refill Face Cream Platform Set: INSTAGRAM ADULT SKIN RITUAL
+<a id="bonus-ec-0044-instagram-adult-skin-ritual"></a>
+
+### No. 1: Beauty and skincare — Jade Refill Face Cream Platform Set: INSTAGRAM ADULT SKIN RITUAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No third hand, extra hand, extra fingers, child, cream near eye, distorte
 
 ---
 
-<a id="prompt-ec-0044-pinterest-fern-apricot"></a>
+<a id="bonus-ec-0044-pinterest-fern-apricot"></a>
 
-### No. 5: Beauty and skincare — Jade Refill Face Cream Platform Set: PINTEREST FERN APRICOT
+### No. 2: Beauty and skincare — Jade Refill Face Cream Platform Set: PINTEREST FERN APRICOT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No leaf touching product, botanical ingredient claim, extra refill, model
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

@@ -6,7 +6,9 @@
 
 Uses translucent resin and machined brass to distinguish a clean retail macro, an Etsy maker story, and an intimate rain-day writing ritual.
 
-> 3 production-ready prompts · Stationery and office · Published 2026-07-22
+> 3 primary previews · Stationery and office · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0025-tmall-luxury-catalog"></a>
 
@@ -199,5 +201,6 @@ Create one intimate portrait 5:8 photorealistic desk scene showing the same fict
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

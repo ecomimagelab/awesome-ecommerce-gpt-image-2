@@ -6,7 +6,9 @@
 
 Keeps one oat modular stroller consistent across clean retail, architectural DTC, adult-parent city use, safe fold demonstration, and park lifestyle.
 
-> 5 production-ready prompts · Toys and kids · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Toys and kids · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0055-amazon-stroller-clean-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No visible child face, extra stroller, phone use, stairs, traffic, distor
 
 ---
 
-<a id="prompt-ec-0055-tiktok-safe-fold-demo"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Toys and kids — Oat Modular Stroller Platform Set: TIKTOK SHOP SAFE FOLD DEMO
+<a id="bonus-ec-0055-tiktok-safe-fold-demo"></a>
+
+### No. 1: Toys and kids — Oat Modular Stroller Platform Set: TIKTOK SHOP SAFE FOLD DEMO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, extra fingers, unsafe pinch, detached parts, floating arrows, l
 
 ---
 
-<a id="prompt-ec-0055-pinterest-park-still"></a>
+<a id="bonus-ec-0055-pinterest-park-still"></a>
 
-### No. 5: Toys and kids — Oat Modular Stroller Platform Set: PINTEREST PARK STILL
+### No. 2: Toys and kids — Oat Modular Stroller Platform Set: PINTEREST PARK STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No child, parent, picnic props, extra stroller, flowers in basket, text, 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

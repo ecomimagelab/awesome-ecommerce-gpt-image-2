@@ -10,12 +10,31 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "fitness-and-wellness",
-  "useCases": ["lifestyle-scene"],
-  "styles": ["outdoor-performance", "cinematic", "editorial"],
-  "backgrounds": ["lifestyle-location"],
-  "platforms": ["decathlon"],
-  "aspectRatios": ["5:8"],
-  "assetPurpose": "social-creative",
+  "useCases": [
+    "lifestyle-scene",
+    "main-image",
+    "social-ad"
+  ],
+  "styles": [
+    "outdoor-performance",
+    "cinematic",
+    "editorial"
+  ],
+  "backgrounds": [
+    "lifestyle-location",
+    "pure-white",
+    "dark-studio"
+  ],
+  "platforms": [
+    "decathlon",
+    "amazon",
+    "instagram-shop"
+  ],
+  "aspectRatios": [
+    "5:8",
+    "4:5"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign."
@@ -32,7 +51,9 @@
       "title": "DECATHLON STUDIO SQUAT",
       "useCase": "lifestyle-scene",
       "assetPurpose": "social-creative",
-      "platforms": ["decathlon"],
+      "platforms": [
+        "decathlon"
+      ],
       "background": "lifestyle-location",
       "aspectRatio": "5:8",
       "prompt": "Use case: ads-marketing.\nAsset type: Decathlon vertical fitness social creative, portrait 5:8.\nPrimary request: Create one ultra-photorealistic dynamic training photograph featuring exactly one healthy adult athlete using exactly one fictional unbranded adjustable kettlebell.\nSubject: Show one athletic adult woman in her late twenties performing a controlled two-handed goblet squat, holding one matte cobalt kettlebell securely at chest height by its broad handle. The kettlebell has a compact rounded body, one continuous dark handle, and a narrow apricot adjustment ring, with no numbers, labels, or display.\nPose/anatomy: Keep the full body visible from head to shoes, feet planted shoulder-width, knees aligned over toes, neutral straight spine, elbows pointing down, both hands clearly gripping the same handle, five fingers per hand where visible, balanced weight, and natural shoulder and hip alignment.\nWardrobe: Use a simple rust-red performance tank, deep navy leggings, and plain off-white trainers with no visible logos.\nScene/backdrop: Use a raw concrete training studio with one cobalt floor lane, tall frosted windows, faint chalk haze, and no other equipment or people.\nStyle/medium: Use premium performance-campaign photography with authentic exertion and restrained commercial retouching.\nComposition/framing: Use a vertical 5:8 low three-quarter view. Keep the complete athlete and kettlebell uncropped, place the product near the central third, use strong diagonal window light, and preserve generous headroom.\nLighting/mood: Use cool daylight with warm skin highlights, crisp sculptural shadows, and controlled energy.\nMaterials/textures: Render realistic skin pores and subtle perspiration, matte powder-coated metal, a ribbed rubber ring, technical fabric, and concrete grain.\nProduct invariants: Preserve one person, one kettlebell, one continuous handle, one apricot ring, two arms, two hands, two legs, and two feet.\nConstraints: Keep all joints, fingers, grip, posture, floor contact, and product geometry anatomically and mechanically plausible.\nAvoid: No extra finger, missing finger, fused hand, extra limb, twisted wrist, bent kettlebell handle, floating weight, impossible squat, cropped feet, other equipment, mirror reflection, readable text, brand, logo, trademark, watermark, collage, frame, or border.",
@@ -43,15 +64,61 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "amazon-clean-main",
+      "title": "AMAZON CLEAN MAIN IMAGE",
+      "useCase": "main-image",
+      "assetPurpose": "main-image",
+      "platforms": [
+        "amazon"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: marketplace-main-image. Create an Amazon fitness main image, portrait 4:5, showing exactly one freestanding kettlebell. Preserve a matte deep-cobalt rounded body, wide continuous charcoal-black handle, one narrow burnt-orange band around the lower shoulder, flat stable base, and compact proportions. Use a pure #FFFFFF seamless background with no props. Center a front three-quarter view with the full silhouette and handle opening visible, generous margins, and about 75% frame fill. Use a neutral large softbox, fine powder-coat texture, controlled edge highlights, and soft grounding shadow. The handle must connect symmetrically at two points. No person, hand, extra weight, dumbbell, mat, lettering, weight number, logo, brand, watermark, broken handle, floating object, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/fitness-cobalt-kettlebell/preview-2.png",
+        "alt": "Cobalt kettlebell with black handle and orange band isolated on white",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "instagram-concrete-hero",
+      "title": "INSTAGRAM CONCRETE HERO",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "instagram-shop"
+      ],
+      "background": "dark-studio",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create an Instagram premium fitness product still, portrait 5:8. Show exactly one complete kettlebell with matte deep-cobalt body, continuous charcoal-black handle connected at two points, thin burnt-orange band, and flat base. Place it alone on a charcoal rubber floor against a raw concrete wall with a cobalt diagonal floor stripe. Use a low heroic three-quarter view with the whole handle and base visible and generous dark negative space. Light with hard side light, subtle cool background haze, and a warm orange edge. No person, hands, body parts, extra equipment, second weight, readable text, number, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/fitness-cobalt-kettlebell/preview-3.png",
+        "alt": "Cobalt kettlebell in a dramatic concrete gym product still",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
   "source": {
     "type": "original",
     "url": null,
     "permission": "repository-authored",
     "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
-    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
   },
   "license": "CC-BY-4.0",
   "platformPolicy": {
@@ -60,7 +127,13 @@
     "reviewedAt": null,
     "sources": []
   },
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {

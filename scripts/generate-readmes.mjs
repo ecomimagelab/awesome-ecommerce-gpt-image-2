@@ -14,6 +14,7 @@ const PIXPIX_URL = "https://www.pixpix.com/";
 const SUBMIT_URL = `${REPO_URL}/issues/new?template=submit-prompt.yml`;
 const FEATURED_LIMIT = 6;
 const LATEST_LIMIT = 5;
+const PRIMARY_PREVIEW_LIMIT = 3;
 const CATALOG_DIR = "catalog";
 
 const escapeTable = (value) => String(value).replaceAll("|", "\\|").replaceAll("\n", " ");
@@ -48,7 +49,13 @@ const featuredEntries = entries
   .filter((entry) => entry.prompt.featured
     && entry.variant.id === (entry.prompt.featuredVariantId ?? entry.prompt.variants[0].id))
   .slice(0, FEATURED_LIMIT);
-const latestEntries = entries.slice(0, LATEST_LIMIT);
+const latestEntries = [...prompts]
+  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id))
+  .slice(0, LATEST_LIMIT)
+  .map((prompt) => {
+    const variantIndex = Math.max(0, prompt.variants.findIndex((variant) => variant.id === (prompt.featuredVariantId ?? prompt.variants[0].id)));
+    return {prompt, variant: prompt.variants[variantIndex], variantIndex};
+  });
 const featuredKeys = new Set(featuredEntries.map(entryKey));
 
 const extraStrings = {
@@ -340,7 +347,10 @@ function renderCatalogTable(locale) {
       const previewCell = preview
         ? `[![${escapeHtml(preview.alt)}](${preview.after})](${href})`
         : "—";
-      return `| ${previewCell} | [**${escapeTable(localized.title)}**](${href})<br>${escapeTable(prompt.publishedAt)} | ${escapeTable(label("categories", prompt.category, locale))} | **${prompt.variants.length}** |`;
+      const primaryCount = Math.min(PRIMARY_PREVIEW_LIMIT, prompt.variants.length);
+      const bonusCount = Math.max(0, prompt.variants.length - primaryCount);
+      const promptCount = `**${primaryCount}**${bonusCount ? `<br>+${bonusCount}` : ""}`;
+      return `| ${previewCell} | [**${escapeTable(localized.title)}**](${href})<br>${escapeTable(prompt.publishedAt)} | ${escapeTable(label("categories", prompt.category, locale))} | ${promptCount} |`;
     }),
   ].join("\n");
 }
@@ -349,6 +359,18 @@ function renderCollection(prompt) {
   const locale = locales.find((item) => item.code === "en") ?? locales[0];
   const localized = localizedPrompt(prompt, locale);
   const promptEntries = prompt.variants.map((variant, variantIndex) => ({prompt, variant, variantIndex}));
+  const primaryEntries = promptEntries.slice(0, PRIMARY_PREVIEW_LIMIT);
+  const extraEntries = promptEntries.slice(PRIMARY_PREVIEW_LIMIT);
+  const extraSection = extraEntries.length
+    ? [
+        "<details>",
+        `<summary><strong>More platform examples (${extraEntries.length})</strong></summary>`,
+        "",
+        renderEntryList(extraEntries, locale, "bonus", false, "../"),
+        "</details>",
+        "",
+      ].join("\n")
+    : "";
   return [
     "<!-- AUTO-GENERATED FILE. EDIT data/prompts/*.json OR scripts/generate-readmes.mjs INSTEAD. -->",
     "",
@@ -358,9 +380,12 @@ function renderCollection(prompt) {
     "",
     localized.description,
     "",
-    `> ${prompt.variants.length} production-ready prompts · ${label("categories", prompt.category, locale)} · Published ${prompt.publishedAt}`,
+    `> ${primaryEntries.length} primary previews${extraEntries.length ? ` · ${extraEntries.length} additional platform examples` : ""} · ${label("categories", prompt.category, locale)} · Published ${prompt.publishedAt}`,
     "",
-    renderEntryList(promptEntries, locale, "prompt", false, "../"),
+    "## Primary prompts",
+    "",
+    renderEntryList(primaryEntries, locale, "prompt", false, "../"),
+    extraSection,
     `[← Back to the main library](../README.md) · [Try in PixPix](${PIXPIX_URL})`,
     "",
   ].join("\n");

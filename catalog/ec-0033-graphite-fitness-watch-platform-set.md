@@ -6,7 +6,9 @@
 
 Carries one graphite fitness watch through marketplace catalog, technical retail, night performance, creator running, and studio-fashion commerce.
 
-> 5 production-ready prompts · Consumer electronics · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Consumer electronics · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0033-amazon-sports-main-image"></a>
 
@@ -203,9 +205,12 @@ Create one cinematic ultra-photorealistic portrait 5:8 night-performance campaig
 
 ---
 
-<a id="prompt-ec-0033-tiktok-runner-wrist"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Consumer electronics — Graphite Fitness Watch Platform Set: TIKTOK SHOP RUNNER WRIST
+<a id="bonus-ec-0033-tiktok-runner-wrist"></a>
+
+### No. 1: Consumer electronics — Graphite Fitness Watch Platform Set: TIKTOK SHOP RUNNER WRIST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -268,9 +273,9 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop running frame
 
 ---
 
-<a id="prompt-ec-0033-instagram-coral-fashion"></a>
+<a id="bonus-ec-0033-instagram-coral-fashion"></a>
 
-### No. 5: Consumer electronics — Graphite Fitness Watch Platform Set: INSTAGRAM SHOP CORAL FASHION
+### No. 2: Consumer electronics — Graphite Fitness Watch Platform Set: INSTAGRAM SHOP CORAL FASHION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -332,5 +337,7 @@ Create one polished ultra-photorealistic portrait 4:5 Instagram Shop studio-fash
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

@@ -10,12 +10,28 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "garden-and-planters",
-  "useCases": ["lifestyle-scene"],
-  "styles": ["architectural", "natural-organic", "editorial"],
-  "backgrounds": ["outdoor-location"],
-  "platforms": ["pinterest"],
-  "aspectRatios": ["5:8"],
-  "assetPurpose": "social-creative",
+  "useCases": [
+    "lifestyle-scene",
+    "main-image"
+  ],
+  "styles": [
+    "architectural",
+    "natural-organic",
+    "editorial"
+  ],
+  "backgrounds": [
+    "outdoor-location",
+    "pure-white"
+  ],
+  "platforms": [
+    "pinterest",
+    "amazon-home"
+  ],
+  "aspectRatios": [
+    "5:8",
+    "4:5"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded planter; use owned product and plant photography when adapting it to real inventory."
@@ -32,7 +48,9 @@
       "title": "PINTEREST BRUTALIST COURTYARD",
       "useCase": "lifestyle-scene",
       "assetPurpose": "social-creative",
-      "platforms": ["pinterest"],
+      "platforms": [
+        "pinterest"
+      ],
       "background": "outdoor-location",
       "aspectRatio": "5:8",
       "prompt": "Use case: photorealistic-natural.\nAsset type: Pinterest home-and-garden save-worthy editorial, portrait 5:8.\nPrimary request: Create one ultra-photorealistic architectural lifestyle photograph featuring exactly one fictional unbranded sculptural self-watering planter and one healthy dwarf olive tree.\nProduct design: Show one large low cylindrical planter in matte terracotta-red fiberstone with a wide softly rounded rim, one narrow cobalt-blue recessed water-level channel around the lower third, and one single continuous low circular pedestal base fully supporting the planter. The pedestal is an unbroken ring, not individual feet. Show no logo, pattern, text, saucer, wheel, leg, foot, or visible plastic insert.\nPlant: Show exactly one young dwarf olive tree emerging from dark clean soil, with one natural trunk that branches plausibly into a compact airy crown of narrow silver-green leaves. Add no fruit, flower, second trunk, or exposed root.\nScene/backdrop: Use a sunlit brutalist courtyard with pale sand-colored board-formed concrete walls, a cobalt tiled floor, and one rounded arch opening revealing a soft peach sky. Add no furniture, person, or other plant.\nStyle/medium: Use elevated architectural garden editorial, save-worthy color blocking, warm Mediterranean modernism, and realistic photographic materials rather than CGI.\nComposition/framing: Use a portrait 5:8 low eye-level view. Show the complete planter, the entire continuous circular pedestal base, soil surface, entire trunk, and full tree crown with breathing room. Place the planter in the lower third and the crown through the middle.\nLighting/mood: Use clear late-afternoon sun creating sculptural leaf shadows, controlled highlights, terracotta-cobalt-silver-green harmony, and a calm premium atmosphere.\nMaterials/textures: Render matte fiberstone pores, a recessed glazed channel, dry clean soil, real bark, individual olive leaves, board-formed concrete, and handmade tiles.\nProduct invariants: Preserve exactly one planter, one tree, one trunk, one cobalt channel, and one continuous ring pedestal; keep the planter continuous, base fully grounded, and plant naturally rooted.\nConstraints: Branches and leaves grow plausibly; the tree does not merge with the wall; the complete product and circular base remain commercially readable.\nAvoid: No person, hand, second plant, extra planter, fruit, flower, exposed root, floating leaf cluster, malformed trunk, separate foot, leg, wheel, saucer, watering can, chair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
@@ -43,16 +61,82 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "amazon-home-empty-main",
+      "title": "AMAZON HOME EMPTY MAIN IMAGE",
+      "useCase": "main-image",
+      "assetPurpose": "main-image",
+      "platforms": [
+        "amazon-home"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: marketplace-main-image. Create an Amazon garden main image, portrait 4:5. Show exactly one empty large cylindrical planter with matte burnt-terracotta mineral finish, thick rounded top rim, straight sides, a low stepped base ring, and one narrow inset cobalt-blue band running continuously around the lower body. Use pure #FFFFFF with no props. Center a front three-quarter view slightly above the rim so the empty interior is visible; keep the full planter and base in frame with generous margins. Use neutral softbox light, truthful porous ceramic texture, and a soft grounding shadow. No plant, soil, second pot, saucer, hand, text, logo, brand, watermark, warped ellipse, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/garden-terracotta-olive-planter/preview-2.png",
+        "alt": "Empty terracotta cylindrical planter with cobalt inset band on white",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-cobalt-courtyard",
+      "title": "PINTEREST COBALT COURTYARD",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "branded-hero",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "outdoor-location",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: lifestyle-scene. Create a Pinterest architectural garden image, portrait 5:8. Show exactly one large cylindrical planter and one mature olive tree. Preserve the planter's burnt-terracotta mineral body, thick rounded rim, low stepped base, and continuous cobalt-blue inset band. Use one believable olive trunk branching naturally into a balanced canopy of narrow silvery-green leaves. Set it on a burgundy courtyard floor against a deep-cobalt limewash wall with one large pale-sand circular opening. Show the full planter and full canopy with clean negative space. Use late-afternoon Mediterranean sun and one crisp botanical shadow. No person, second pot, extra tree, chair, text, logo, brand, watermark, broken branches, floating leaves, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/garden-terracotta-olive-planter/preview-3.png",
+        "alt": "Mature olive tree in a terracotta and cobalt planter in a graphic courtyard",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
-  "source": {"type": "original", "url": null, "permission": "repository-authored", "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.", "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
   "license": "CC-BY-4.0",
-  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {
-    "zh": {"title": "陶土红橄榄树花器粗野主义庭院图", "description": "面向 Pinterest 的高收藏感花园编辑图，展示陶土红纤维石花器、钴蓝水位槽、连续环形底座和自然扎根的矮生橄榄树。"}
+    "zh": {
+      "title": "陶土红橄榄树花器粗野主义庭院图",
+      "description": "面向 Pinterest 的高收藏感花园编辑图，展示陶土红纤维石花器、钴蓝水位槽、连续环形底座和自然扎根的矮生橄榄树。"
+    }
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-07-29T00:00:00.000Z",
+  "updatedAt": "2026-07-30T00:00:00.000Z",
   "promptCount": 73,
-  "variantCount": 250,
+  "variantCount": 281,
   "prompts": [
     {
       "$schema": "../schema.json",
@@ -2571,7 +2571,8 @@
       "category": "beauty",
       "useCases": [
         "branded-hero",
-        "social-ad"
+        "social-ad",
+        "catalog-image"
       ],
       "styles": [
         "luxury-premium",
@@ -2580,11 +2581,13 @@
       ],
       "backgrounds": [
         "natural-material",
-        "dark-studio"
+        "dark-studio",
+        "soft-studio"
       ],
       "platforms": [
         "shopify",
-        "instagram-shop"
+        "instagram-shop",
+        "sephora"
       ],
       "aspectRatios": [
         "5:8"
@@ -2639,6 +2642,25 @@
             "license": "CC-BY-4.0",
             "provenance": "The Before image was generated for this repository; the After image was produced by editing that local source with the recorded GPT Image 2 prompt."
           }
+        },
+        {
+          "id": "sephora-clean-catalog",
+          "title": "SEPHORA CLEAN CATALOG",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "sephora"
+          ],
+          "background": "soft-studio",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: precise-object-edit.\nAsset type: Sephora premium skincare catalog image, portrait 5:8.\nInput images: Image 1 is the product identity reference.\nPrimary request: Recreate only the exact serum bottle from Image 1 in a new clean Sephora catalog set. Remove the original water arc, water surface, and reflection completely.\nProduct invariants: Preserve the same squat rounded-square clear optical-glass bottle, pale celadon liquid level, heavy clear base, satin warm-ivory pipette cap with rounded bulb, blank rectangular ivory label, bottle proportions, label placement, glass thickness, and celadon color. Do not add or alter any product feature.\nScene/backdrop: Seamless warm-ivory to very-pale-celadon studio gradient, one low frosted-glass circular plinth, no props.\nComposition/framing: Centered front three-quarter view, full bottle and pipette visible, product fills about 72% of a vertical 5:8 frame, generous clean margins.\nLighting/mood: Large overhead softbox, precise glass-edge highlight, faint celadon bounce, realistic contact shadow, clinical-luxury polish.\nConstraints: Human comparison with Image 1 is required; change only the set and lighting; keep the bottle identity exact.\nAvoid: Water, splash, reflection pool, flower, leaf, stone, hand, person, second bottle, readable text, letters, logo, brand, watermark, distorted label, changed cap, changed liquid, cheap CGI, collage, or border.",
+          "sample": {
+            "before": "assets/prompts/beauty-serum/preview-1.png",
+            "after": "assets/prompts/serum-product-edit/after-sephora-catalog.png",
+            "alt": "Celadon serum bottle faithfully edited into a clean pale Sephora catalog set",
+            "license": "CC-BY-4.0",
+            "provenance": "The reference image was generated for this repository; this preview was produced by editing that local source with the recorded prompt and visually reviewed."
+          }
         }
       ],
       "author": {
@@ -2660,7 +2682,7 @@
       "license": "CC-BY-4.0",
       "platformPolicy": {
         "status": "design-guidance-only",
-        "note": "Shopify and Instagram Shop identify the intended creative treatment only; the images do not claim guaranteed platform or advertising approval.",
+        "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
         "reviewedAt": null,
         "sources": []
       },
@@ -2669,7 +2691,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-22"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-22",
@@ -9940,7 +9962,9 @@
       "mode": "text-to-image",
       "category": "beauty",
       "useCases": [
-        "on-model"
+        "on-model",
+        "main-image",
+        "social-ad"
       ],
       "styles": [
         "editorial",
@@ -9948,15 +9972,20 @@
         "bright-playful"
       ],
       "backgrounds": [
-        "outdoor-location"
+        "outdoor-location",
+        "pure-white",
+        "natural-material"
       ],
       "platforms": [
-        "sephora"
+        "sephora",
+        "amazon",
+        "pinterest"
       ],
       "aspectRatios": [
-        "5:8"
+        "5:8",
+        "4:5"
       ],
-      "assetPurpose": "social-creative",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU."
@@ -9986,6 +10015,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-white-main",
+          "title": "AMAZON WHITE MAIN IMAGE",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon beauty main image, portrait 4:5. Show exactly one closed sunscreen stick: a warm-ivory rounded rectangular tube, matte coral cap, thin brushed-silver collar, compact proportions, and completely blank surfaces. Use a pure #FFFFFF seamless background with no horizon or props. Place the single product upright at a subtle three-quarter angle, complete silhouette centered, about 75% frame fill, generous white margin, and no crop. Use a neutral large softbox, crisp but soft grounding shadow, controlled silver highlight, and accurate ivory and coral color. No hand, person, pool, water, second product, open cap, floating cap, label, text, logo, trademark, watermark, color cast, warped tube, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/beauty-coral-sunscreen-stick/preview-2.png",
+            "alt": "Single coral-capped ivory sunscreen stick isolated on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-mineral-still",
+          "title": "PINTEREST MINERAL STILL LIFE",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "natural-material",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create a Pinterest skincare still life, portrait 5:8. Show exactly one closed sunscreen stick with a warm-ivory rounded rectangular tube, matte coral cap, thin brushed-silver collar, blank surfaces, and compact proportions. Place it upright on one small pale-travertine block on a cobalt handmade-tile ledge against warm peach limewash. Frame a narrow curved band of late-afternoon sun across the set, with crisp geometric shadow and vivid coral-cobalt contrast. Keep the full product visible in the lower central third with architectural negative space above. No person, hand, pool, water, second product, loose cap, flower, leaf, shell, fruit, label, letters, logo, trademark, watermark, malformed tube, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/beauty-coral-sunscreen-stick/preview-3.png",
+            "alt": "Coral-capped sunscreen stick in a cobalt tile and travertine still life",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10016,7 +10083,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10040,7 +10107,8 @@
       "mode": "text-to-image",
       "category": "home-and-furniture",
       "useCases": [
-        "lifestyle-scene"
+        "lifestyle-scene",
+        "catalog-image"
       ],
       "styles": [
         "architectural",
@@ -10048,15 +10116,19 @@
         "quiet-living"
       ],
       "backgrounds": [
-        "home-interior"
+        "home-interior",
+        "pure-white"
       ],
       "platforms": [
-        "wayfair"
+        "wayfair",
+        "amazon-home",
+        "pinterest"
       ],
       "aspectRatios": [
-        "5:8"
+        "5:8",
+        "4:5"
       ],
-      "assetPurpose": "branded-hero",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded product; supply owned product photography when adapting the scene to an existing lamp."
@@ -10086,6 +10158,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-home-clean-catalog",
+          "title": "AMAZON HOME CLEAN CATALOG",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "amazon-home"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: catalog-image. Create an Amazon Home catalog image, portrait 4:5, of exactly one floor lamp. Preserve one pale-travertine cylindrical base, one continuous slender smoked-chrome arc rising from the base, one glossy burnt-caramel dome shade connected at the arc end, and one warm-ivory inner reflector. Use a seamless warm-white cyclorama with no furniture or props. Show the full lamp from base bottom to arc apex and complete shade in a centered three-quarter view with generous margins. Use a broad softbox, narrow chrome edge light, controlled caramel reflection, one believable warm downward pool, and a soft grounding shadow. No detached shade, broken arc, bent stem, floating base, cord, switch, readable text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/home-caramel-arc-floor-lamp/preview-2.png",
+            "alt": "Caramel arc floor lamp isolated in a warm-white studio",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-reading-corner",
+          "title": "PINTEREST READING CORNER",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "home-interior",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: lifestyle-scene. Create a Pinterest interior editorial, portrait 5:8, featuring exactly one caramel arc floor lamp. Preserve the pale-travertine cylindrical base, continuous smoked-chrome arc, glossy burnt-caramel dome shade, warm-ivory inner reflector, proportions, and all physical connections. Set it in a pale-sage plaster reading corner with a burgundy floor, one low cream-boucle lounge chair, and one plain closed cobalt book on the seat. Show the entire lamp from base to arc and shade; the chair stays secondary and never blocks the lamp. Use late-morning side sun, one long arched shadow, soft warm lamp glow, and refined color-blocked interior-magazine styling. No person, hand, second lamp, table, plant, vase, artwork, detached shade, broken arc, cord, text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/home-caramel-arc-floor-lamp/preview-3.png",
+            "alt": "Caramel arc lamp in a sage, burgundy, cobalt, and cream reading corner",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10116,7 +10226,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10140,7 +10250,8 @@
       "mode": "text-to-image",
       "category": "food-and-beverage",
       "useCases": [
-        "social-ad"
+        "social-ad",
+        "catalog-image"
       ],
       "styles": [
         "food-editorial",
@@ -10148,15 +10259,20 @@
         "social-native"
       ],
       "backgrounds": [
-        "natural-material"
+        "natural-material",
+        "lifestyle-location",
+        "graphic-set"
       ],
       "platforms": [
-        "doordash"
+        "doordash",
+        "deliveroo",
+        "pinterest"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "social-creative",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded food product; replace the package specification with approved brand assets when adapting it to a real menu item."
@@ -10186,6 +10302,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "deliveroo-night-counter",
+          "title": "DELIVEROO NIGHT COUNTER",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "deliveroo"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: food-listing. Create a Deliveroo premium dessert listing, portrait 4:5. Show exactly one open deep-plum blank paper gelato tub with a thin cream rim and exactly three pistachio-green scoops, natural scoop ridges, fine nut flecks, and slight realistic edge melting. Place it on a dark burgundy stone cafe counter against a softly blurred cobalt tile wall. Add exactly one small brushed-steel teaspoon at right and exactly five shelled pistachio kernels in one separated foreground row. Use a low close three-quarter view with the entire tub visible and all three scoops countable. Light with warm amber from above and a cool cobalt rim. No hand, person, extra or missing scoop, second tub, cone, wafer, fruit, flowers, napkin, sauce, readable text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/food-pistachio-gelato/preview-2.png",
+            "alt": "Three-scoop pistachio gelato tub with spoon and five kernels on a burgundy counter",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-cobalt-tile",
+          "title": "PINTEREST COBALT TILE",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "graphic-set",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create a Pinterest dessert macro editorial, portrait 5:8. Show exactly one open deep-plum blank paper tub with a thin cream rim and exactly three pistachio-green gelato scoops with natural ridges, nut flecks, and gentle edge melting. Place it on one cobalt handmade-tile ledge against a pale-apricot wall. Add exactly one long silver spoon and exactly six separated shelled pistachio kernels, all visible and countable. Keep the complete tub and all three scoops visible with clean apricot negative space above. Use crisp afternoon sun, a deep geometric shadow, and saturated plum-pistachio-cobalt color. No hand, person, extra scoop, second tub, cone, wafer, fruit, flower, readable text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/food-pistachio-gelato/preview-3.png",
+            "alt": "Three-scoop pistachio gelato on cobalt tile against an apricot wall",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10216,7 +10370,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10240,7 +10394,9 @@
       "mode": "text-to-image",
       "category": "automotive-accessories",
       "useCases": [
-        "feature-callout"
+        "feature-callout",
+        "catalog-image",
+        "social-ad"
       ],
       "styles": [
         "technical",
@@ -10248,15 +10404,19 @@
         "dark-moody"
       ],
       "backgrounds": [
-        "lifestyle-location"
+        "lifestyle-location",
+        "soft-studio"
       ],
       "platforms": [
-        "amazon"
+        "amazon",
+        "ebay",
+        "tiktok-shop"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "secondary-image",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount."
@@ -10286,6 +10446,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "ebay-clean-studio",
+          "title": "EBAY CLEAN STUDIO",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "ebay"
+          ],
+          "background": "soft-studio",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: catalog-image. Create an eBay automotive accessory catalog image, portrait 4:5. Show exactly one complete magnetic phone-mount assembly: a circular matte-graphite magnetic face with thin burnt-orange silicone ring, satin-aluminum ball joint and tapered support stem, low black adhesive base, and exactly one graphite smartphone centered on the face with a plain inactive black screen. Use a seamless very-light cool-gray studio with one low oval shadow and no props. Frame a close centered three-quarter view with the entire phone, face, joint, stem, and base visible. Make every connection mechanically plausible and the base grounded. No car, dashboard, hand, person, cable, second mount, vent clip, suction cup, floating phone, missing joint, readable UI, text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/automotive-graphite-phone-mount/preview-2.png",
+            "alt": "Complete graphite magnetic phone mount and blank phone on light gray",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "tiktok-parked-night",
+          "title": "TIKTOK SHOP PARKED NIGHT",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "tiktok-shop"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create a TikTok Shop automotive image, portrait 5:8, in a premium parked-car night cockpit. Show one circular matte-graphite mount face with thin burnt-orange ring, one satin-aluminum ball-joint arm, one low black dashboard base, and one centered graphite phone with an inactive black screen. Keep all connections fully visible and mechanically plausible. Use a deep-indigo windshield, restrained red-orange ambient dashboard line, and subtle city bokeh, with no occupants. Frame from the passenger side so the entire phone and complete mount mechanism are visible. Use crisp flash on the product balanced with moody indigo cabin light. No driver, passenger, hand, road motion, navigation UI, cable, vent clip, second device, readable text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/automotive-graphite-phone-mount/preview-3.png",
+            "alt": "Graphite phone mount with blank phone in a parked indigo night cockpit",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10316,7 +10514,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10340,7 +10538,8 @@
       "mode": "text-to-image",
       "category": "pet-supplies",
       "useCases": [
-        "lifestyle-scene"
+        "lifestyle-scene",
+        "main-image"
       ],
       "styles": [
         "quiet-living",
@@ -10348,15 +10547,19 @@
         "editorial"
       ],
       "backgrounds": [
-        "home-interior"
+        "home-interior",
+        "pure-white"
       ],
       "platforms": [
-        "chewy"
+        "chewy",
+        "amazon",
+        "pinterest"
       ],
       "aspectRatios": [
-        "5:8"
+        "5:8",
+        "4:5"
       ],
-      "assetPurpose": "social-creative",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing."
@@ -10386,6 +10589,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-empty-main",
+          "title": "AMAZON EMPTY MAIN IMAGE",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon pet-supplies main image, portrait 4:5, showing exactly one empty orthopedic dog bed. Preserve the low rectangular silhouette, four rounded sand-colored oatmeal-boucle bolsters, one recessed moss-green quilted cushion, narrow rust-orange piping, corner proportions, and cushion depth. Use a pure #FFFFFF seamless studio with no props. Center a front three-quarter view with the complete bed and all four corners visible, about 78% frame fill, and generous margin. Use a neutral overhead softbox, truthful boucle detail, and soft grounding shadow. No dog, cat, person, hand, toy, blanket, bowl, extra bed, broken bolster, floating cushion, zipper, label, readable text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/pet-sand-orthopedic-dog-bed/preview-2.png",
+            "alt": "Empty sand boucle orthopedic dog bed isolated on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-sage-nook",
+          "title": "PINTEREST SAGE PET NOOK",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "home-interior",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: lifestyle-scene. Create a Pinterest pet-interior editorial, portrait 5:8. Show exactly one orthopedic dog bed with four sand oatmeal-boucle bolsters, a recessed moss-green quilted cushion, narrow rust-orange piping, and correct rectangular proportions. Place it in a pale-sage limewash nook with a cobalt painted floor and one warm sun patch. Include exactly one healthy adult tan whippet lying naturally in a relaxed sphinx pose: normal head-neck-shoulder connection, two visible parallel forelegs, two naturally tucked hind legs, anatomically correct paws, and one visible tail curving beside the body. Show the full bed and full dog. No extra limb, merged paw, missing leg, twisted spine, floating body, human, hand, toy, blanket, bowl, second bed, text, logo, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/pet-sand-orthopedic-dog-bed/preview-3.png",
+            "alt": "Healthy adult whippet resting naturally on an orthopedic bed in a sage and cobalt nook",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10416,7 +10657,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10440,7 +10681,8 @@
       "mode": "text-to-image",
       "category": "consumer-electronics",
       "useCases": [
-        "social-ad"
+        "social-ad",
+        "catalog-image"
       ],
       "styles": [
         "social-native",
@@ -10448,15 +10690,20 @@
         "dark-moody"
       ],
       "backgrounds": [
-        "lifestyle-location"
+        "lifestyle-location",
+        "soft-studio",
+        "dark-studio"
       ],
       "platforms": [
-        "tiktok-shop"
+        "tiktok-shop",
+        "best-buy",
+        "jd"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "social-creative",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real electronics listing."
@@ -10486,6 +10733,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "best-buy-clean-catalog",
+          "title": "BEST BUY CLEAN CATALOG",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "best-buy"
+          ],
+          "background": "soft-studio",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: catalog-image. Create a Best Buy premium electronics catalog image, portrait 4:5. Show exactly one open smoky-violet translucent charging case with exactly two pearl-white in-ear earbuds seated correctly in left and right charging wells. Preserve the oval case, transparent violet lid, brushed-silver inner rim and hinge, white bud shells, silicone tips, and black acoustic grilles. Use a seamless light cool-gray studio with no props. Center a three-quarter view with the whole connected lid and base visible and both charging wells readable. Use a neutral softbox, subtle lavender edge light, realistic materials, and grounded shadow. No extra bud, missing bud, detached lid, floating part, cable, phone, hand, text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-smoky-violet-earbuds/preview-2.png",
+            "alt": "Open smoky-violet charging case with two white earbuds on cool gray",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "jd-indigo-launch",
+          "title": "JD INDIGO LAUNCH",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "jd"
+          ],
+          "background": "dark-studio",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create a JD premium electronics launch image, portrait 5:8. Show exactly one open smoky-violet transparent charging case with exactly two pearl-white earbuds seated correctly in their wells. Preserve the oval translucent lid, brushed-silver inner rim and hinge, white shells, silicone tips, and black grilles. Place the case on one smoked-glass rectangular plinth against a deep graphite-to-indigo gradient with one restrained electric-cyan vertical light bar in the far background. Keep the whole connected case, lid, and both buds visible. Use sharp technical rim light, violet glass caustics, and a small cyan reflection. No extra bud, detached lid, cable, phone, hand, letters, readable text, logo, brand, watermark, clutter, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/electronics-smoky-violet-earbuds/preview-3.png",
+            "alt": "Smoky-violet earbuds case on a glass plinth with cyan launch lighting",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10516,7 +10801,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10540,7 +10825,9 @@
       "mode": "text-to-image",
       "category": "jewelry",
       "useCases": [
-        "on-model"
+        "on-model",
+        "catalog-image",
+        "social-ad"
       ],
       "styles": [
         "handmade-tactile",
@@ -10548,15 +10835,20 @@
         "luxury-premium"
       ],
       "backgrounds": [
-        "lifestyle-location"
+        "lifestyle-location",
+        "soft-studio",
+        "graphic-set"
       ],
       "platforms": [
-        "etsy"
+        "etsy",
+        "farfetch",
+        "pinterest"
       ],
       "aspectRatios": [
-        "5:8"
+        "5:8",
+        "4:5"
       ],
-      "assetPurpose": "social-creative",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded design; when adapting it, provide owned jewelry photography and an approved model reference."
@@ -10586,6 +10878,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "farfetch-pair-catalog",
+          "title": "FARFETCH PAIR CATALOG",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "farfetch"
+          ],
+          "background": "soft-studio",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: catalog-image. Create a Farfetch luxury jewelry catalog image, portrait 4:5. Show exactly one matching pair—exactly two complete earrings—off-model. Each earring has one small hammered round yellow-gold stud, one tiny circular connector ring, and one irregular luminous white baroque pearl drop with organic asymmetry. Arrange the two earrings parallel on a seamless warm-ivory background, fronts visible, not touching, with complete silhouettes. Use centered close macro framing, generous clean margin, a large diffused softbox, crisp pearl nacre, restrained gold highlights, and very soft contact shadows. No model, ear, hand, necklace, extra pearl, gemstone, lettering, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/jewelry-baroque-pearl-profile/preview-2.png",
+            "alt": "Matching pair of hammered gold and baroque pearl drop earrings on ivory",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-oxblood-pedestal",
+          "title": "PINTEREST OXBLOOD PEDESTAL",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "graphic-set",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create a Pinterest luxury jewelry campaign image, portrait 5:8. Show exactly one complete earring off-model on a small oxblood-red lacquer pedestal against warm terracotta. The earring consists of one hammered round yellow-gold stud, one connector ring, and one irregular luminous white baroque pearl. Keep the full earring sharply focused with sophisticated close-macro scale and large clean negative space. Use narrow warm sunlight plus soft fill to reveal gold texture and pearly nacre. No model, ear, face, hand, second earring, loose pearl, flower, chain, readable text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/jewelry-baroque-pearl-profile/preview-3.png",
+            "alt": "Single hammered gold and baroque pearl earring on an oxblood pedestal",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10616,7 +10946,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10640,7 +10970,9 @@
       "mode": "text-to-image",
       "category": "toys-and-kids",
       "useCases": [
-        "catalog-image"
+        "catalog-image",
+        "main-image",
+        "lifestyle-scene"
       ],
       "styles": [
         "bright-playful",
@@ -10648,15 +10980,20 @@
         "editorial"
       ],
       "backgrounds": [
-        "color-studio"
+        "color-studio",
+        "pure-white",
+        "graphic-set"
       ],
       "platforms": [
-        "shopee"
+        "shopee",
+        "amazon",
+        "pinterest"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "catalog-image",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded toy; use owned product photography and verify applicable toy-safety claims when adapting it."
@@ -10686,6 +11023,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-eleven-piece-main",
+          "title": "AMAZON 11-PIECE MAIN IMAGE",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon handmade-toy main image, portrait 4:5. Show exactly eleven separate faceted wooden balancing stones with hand-cut irregular rounded geometry, visible wood grain, and a coral, ochre, sky-blue, mint, plum, and natural-beech palette. Arrange all 11 pieces in three tidy staggered rows on pure #FFFFFF, separated with visible gaps and all pieces fully visible and countable; place larger stones behind and smaller ones in front. Use a centered overhead three-quarter composition, generous white margins, neutral softbox, truthful matte paint, and soft individual shadows. No stacking, child, hand, box, bag, lettering, logo, brand, watermark, background color, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/toys-rainbow-balancing-stones/preview-2.png",
+            "alt": "Eleven faceted rainbow wooden balancing stones arranged separately on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-eleven-piece-tower",
+          "title": "PINTEREST 11-PIECE TOWER",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "graphic-set",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: lifestyle-scene. Create a Pinterest Montessori playroom image, portrait 5:8. Show exactly eleven faceted wooden balancing stones with visible grain and coral, ochre, sky-blue, mint, plum, and natural-beech colors. Arrange exactly eight stones as one physically plausible vertical balance tower and exactly three separate stones in a neat foreground row, all 11 visible and countable. Use a matte cobalt floor, pale-apricot limewash wall, and one large mint semicircle painted on the wall. Frame low at eye level with the full tower visible and clean negative space above. Use warm late-afternoon side light and graphic geometric shadows. No child, hand, box, bag, letters, logo, brand, watermark, floating pieces, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/toys-rainbow-balancing-stones/preview-3.png",
+            "alt": "Eight rainbow wooden stones stacked with three loose pieces in a graphic playroom",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10716,7 +11091,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10740,7 +11115,9 @@
       "mode": "text-to-image",
       "category": "fitness-and-wellness",
       "useCases": [
-        "lifestyle-scene"
+        "lifestyle-scene",
+        "main-image",
+        "social-ad"
       ],
       "styles": [
         "outdoor-performance",
@@ -10748,15 +11125,20 @@
         "editorial"
       ],
       "backgrounds": [
-        "lifestyle-location"
+        "lifestyle-location",
+        "pure-white",
+        "dark-studio"
       ],
       "platforms": [
-        "decathlon"
+        "decathlon",
+        "amazon",
+        "instagram-shop"
       ],
       "aspectRatios": [
-        "5:8"
+        "5:8",
+        "4:5"
       ],
-      "assetPurpose": "social-creative",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded kettlebell; use owned product and approved model photography when adapting it to a real campaign."
@@ -10786,6 +11168,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-clean-main",
+          "title": "AMAZON CLEAN MAIN IMAGE",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon fitness main image, portrait 4:5, showing exactly one freestanding kettlebell. Preserve a matte deep-cobalt rounded body, wide continuous charcoal-black handle, one narrow burnt-orange band around the lower shoulder, flat stable base, and compact proportions. Use a pure #FFFFFF seamless background with no props. Center a front three-quarter view with the full silhouette and handle opening visible, generous margins, and about 75% frame fill. Use a neutral large softbox, fine powder-coat texture, controlled edge highlights, and soft grounding shadow. The handle must connect symmetrically at two points. No person, hand, extra weight, dumbbell, mat, lettering, weight number, logo, brand, watermark, broken handle, floating object, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/fitness-cobalt-kettlebell/preview-2.png",
+            "alt": "Cobalt kettlebell with black handle and orange band isolated on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "instagram-concrete-hero",
+          "title": "INSTAGRAM CONCRETE HERO",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "instagram-shop"
+          ],
+          "background": "dark-studio",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create an Instagram premium fitness product still, portrait 5:8. Show exactly one complete kettlebell with matte deep-cobalt body, continuous charcoal-black handle connected at two points, thin burnt-orange band, and flat base. Place it alone on a charcoal rubber floor against a raw concrete wall with a cobalt diagonal floor stripe. Use a low heroic three-quarter view with the whole handle and base visible and generous dark negative space. Light with hard side light, subtle cool background haze, and a warm orange edge. No person, hands, body parts, extra equipment, second weight, readable text, number, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/fitness-cobalt-kettlebell/preview-3.png",
+            "alt": "Cobalt kettlebell in a dramatic concrete gym product still",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10816,7 +11236,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10840,7 +11260,8 @@
       "mode": "text-to-image",
       "category": "home-and-furniture",
       "useCases": [
-        "lifestyle-scene"
+        "lifestyle-scene",
+        "main-image"
       ],
       "styles": [
         "architectural",
@@ -10848,15 +11269,19 @@
         "editorial"
       ],
       "backgrounds": [
-        "home-interior"
+        "home-interior",
+        "pure-white"
       ],
       "platforms": [
-        "shopify"
+        "shopify",
+        "amazon-home",
+        "pinterest"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "branded-hero",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront."
@@ -10886,6 +11311,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-home-empty-main",
+          "title": "AMAZON HOME EMPTY MAIN IMAGE",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon-home"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon Home main image, portrait 4:5. Show exactly one empty rolling storage cart with matte olive-green tubular frame, exactly three shallow rectangular trays with rounded corners, two raised loop handles, four straight legs, and exactly four burnt-orange caster wheels attached at the leg bottoms. Use pure #FFFFFF with no props. Center a front three-quarter view, showing the complete cart from handle tops to all wheels and all three trays. Use a neutral studio softbox, fine powder-coat texture, and soft grounding shadow. Keep the frame level and physically connected. No contents, person, extra wheel, missing tray, bent frame, lettering, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/home-olive-storage-cart/preview-2.png",
+            "alt": "Empty olive three-tier rolling cart with four orange casters on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-cobalt-utility-nook",
+          "title": "PINTEREST COBALT UTILITY NOOK",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "home-interior",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: lifestyle-scene. Create a Pinterest home-organization image, portrait 5:8. Show exactly one olive-green three-tier rolling cart with two loop handles, four legs, and four attached burnt-orange caster wheels. Place it in a cobalt-blue utility nook with a pale-peach terrazzo floor. Style the trays neatly with folded ivory towels, rolled sage towels, two blank amber pump bottles, and one wooden body brush; keep every item contained in a tray. Show the full cart from handles to all four wheels in a front three-quarter view with clean architectural negative space. Use crisp afternoon sun, graphic shadow, and a refined olive-cobalt-apricot palette. No person, labels, readable text, logo, brand, watermark, extra wheel, bent frame, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/home-olive-storage-cart/preview-3.png",
+            "alt": "Olive three-tier cart organized with towels and amber bottles in a cobalt nook",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -10916,7 +11379,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -10940,7 +11403,9 @@
       "mode": "text-to-image",
       "category": "footwear",
       "useCases": [
-        "catalog-image"
+        "catalog-image",
+        "main-image",
+        "social-ad"
       ],
       "styles": [
         "outdoor-performance",
@@ -10948,15 +11413,18 @@
         "natural-organic"
       ],
       "backgrounds": [
-        "natural-material"
+        "natural-material",
+        "pure-white"
       ],
       "platforms": [
-        "amazon-fashion"
+        "amazon-fashion",
+        "instagram-shop"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "catalog-image",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded shoe design; use owned product photography when adapting it to a real SKU."
@@ -10986,6 +11454,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-fashion-pair-main",
+          "title": "AMAZON FASHION PAIR MAIN",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon-fashion"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon Fashion footwear main image, portrait 4:5. Show exactly one matching pair of trail-running shoes: light mineral-gray engineered-mesh uppers, muted sage structural overlays, dark charcoal laces and eyelets, ivory sculpted midsoles, black lugged outsoles, and one burnt-orange heel pull tab on each shoe. Use pure #FFFFFF with no rocks or soil. Arrange two complete shoes as a conventional catalog pair, one left and one right, with a front shoe angled toward camera and the second behind showing its opposite side; neither may be cropped. Use neutral softbox lighting, accurate textures, and soft shadows. No foot, leg, person, extra shoe, floating lace, text, logo, brand, watermark, dirt, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/footwear-mineral-trail-shoes/preview-2.png",
+            "alt": "Matching pair of mineral-gray and sage trail shoes isolated on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "instagram-wet-basalt",
+          "title": "INSTAGRAM WET BASALT",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "instagram-shop"
+          ],
+          "background": "natural-material",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create an Instagram premium trail-footwear campaign, portrait 5:8. Show exactly one matching pair of trail-running shoes with mineral-gray mesh, muted sage overlays, charcoal laces, ivory sculpted midsoles, black lugged outsoles, and one burnt-orange heel pull on each shoe. Place both complete shoes on one rain-darkened black basalt slab above rust-red mineral ground with sparse deep-green moss at the edges. Frame the front shoe low toward camera and the second behind and higher, both structurally correct and fully visible. Use dramatic overcast top light, one warm copper rim, and tiny realistic water beads. No feet, legs, person, extra shoe, floating lace, text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/footwear-mineral-trail-shoes/preview-3.png",
+            "alt": "Pair of mineral trail shoes on rain-darkened basalt and rust soil",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -11016,7 +11522,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -11040,7 +11546,9 @@
       "mode": "text-to-image",
       "category": "travel-and-luggage",
       "useCases": [
-        "branded-hero"
+        "branded-hero",
+        "main-image",
+        "social-ad"
       ],
       "styles": [
         "luxury-premium",
@@ -11048,15 +11556,19 @@
         "architectural"
       ],
       "backgrounds": [
-        "lifestyle-location"
+        "lifestyle-location",
+        "pure-white"
       ],
       "platforms": [
-        "tmall-luxury"
+        "tmall-luxury",
+        "amazon",
+        "pinterest"
       ],
       "aspectRatios": [
-        "5:8"
+        "5:8",
+        "4:5"
       ],
-      "assetPurpose": "branded-hero",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded suitcase; use owned product photography when adapting it to real inventory."
@@ -11086,6 +11598,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-clean-main",
+          "title": "AMAZON CLEAN MAIN IMAGE",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon travel main image, portrait 4:5. Show exactly one closed carry-on suitcase with an apricot-orange vertically ribbed hard shell, rounded rectangular proportions, four matte-charcoal corner guards, black top carry handle, two-rail black telescopic handle fully extended, and exactly four black double-spinner wheel assemblies attached at the bottom corners. Use pure #FFFFFF with no airport or props. Center a front three-quarter view with the entire suitcase, extended handle, and all wheel assemblies visible. Use neutral softbox light, crisp rib texture, controlled orange highlights, and a soft grounding shadow. No traveler, hand, tag, sticker, second bag, text, logo, brand, watermark, missing wheel, bent handle, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/travel-apricot-carry-on/preview-2.png",
+            "alt": "Apricot ribbed carry-on with extended handle and four wheel assemblies on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-boutique-corridor",
+          "title": "PINTEREST BOUTIQUE CORRIDOR",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "lifestyle-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create a Pinterest luxury-travel campaign, portrait 5:8. Show exactly one closed carry-on suitcase with apricot-orange vertical ribbing, charcoal corner guards, black top carry handle, straight two-rail telescopic handle, and four attached black double-spinner wheel assemblies. Place it alone in a boutique-hotel corridor with a deep petrol-blue wall, burgundy polished floor, and one curved warm-ivory arch. Use a low front three-quarter view with the full suitcase, handle, and wheels visible. Late-afternoon sun creates one long elegant shadow, balanced by cool blue fill and warm orange highlights. No traveler, hand, tag, sticker, second bag, text, logo, brand, watermark, crop, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/travel-apricot-carry-on/preview-3.png",
+            "alt": "Apricot carry-on in a petrol and burgundy boutique-hotel corridor",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -11116,7 +11666,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -11140,7 +11690,8 @@
       "mode": "text-to-image",
       "category": "food-and-beverage",
       "useCases": [
-        "catalog-image"
+        "catalog-image",
+        "social-ad"
       ],
       "styles": [
         "food-editorial",
@@ -11148,15 +11699,20 @@
         "editorial"
       ],
       "backgrounds": [
-        "natural-material"
+        "natural-material",
+        "soft-studio",
+        "graphic-set"
       ],
       "platforms": [
-        "deliveroo"
+        "deliveroo",
+        "doordash",
+        "pinterest"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "catalog-image",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional menu item; use approved restaurant photography and verify the actual ingredients when adapting it to a live listing."
@@ -11186,6 +11742,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "doordash-ivory-platter",
+          "title": "DOORDASH IVORY PLATTER",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "doordash"
+          ],
+          "background": "soft-studio",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: food-listing. Create a DoorDash premium restaurant listing, portrait 4:5. Show exactly three charcoal-blue corn-tortilla tacos. Each taco contains charred yellow corn, neat avocado slices, pink pickled onion, crumbled white cheese, one cilantro sprig, and restrained burnt-orange creamy sauce. Arrange all three open tacos in a diagonal row on one matte warm-ivory oval plate and add exactly one lime wedge at the plate edge. Use a pale warm-gray stone background with no cloth or props. Frame high at three-quarter view so the complete plate and all three tacos are visible and countable. Use bright diffused daylight and fresh realistic food texture. No hand, person, extra taco, bowl, cutlery, napkin, text, logo, brand, watermark, spill, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/food-charred-corn-tacos/preview-2.png",
+            "alt": "Three charred corn tacos and one lime wedge on a warm-ivory platter",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-cobalt-platter",
+          "title": "PINTEREST COBALT PLATTER",
+          "useCase": "social-ad",
+          "assetPurpose": "social-creative",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "graphic-set",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: social-creative. Create a Pinterest late-night food editorial, portrait 5:8. Show exactly three charcoal-blue corn-tortilla tacos, each with charred yellow corn, avocado fan, pink pickled onion, crumbled white cheese, cilantro, and burnt-orange creamy sauce. Arrange the three tacos on one glossy cobalt oval platter on a saturated oxblood-red tabletop. Add exactly one lime wedge and no other props. Use a near-overhead diagonal composition with the complete platter and all three tacos visible and countable. Light with direct on-camera flash plus one warm side light for crisp glossy highlights. No hand, person, extra taco, bowl, cutlery, napkin, text, logo, brand, watermark, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/food-charred-corn-tacos/preview-3.png",
+            "alt": "Three charred corn tacos on a cobalt platter over an oxblood-red table",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -11216,7 +11810,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -11240,7 +11834,8 @@
       "mode": "text-to-image",
       "category": "watches",
       "useCases": [
-        "catalog-image"
+        "catalog-image",
+        "branded-hero"
       ],
       "styles": [
         "luxury-premium",
@@ -11248,15 +11843,18 @@
         "technical"
       ],
       "backgrounds": [
-        "dark-studio"
+        "dark-studio",
+        "soft-studio"
       ],
       "platforms": [
-        "chrono24"
+        "chrono24",
+        "pinterest"
       ],
       "aspectRatios": [
-        "4:5"
+        "4:5",
+        "5:8"
       ],
-      "assetPurpose": "catalog-image",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded watch; use owned macro photography and product-edit mode for real inventory."
@@ -11286,6 +11884,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "chrono24-flat-catalog",
+          "title": "CHRONO24 FLAT CATALOG",
+          "useCase": "catalog-image",
+          "assetPurpose": "catalog-image",
+          "platforms": [
+            "chrono24"
+          ],
+          "background": "soft-studio",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: catalog-image. Create a Chrono24 luxury watch catalog image, portrait 4:5. Show exactly one complete wristwatch with a brushed-silver rounded rectangular case, deep petrol-green skeleton-style dial, silver baton markers, two broad silver central hands, one small lower subdial, right-side fluted crown, and burgundy crocodile-embossed leather strap with silver buckle. Arrange the watch flat and straight vertically on seamless warm light gray, with both strap ends and buckle fully visible and no overlap or crop. Use a near-overhead centered view, generous margins, and a large diffused softbox for precise metal, glass, and leather detail. No second watch, hand, wrist, box, extra strap, text, logo, brand, watermark, distorted numerals, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/watch-petrol-rectangle/preview-2.png",
+            "alt": "Complete petrol-green rectangular watch laid flat on warm light gray",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-petrol-pedestal",
+          "title": "PINTEREST PETROL PEDESTAL",
+          "useCase": "branded-hero",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "dark-studio",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: branded-hero. Create a Pinterest luxury watch campaign, portrait 5:8. Show exactly one complete wristwatch with a brushed-silver rounded rectangular case, deep petrol-green skeleton dial, silver baton markers, two broad central hands, one small lower subdial, right-side crown, and burgundy crocodile-embossed leather strap with silver buckle. Drape the complete watch in a gentle curve across a low petrol-green lacquer pedestal on an oxblood-red floor against charcoal, keeping both strap ends visible and connected. Use a close three-quarter view with the face dominant and fully readable, one narrow warm spotlight, and cool silver edge light. No wrist, hand, person, second watch, box, loose strap, text, logo, brand, watermark, distorted face, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/watch-petrol-rectangle/preview-3.png",
+            "alt": "Petrol-green rectangular watch draped over a lacquer pedestal in dramatic light",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -11316,7 +11952,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",
@@ -11340,7 +11976,8 @@
       "mode": "text-to-image",
       "category": "garden-and-planters",
       "useCases": [
-        "lifestyle-scene"
+        "lifestyle-scene",
+        "main-image"
       ],
       "styles": [
         "architectural",
@@ -11348,15 +11985,18 @@
         "editorial"
       ],
       "backgrounds": [
-        "outdoor-location"
+        "outdoor-location",
+        "pure-white"
       ],
       "platforms": [
-        "pinterest"
+        "pinterest",
+        "amazon-home"
       ],
       "aspectRatios": [
-        "5:8"
+        "5:8",
+        "4:5"
       ],
-      "assetPurpose": "social-creative",
+      "assetPurpose": "campaign-set",
       "inputRequirements": {
         "referenceImages": 0,
         "instructions": "No reference image is required for this fictional unbranded planter; use owned product and plant photography when adapting it to real inventory."
@@ -11386,6 +12026,44 @@
             "license": "CC-BY-4.0",
             "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
           }
+        },
+        {
+          "id": "amazon-home-empty-main",
+          "title": "AMAZON HOME EMPTY MAIN IMAGE",
+          "useCase": "main-image",
+          "assetPurpose": "main-image",
+          "platforms": [
+            "amazon-home"
+          ],
+          "background": "pure-white",
+          "aspectRatio": "4:5",
+          "prompt": "Use case: marketplace-main-image. Create an Amazon garden main image, portrait 4:5. Show exactly one empty large cylindrical planter with matte burnt-terracotta mineral finish, thick rounded top rim, straight sides, a low stepped base ring, and one narrow inset cobalt-blue band running continuously around the lower body. Use pure #FFFFFF with no props. Center a front three-quarter view slightly above the rim so the empty interior is visible; keep the full planter and base in frame with generous margins. Use neutral softbox light, truthful porous ceramic texture, and a soft grounding shadow. No plant, soil, second pot, saucer, hand, text, logo, brand, watermark, warped ellipse, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/garden-terracotta-olive-planter/preview-2.png",
+            "alt": "Empty terracotta cylindrical planter with cobalt inset band on white",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
+        },
+        {
+          "id": "pinterest-cobalt-courtyard",
+          "title": "PINTEREST COBALT COURTYARD",
+          "useCase": "lifestyle-scene",
+          "assetPurpose": "branded-hero",
+          "platforms": [
+            "pinterest"
+          ],
+          "background": "outdoor-location",
+          "aspectRatio": "5:8",
+          "prompt": "Use case: lifestyle-scene. Create a Pinterest architectural garden image, portrait 5:8. Show exactly one large cylindrical planter and one mature olive tree. Preserve the planter's burnt-terracotta mineral body, thick rounded rim, low stepped base, and continuous cobalt-blue inset band. Use one believable olive trunk branching naturally into a balanced canopy of narrow silvery-green leaves. Set it on a burgundy courtyard floor against a deep-cobalt limewash wall with one large pale-sand circular opening. Show the full planter and full canopy with clean negative space. Use late-afternoon Mediterranean sun and one crisp botanical shadow. No person, second pot, extra tree, chair, text, logo, brand, watermark, broken branches, floating leaves, collage, or border.",
+          "sample": {
+            "before": null,
+            "after": "assets/prompts/garden-terracotta-olive-planter/preview-3.png",
+            "alt": "Mature olive tree in a terracotta and cobalt planter in a graphic courtyard",
+            "license": "CC-BY-4.0",
+            "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+          }
         }
       ],
       "author": {
@@ -11416,7 +12094,7 @@
         "rights": "reviewed",
         "promptQuality": "reviewed",
         "previewQuality": "reviewed",
-        "reviewedAt": "2026-07-29"
+        "reviewedAt": "2026-07-30"
       },
       "featured": true,
       "publishedAt": "2026-07-29",

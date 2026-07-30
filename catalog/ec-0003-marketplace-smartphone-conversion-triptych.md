@@ -6,7 +6,9 @@
 
 Builds an Amazon-style product-only hero, an A+ engineering detail, and a cinematic JD/Tmall feature visual for one consistent phone.
 
-> 3 production-ready prompts · Consumer electronics · Published 2026-07-20
+> 3 primary previews · Consumer electronics · Published 2026-07-20
+
+## Primary prompts
 
 <a id="prompt-ec-0003-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: no readable text, no logo, no watermark, no hand
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

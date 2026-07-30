@@ -6,7 +6,9 @@
 
 Places one sculptural ivory bouclé chair in conversion-ready catalog, architectural DTC, colorful Pinterest, gallery luxury, and human-scale social scenes.
 
-> 5 production-ready prompts · Home and furniture · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Home and furniture · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0030-wayfair-clean-room-catalog"></a>
 
@@ -203,9 +205,12 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest furniture edi
 
 ---
 
-<a id="prompt-ec-0030-tmall-luxury-stone-gallery"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: TMALL LUXURY STONE GALLERY
+<a id="bonus-ec-0030-tmall-luxury-stone-gallery"></a>
+
+### No. 1: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: TMALL LUXURY STONE GALLERY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -268,9 +273,9 @@ Create one cinematic ultra-photorealistic portrait 4:5 luxury furniture launch i
 
 ---
 
-<a id="prompt-ec-0030-instagram-reading-moment"></a>
+<a id="bonus-ec-0030-instagram-reading-moment"></a>
 
-### No. 5: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: INSTAGRAM SHOP READING MOMENT
+### No. 2: Home and furniture — Ivory Bouclé Lounge Chair Platform Set: INSTAGRAM SHOP READING MOMENT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -332,5 +337,7 @@ Create one natural ultra-photorealistic portrait 4:5 Instagram Shop lifestyle ph
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

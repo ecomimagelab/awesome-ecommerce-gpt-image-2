@@ -6,7 +6,9 @@
 
 Keeps one asymmetric gold-and-pearl earring pair recognizable across marketplace catalog, lacquered luxury, maker detail, adult-model beauty, and sculptural Pinterest imagery.
 
-> 5 production-ready prompts · Jewelry · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Jewelry · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0038-amazon-jewelry-clean-pair"></a>
 
@@ -233,9 +235,12 @@ Avoid: No unfinished parts, pliers touching jewelry, glue, fingerprints, extra p
 
 ---
 
-<a id="prompt-ec-0038-instagram-adult-ear-portrait"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Jewelry — Baroque Pearl Hoop Earrings Platform Set: INSTAGRAM ADULT EAR PORTRAIT
+<a id="bonus-ec-0038-instagram-adult-ear-portrait"></a>
+
+### No. 1: Jewelry — Baroque Pearl Hoop Earrings Platform Set: INSTAGRAM ADULT EAR PORTRAIT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, extra piercing, other jewelry, covered earring, distorted ear, 
 
 ---
 
-<a id="prompt-ec-0038-pinterest-shell-sculpture"></a>
+<a id="bonus-ec-0038-pinterest-shell-sculpture"></a>
 
-### No. 5: Jewelry — Baroque Pearl Hoop Earrings Platform Set: PINTEREST SHELL SCULPTURE
+### No. 2: Jewelry — Baroque Pearl Hoop Earrings Platform Set: PINTEREST SHELL SCULPTURE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No real shell animal, sand, ocean cliché, text, flowers, extra pearl, or
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

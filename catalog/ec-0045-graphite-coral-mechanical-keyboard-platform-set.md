@@ -6,7 +6,9 @@
 
 Locks one compact graphite keyboard across retail, moody desk, technical launch, creator hands, and a colorful Pinterest workspace.
 
-> 5 production-ready prompts · Consumer electronics · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Consumer electronics · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0045-bestbuy-clean-keyboard"></a>
 
@@ -233,9 +235,12 @@ Avoid: No exploded parts, arrows, measurements, interface labels, extra keyboard
 
 ---
 
-<a id="prompt-ec-0045-tiktok-creator-hands"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: TIKTOK SHOP CREATOR HANDS
+<a id="bonus-ec-0045-tiktok-creator-hands"></a>
+
+### No. 1: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: TIKTOK SHOP CREATOR HANDS
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, extra fingers, long nails obscuring keys, rings, logo clothing,
 
 ---
 
-<a id="prompt-ec-0045-pinterest-coral-cobalt-workspace"></a>
+<a id="bonus-ec-0045-pinterest-coral-cobalt-workspace"></a>
 
-### No. 5: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: PINTEREST CORAL COBALT WORKSPACE
+### No. 2: Consumer electronics — Graphite-and-Coral Mechanical Keyboard Platform Set: PINTEREST CORAL COBALT WORKSPACE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No monitor, notebook text, mouse, plant, extra keyboard, letters on keys,
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

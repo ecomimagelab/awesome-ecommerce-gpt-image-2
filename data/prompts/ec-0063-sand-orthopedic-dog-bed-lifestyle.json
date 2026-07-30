@@ -11,7 +11,8 @@
   "mode": "text-to-image",
   "category": "pet-supplies",
   "useCases": [
-    "lifestyle-scene"
+    "lifestyle-scene",
+    "main-image"
   ],
   "styles": [
     "quiet-living",
@@ -19,15 +20,19 @@
     "editorial"
   ],
   "backgrounds": [
-    "home-interior"
+    "home-interior",
+    "pure-white"
   ],
   "platforms": [
-    "chewy"
+    "chewy",
+    "amazon",
+    "pinterest"
   ],
   "aspectRatios": [
-    "5:8"
+    "5:8",
+    "4:5"
   ],
-  "assetPurpose": "social-creative",
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded product; use owned product photography and an approved animal image when adapting it to a real listing."
@@ -56,6 +61,44 @@
         "alt": "Adult whippet resting on a sand boucle orthopedic dog bed",
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "amazon-empty-main",
+      "title": "AMAZON EMPTY MAIN IMAGE",
+      "useCase": "main-image",
+      "assetPurpose": "main-image",
+      "platforms": [
+        "amazon"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: marketplace-main-image. Create an Amazon pet-supplies main image, portrait 4:5, showing exactly one empty orthopedic dog bed. Preserve the low rectangular silhouette, four rounded sand-colored oatmeal-boucle bolsters, one recessed moss-green quilted cushion, narrow rust-orange piping, corner proportions, and cushion depth. Use a pure #FFFFFF seamless studio with no props. Center a front three-quarter view with the complete bed and all four corners visible, about 78% frame fill, and generous margin. Use a neutral overhead softbox, truthful boucle detail, and soft grounding shadow. No dog, cat, person, hand, toy, blanket, bowl, extra bed, broken bolster, floating cushion, zipper, label, readable text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/pet-sand-orthopedic-dog-bed/preview-2.png",
+        "alt": "Empty sand boucle orthopedic dog bed isolated on white",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-sage-nook",
+      "title": "PINTEREST SAGE PET NOOK",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "branded-hero",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "home-interior",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: lifestyle-scene. Create a Pinterest pet-interior editorial, portrait 5:8. Show exactly one orthopedic dog bed with four sand oatmeal-boucle bolsters, a recessed moss-green quilted cushion, narrow rust-orange piping, and correct rectangular proportions. Place it in a pale-sage limewash nook with a cobalt painted floor and one warm sun patch. Include exactly one healthy adult tan whippet lying naturally in a relaxed sphinx pose: normal head-neck-shoulder connection, two visible parallel forelegs, two naturally tucked hind legs, anatomically correct paws, and one visible tail curving beside the body. Show the full bed and full dog. No extra limb, merged paw, missing leg, twisted spine, floating body, human, hand, toy, blanket, bowl, second bed, text, logo, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/pet-sand-orthopedic-dog-bed/preview-3.png",
+        "alt": "Healthy adult whippet resting naturally on an orthopedic bed in a sage and cobalt nook",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
       }
     }
   ],
@@ -87,7 +130,7 @@
     "rights": "reviewed",
     "promptQuality": "reviewed",
     "previewQuality": "reviewed",
-    "reviewedAt": "2026-07-29"
+    "reviewedAt": "2026-07-30"
   },
   "featured": true,
   "publishedAt": "2026-07-29",

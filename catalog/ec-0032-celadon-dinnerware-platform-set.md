@@ -6,7 +6,9 @@
 
 Preserves one four-piece celadon place setting across clean retail, maker provenance, save-worthy brunch, dark DTC dining, and colorful breakfast content.
 
-> 5 production-ready prompts · Home and furniture · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Home and furniture · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0032-amazon-home-set-catalog"></a>
 
@@ -203,9 +205,12 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest brunch table 
 
 ---
 
-<a id="prompt-ec-0032-shopify-olive-dining-hero"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Home and furniture — Celadon Dinnerware Platform Set: SHOPIFY OLIVE DINING HERO
+<a id="bonus-ec-0032-shopify-olive-dining-hero"></a>
+
+### No. 1: Home and furniture — Celadon Dinnerware Platform Set: SHOPIFY OLIVE DINING HERO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -268,9 +273,9 @@ Create one cinematic ultra-photorealistic portrait 4:5 Shopify dining hero with 
 
 ---
 
-<a id="prompt-ec-0032-xiaohongshu-breakfast-flatlay"></a>
+<a id="bonus-ec-0032-xiaohongshu-breakfast-flatlay"></a>
 
-### No. 5: Home and furniture — Celadon Dinnerware Platform Set: XIAOHONGSHU BREAKFAST FLAT LAY
+### No. 2: Home and furniture — Celadon Dinnerware Platform Set: XIAOHONGSHU BREAKFAST FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -332,5 +337,7 @@ Create one bright ultra-photorealistic portrait 4:5 Xiaohongshu breakfast flat l
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

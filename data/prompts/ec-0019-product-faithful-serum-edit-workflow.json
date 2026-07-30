@@ -12,7 +12,8 @@
   "category": "beauty",
   "useCases": [
     "branded-hero",
-    "social-ad"
+    "social-ad",
+    "catalog-image"
   ],
   "styles": [
     "luxury-premium",
@@ -21,11 +22,13 @@
   ],
   "backgrounds": [
     "natural-material",
-    "dark-studio"
+    "dark-studio",
+    "soft-studio"
   ],
   "platforms": [
     "shopify",
-    "instagram-shop"
+    "instagram-shop",
+    "sephora"
   ],
   "aspectRatios": [
     "5:8"
@@ -80,6 +83,25 @@
         "license": "CC-BY-4.0",
         "provenance": "The Before image was generated for this repository; the After image was produced by editing that local source with the recorded GPT Image 2 prompt."
       }
+    },
+    {
+      "id": "sephora-clean-catalog",
+      "title": "SEPHORA CLEAN CATALOG",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "sephora"
+      ],
+      "background": "soft-studio",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: precise-object-edit.\nAsset type: Sephora premium skincare catalog image, portrait 5:8.\nInput images: Image 1 is the product identity reference.\nPrimary request: Recreate only the exact serum bottle from Image 1 in a new clean Sephora catalog set. Remove the original water arc, water surface, and reflection completely.\nProduct invariants: Preserve the same squat rounded-square clear optical-glass bottle, pale celadon liquid level, heavy clear base, satin warm-ivory pipette cap with rounded bulb, blank rectangular ivory label, bottle proportions, label placement, glass thickness, and celadon color. Do not add or alter any product feature.\nScene/backdrop: Seamless warm-ivory to very-pale-celadon studio gradient, one low frosted-glass circular plinth, no props.\nComposition/framing: Centered front three-quarter view, full bottle and pipette visible, product fills about 72% of a vertical 5:8 frame, generous clean margins.\nLighting/mood: Large overhead softbox, precise glass-edge highlight, faint celadon bounce, realistic contact shadow, clinical-luxury polish.\nConstraints: Human comparison with Image 1 is required; change only the set and lighting; keep the bottle identity exact.\nAvoid: Water, splash, reflection pool, flower, leaf, stone, hand, person, second bottle, readable text, letters, logo, brand, watermark, distorted label, changed cap, changed liquid, cheap CGI, collage, or border.",
+      "sample": {
+        "before": "assets/prompts/beauty-serum/preview-1.png",
+        "after": "assets/prompts/serum-product-edit/after-sephora-catalog.png",
+        "alt": "Celadon serum bottle faithfully edited into a clean pale Sephora catalog set",
+        "license": "CC-BY-4.0",
+        "provenance": "The reference image was generated for this repository; this preview was produced by editing that local source with the recorded prompt and visually reviewed."
+      }
     }
   ],
   "author": {
@@ -101,7 +123,7 @@
   "license": "CC-BY-4.0",
   "platformPolicy": {
     "status": "design-guidance-only",
-    "note": "Shopify and Instagram Shop identify the intended creative treatment only; the images do not claim guaranteed platform or advertising approval.",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
     "reviewedAt": null,
     "sources": []
   },
@@ -110,7 +132,7 @@
     "rights": "reviewed",
     "promptQuality": "reviewed",
     "previewQuality": "reviewed",
-    "reviewedAt": "2026-07-22"
+    "reviewedAt": "2026-07-30"
   },
   "featured": true,
   "publishedAt": "2026-07-22",

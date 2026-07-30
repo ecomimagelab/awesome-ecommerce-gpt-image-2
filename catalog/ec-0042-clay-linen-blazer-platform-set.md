@@ -6,7 +6,9 @@
 
 Keeps one relaxed clay linen blazer consistent across fashion catalog, courtyard adult-model editorial, textile detail, dark luxury, and colorful saved-look styling.
 
-> 5 production-ready prompts · Fashion · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Fashion · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0042-amazon-fashion-ghost-form"></a>
 
@@ -233,9 +235,12 @@ Avoid: No scissors, written labels, tailor chalk, extra fabric swatches, loose b
 
 ---
 
-<a id="prompt-ec-0042-tmall-ink-gallery"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Fashion — Clay Linen Blazer Platform Set: TMALL INK GALLERY
+<a id="bonus-ec-0042-tmall-ink-gallery"></a>
+
+### No. 1: Fashion — Clay Linen Blazer Platform Set: TMALL INK GALLERY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Tmall Luxury](https://img.shields.io/badge/Platform-Tmall_Luxury-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No visible hanger, model, floating sleeve, gold prop, smoke, text, trouse
 
 ---
 
-<a id="prompt-ec-0042-pinterest-cobalt-chair-style"></a>
+<a id="bonus-ec-0042-pinterest-cobalt-chair-style"></a>
 
-### No. 5: Fashion — Clay Linen Blazer Platform Set: PINTEREST COBALT CHAIR STYLE
+### No. 2: Fashion — Clay Linen Blazer Platform Set: PINTEREST COBALT CHAIR STYLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No person, second garment, shoes, bag, vase, text, or blazer falling on f
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

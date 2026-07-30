@@ -6,7 +6,9 @@
 
 Creates a thumb-stopping delivery close-up, a natural editorial table, and a high-energy app promo for the same rigatoni.
 
-> 3 production-ready prompts · Food and beverage · Published 2026-07-20
+> 3 primary previews · Food and beverage · Published 2026-07-20
+
+## Primary prompts
 
 <a id="prompt-ec-0004-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

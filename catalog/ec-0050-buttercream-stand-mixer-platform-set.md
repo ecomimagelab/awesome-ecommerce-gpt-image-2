@@ -6,7 +6,9 @@
 
 Preserves one buttercream stand mixer across white retail, travertine DTC, adult baking, colorful recipe content, and playful saved-look product art.
 
-> 5 production-ready prompts · Kitchen appliances · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Kitchen appliances · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0050-amazon-home-mixer-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No child, moving whisk, hand inside bowl, extra fingers, logo apron, text
 
 ---
 
-<a id="prompt-ec-0050-xiaohongshu-strawberry-bake"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Kitchen appliances — Buttercream Stand Mixer Platform Set: XIAOHONGSHU STRAWBERRY BAKE
+<a id="bonus-ec-0050-xiaohongshu-strawberry-bake"></a>
+
+### No. 1: Kitchen appliances — Buttercream Stand Mixer Platform Set: XIAOHONGSHU STRAWBERRY BAKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No readable recipe, human hand, extra mixer, splashing cream, unsafe open
 
 ---
 
-<a id="prompt-ec-0050-pinterest-cobalt-sun"></a>
+<a id="bonus-ec-0050-pinterest-cobalt-sun"></a>
 
-### No. 5: Kitchen appliances — Buttercream Stand Mixer Platform Set: PINTEREST COBALT SUN
+### No. 2: Kitchen appliances — Buttercream Stand Mixer Platform Set: PINTEREST COBALT SUN
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No food, person, text, extra attachment, levitation, floral prop, or crop
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

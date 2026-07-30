@@ -10,12 +10,29 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "home-and-furniture",
-  "useCases": ["lifestyle-scene"],
-  "styles": ["architectural", "quiet-living", "editorial"],
-  "backgrounds": ["home-interior"],
-  "platforms": ["shopify"],
-  "aspectRatios": ["4:5"],
-  "assetPurpose": "branded-hero",
+  "useCases": [
+    "lifestyle-scene",
+    "main-image"
+  ],
+  "styles": [
+    "architectural",
+    "quiet-living",
+    "editorial"
+  ],
+  "backgrounds": [
+    "home-interior",
+    "pure-white"
+  ],
+  "platforms": [
+    "shopify",
+    "amazon-home",
+    "pinterest"
+  ],
+  "aspectRatios": [
+    "4:5",
+    "5:8"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront."
@@ -32,7 +49,9 @@
       "title": "SHOPIFY COLORFUL BATHROOM",
       "useCase": "lifestyle-scene",
       "assetPurpose": "branded-hero",
-      "platforms": ["shopify"],
+      "platforms": [
+        "shopify"
+      ],
       "background": "home-interior",
       "aspectRatio": "4:5",
       "prompt": "Use case: photorealistic-natural.\nAsset type: Shopify home-organization lifestyle hero, portrait 4:5.\nPrimary request: Create one ultra-photorealistic premium interior product photograph for exactly one fictional unbranded modular rolling storage cart.\nProduct design: Use one slim three-tier cart in muted olive powder-coated steel, with three identical shallow rounded trays, four straight tubular legs, two arched side handles integrated into the frame, and exactly four small burnt-orange caster wheels touching the floor. All tray-to-leg and leg-to-wheel connections must be continuous and structurally plausible.\nContents: Arrange a restrained set of folded cream hand towels, two amber glass bottles with blank label-free surfaces, one natural-bristle brush, and three rolled sage washcloths across the trays. Show no readable packaging.\nScene/backdrop: Use a characterful contemporary bathroom with a burgundy micro-cement floor, pale rose limewash walls, one fluted-glass partition softly out of focus, and a narrow stripe of morning sunlight. Show no toilet, bathtub, sink, or person.\nStyle/medium: Use elevated colorful-interior editorial photography with design-magazine sophistication and warm lived-in realism.\nComposition/framing: Use a portrait 4:5 eye-level three-quarter view. Show the entire cart including all four wheels, the complete frame, and all three trays. Let the cart fill about 65% of the frame and use negative space with architectural color blocking.\nLighting/mood: Use warm directional morning light, soft deep shadows, olive-and-burgundy color harmony, and polished but natural contrast.\nMaterials/textures: Render powder-coated steel, matte micro-cement, fluffy cotton, amber glass, soft limewash, and fluted glass.\nProduct invariants: Preserve exactly one cart, three trays, four legs, two handles, and four wheels.\nConstraints: Keep a straight vertical frame, level trays, grounded wheels, realistic load and shadows, and unobstructed structural connections.\nAvoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, bathroom fixtures, readable text, letters, numbers, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
@@ -43,15 +62,61 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "amazon-home-empty-main",
+      "title": "AMAZON HOME EMPTY MAIN IMAGE",
+      "useCase": "main-image",
+      "assetPurpose": "main-image",
+      "platforms": [
+        "amazon-home"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: marketplace-main-image. Create an Amazon Home main image, portrait 4:5. Show exactly one empty rolling storage cart with matte olive-green tubular frame, exactly three shallow rectangular trays with rounded corners, two raised loop handles, four straight legs, and exactly four burnt-orange caster wheels attached at the leg bottoms. Use pure #FFFFFF with no props. Center a front three-quarter view, showing the complete cart from handle tops to all wheels and all three trays. Use a neutral studio softbox, fine powder-coat texture, and soft grounding shadow. Keep the frame level and physically connected. No contents, person, extra wheel, missing tray, bent frame, lettering, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-olive-storage-cart/preview-2.png",
+        "alt": "Empty olive three-tier rolling cart with four orange casters on white",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-cobalt-utility-nook",
+      "title": "PINTEREST COBALT UTILITY NOOK",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "branded-hero",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "home-interior",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: lifestyle-scene. Create a Pinterest home-organization image, portrait 5:8. Show exactly one olive-green three-tier rolling cart with two loop handles, four legs, and four attached burnt-orange caster wheels. Place it in a cobalt-blue utility nook with a pale-peach terrazzo floor. Style the trays neatly with folded ivory towels, rolled sage towels, two blank amber pump bottles, and one wooden body brush; keep every item contained in a tray. Show the full cart from handles to all four wheels in a front three-quarter view with clean architectural negative space. Use crisp afternoon sun, graphic shadow, and a refined olive-cobalt-apricot palette. No person, labels, readable text, logo, brand, watermark, extra wheel, bent frame, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-olive-storage-cart/preview-3.png",
+        "alt": "Olive three-tier cart organized with towels and amber bottles in a cobalt nook",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
   "source": {
     "type": "original",
     "url": null,
     "permission": "repository-authored",
     "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
-    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
   },
   "license": "CC-BY-4.0",
   "platformPolicy": {
@@ -60,7 +125,13 @@
     "reviewedAt": null,
     "sources": []
   },
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {

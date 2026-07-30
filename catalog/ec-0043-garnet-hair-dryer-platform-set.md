@@ -6,7 +6,9 @@
 
 Keeps one garnet high-velocity dryer consistent across clean retail, chrome beauty launch, adult vanity styling, salon creator action, and graphic color still life.
 
-> 5 production-ready prompts · Beauty and skincare · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Beauty and skincare · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0043-amazon-beauty-clean-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No child, wet counter, sink, bath, distorted fingers, extra dryer in refl
 
 ---
 
-<a id="prompt-ec-0043-tiktok-salon-motion"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: TIKTOK SHOP SALON MOTION
+<a id="bonus-ec-0043-tiktok-salon-motion"></a>
+
+### No. 1: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: TIKTOK SHOP SALON MOTION
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, face distortion, extra hands, second dryer, hair entering intak
 
 ---
 
-<a id="prompt-ec-0043-pinterest-ice-cherry-still"></a>
+<a id="bonus-ec-0043-pinterest-ice-cherry-still"></a>
 
-### No. 5: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: PINTEREST ICE CHERRY STILL
+### No. 2: Beauty and skincare — Garnet High-Velocity Hair Dryer Platform Set: PINTEREST ICE CHERRY STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No ice touching electronics, water drops, model, extra attachment, text, 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

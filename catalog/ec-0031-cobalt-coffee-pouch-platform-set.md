@@ -6,7 +6,9 @@
 
 Builds five distinct commerce stories around one cobalt coffee pouch: marketplace clarity, slow-morning brewing, colorful creator breakfast, roastery flash, and graphic Pinterest still life.
 
-> 5 production-ready prompts · Food and beverage · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Food and beverage · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0031-amazon-grocery-main-image"></a>
 
@@ -203,9 +205,12 @@ Create one bright ultra-photorealistic portrait 4:5 Xiaohongshu breakfast flat l
 
 ---
 
-<a id="prompt-ec-0031-tiktok-roastery-flash"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Food and beverage — Cobalt Coffee Pouch Platform Set: TIKTOK SHOP ROASTERY FLASH
+<a id="bonus-ec-0031-tiktok-roastery-flash"></a>
+
+### No. 1: Food and beverage — Cobalt Coffee Pouch Platform Set: TIKTOK SHOP ROASTERY FLASH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -268,9 +273,9 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop roastery fram
 
 ---
 
-<a id="prompt-ec-0031-pinterest-terracotta-still-life"></a>
+<a id="bonus-ec-0031-pinterest-terracotta-still-life"></a>
 
-### No. 5: Food and beverage — Cobalt Coffee Pouch Platform Set: PINTEREST TERRACOTTA STILL LIFE
+### No. 2: Food and beverage — Cobalt Coffee Pouch Platform Set: PINTEREST TERRACOTTA STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -332,5 +337,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest coffee still 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

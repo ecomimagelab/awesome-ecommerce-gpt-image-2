@@ -6,7 +6,9 @@
 
 Preserves one sand-and-orange carry-on across a white marketplace view, a quiet architectural airport hero, and an overhead packing guide.
 
-> 3 production-ready prompts · Travel and luggage · Published 2026-07-22
+> 3 primary previews · Travel and luggage · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0024-amazon-carryon-main-image"></a>
 
@@ -199,5 +201,6 @@ Create one photorealistic portrait 4:5 overhead packing story featuring the same
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

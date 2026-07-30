@@ -6,7 +6,9 @@
 
 Keeps one fictional instant camera consistent across clean retail, lens-detail electronics merchandising, Mediterranean travel editorial, adult creator action, and a tactile scrapbook flat lay.
 
-> 5 production-ready prompts · Consumer electronics · Published 2026-07-27
+> 3 primary previews · 2 additional platform examples · Consumer electronics · Published 2026-07-27
+
+## Primary prompts
 
 <a id="prompt-ec-0058-amazon-instant-camera-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No person, hand, drink, sunglasses, second shell, instant print, readable
 
 ---
 
-<a id="prompt-ec-0058-tiktok-adult-street-creator"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: TIKTOK SHOP ADULT STREET CREATOR
+<a id="bonus-ec-0058-tiktok-adult-street-creator"></a>
+
+### No. 1: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: TIKTOK SHOP ADULT STREET CREATOR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, roadway, moving vehicle, extra finger, missing finger, face dis
 
 ---
 
-<a id="prompt-ec-0058-pinterest-scrapbook-flatlay"></a>
+<a id="bonus-ec-0058-pinterest-scrapbook-flatlay"></a>
 
-### No. 5: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: PINTEREST SCRAPBOOK FLAT LAY
+### No. 2: Consumer electronics — Ivory-and-Coral Instant Camera Platform Set: PINTEREST SCRAPBOOK FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No handwriting, printed photo, scrapbook text, sticker, tape, pen, hand, 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

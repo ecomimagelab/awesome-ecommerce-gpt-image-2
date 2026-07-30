@@ -6,7 +6,9 @@
 
 Takes one distinctive chef knife from clean retail to black-stone campaign, bladesmith provenance, recipe editorial, and a safe social cooking moment.
 
-> 5 production-ready prompts · Cookware · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Cookware · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0035-amazon-home-knife-main"></a>
 
@@ -203,9 +205,12 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy bladesmith story featu
 
 ---
 
-<a id="prompt-ec-0035-pinterest-herb-prep-overhead"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Cookware — Smoked-Oak Chef Knife Platform Set: PINTEREST HERB-PREP OVERHEAD
+<a id="bonus-ec-0035-pinterest-herb-prep-overhead"></a>
+
+### No. 1: Cookware — Smoked-Oak Chef Knife Platform Set: PINTEREST HERB-PREP OVERHEAD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -268,9 +273,9 @@ Create one save-worthy ultra-photorealistic portrait 4:5 Pinterest culinary over
 
 ---
 
-<a id="prompt-ec-0035-xiaohongshu-safe-cooking"></a>
+<a id="bonus-ec-0035-xiaohongshu-safe-cooking"></a>
 
-### No. 5: Cookware — Smoked-Oak Chef Knife Platform Set: XIAOHONGSHU SAFE COOKING
+### No. 2: Cookware — Smoked-Oak Chef Knife Platform Set: XIAOHONGSHU SAFE COOKING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -332,5 +337,7 @@ Create one natural ultra-photorealistic portrait 5:8 Xiaohongshu home-cooking im
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

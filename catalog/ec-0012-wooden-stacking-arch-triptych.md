@@ -6,7 +6,9 @@
 
 Frames one seven-piece wooden arch through handmade provenance, marketplace clarity, and a calm playroom story.
 
-> 3 production-ready prompts · Toys and kids · Published 2026-07-21
+> 3 primary previews · Toys and kids · Published 2026-07-21
+
+## Primary prompts
 
 <a id="prompt-ec-0012-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: exactly seven arch pieces, no readable text, no 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

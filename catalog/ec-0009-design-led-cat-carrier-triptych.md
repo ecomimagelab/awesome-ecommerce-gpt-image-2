@@ -6,7 +6,9 @@
 
 Balances marketplace clarity, a gentle travel story, and feature-detail photography for one premium cat carrier.
 
-> 3 production-ready prompts · Pet supplies · Published 2026-07-21
+> 3 primary previews · Pet supplies · Published 2026-07-21
+
+## Primary prompts
 
 <a id="prompt-ec-0009-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

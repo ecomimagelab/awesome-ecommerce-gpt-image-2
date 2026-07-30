@@ -11,7 +11,9 @@
   "mode": "text-to-image",
   "category": "beauty",
   "useCases": [
-    "on-model"
+    "on-model",
+    "main-image",
+    "social-ad"
   ],
   "styles": [
     "editorial",
@@ -19,15 +21,20 @@
     "bright-playful"
   ],
   "backgrounds": [
-    "outdoor-location"
+    "outdoor-location",
+    "pure-white",
+    "natural-material"
   ],
   "platforms": [
-    "sephora"
+    "sephora",
+    "amazon",
+    "pinterest"
   ],
   "aspectRatios": [
-    "5:8"
+    "5:8",
+    "4:5"
   ],
-  "assetPurpose": "social-creative",
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded product; use owned product photography when adapting the prompt to a real SKU."
@@ -56,6 +63,44 @@
         "alt": "Adult model holding a coral-capped sunscreen stick beside a turquoise pool",
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "amazon-white-main",
+      "title": "AMAZON WHITE MAIN IMAGE",
+      "useCase": "main-image",
+      "assetPurpose": "main-image",
+      "platforms": [
+        "amazon"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: marketplace-main-image. Create an Amazon beauty main image, portrait 4:5. Show exactly one closed sunscreen stick: a warm-ivory rounded rectangular tube, matte coral cap, thin brushed-silver collar, compact proportions, and completely blank surfaces. Use a pure #FFFFFF seamless background with no horizon or props. Place the single product upright at a subtle three-quarter angle, complete silhouette centered, about 75% frame fill, generous white margin, and no crop. Use a neutral large softbox, crisp but soft grounding shadow, controlled silver highlight, and accurate ivory and coral color. No hand, person, pool, water, second product, open cap, floating cap, label, text, logo, trademark, watermark, color cast, warped tube, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/beauty-coral-sunscreen-stick/preview-2.png",
+        "alt": "Single coral-capped ivory sunscreen stick isolated on white",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-mineral-still",
+      "title": "PINTEREST MINERAL STILL LIFE",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "natural-material",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create a Pinterest skincare still life, portrait 5:8. Show exactly one closed sunscreen stick with a warm-ivory rounded rectangular tube, matte coral cap, thin brushed-silver collar, blank surfaces, and compact proportions. Place it upright on one small pale-travertine block on a cobalt handmade-tile ledge against warm peach limewash. Frame a narrow curved band of late-afternoon sun across the set, with crisp geometric shadow and vivid coral-cobalt contrast. Keep the full product visible in the lower central third with architectural negative space above. No person, hand, pool, water, second product, loose cap, flower, leaf, shell, fruit, label, letters, logo, trademark, watermark, malformed tube, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/beauty-coral-sunscreen-stick/preview-3.png",
+        "alt": "Coral-capped sunscreen stick in a cobalt tile and travertine still life",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
       }
     }
   ],
@@ -87,7 +132,7 @@
     "rights": "reviewed",
     "promptQuality": "reviewed",
     "previewQuality": "reviewed",
-    "reviewedAt": "2026-07-29"
+    "reviewedAt": "2026-07-30"
   },
   "featured": true,
   "publishedAt": "2026-07-29",

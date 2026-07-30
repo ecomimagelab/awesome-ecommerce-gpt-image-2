@@ -6,7 +6,9 @@
 
 Keeps one plum carbon padel racket stable across retail, performance detail, adult court action, flash-led tunnel campaign, and terrazzo still life.
 
-> 5 production-ready prompts · Fitness and wellness · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Fitness and wellness · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0049-amazon-sports-racket-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No child, extra player, multiple balls, distorted arm, unsafe wrist, logo
 
 ---
 
-<a id="prompt-ec-0049-instagram-flash-tunnel"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Fitness and wellness — Plum Carbon Padel Racket Platform Set: INSTAGRAM FLASH TUNNEL
+<a id="bonus-ec-0049-instagram-flash-tunnel"></a>
+
+### No. 1: Fitness and wellness — Plum Carbon Padel Racket Platform Set: INSTAGRAM FLASH TUNNEL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, extra racket, distorted fingers, brand clothing, text signage, 
 
 ---
 
-<a id="prompt-ec-0049-pinterest-terrazzo-still"></a>
+<a id="bonus-ec-0049-pinterest-terrazzo-still"></a>
 
-### No. 5: Fitness and wellness — Plum Carbon Padel Racket Platform Set: PINTEREST TERRAZZO STILL
+### No. 2: Fitness and wellness — Plum Carbon Padel Racket Platform Set: PINTEREST TERRAZZO STILL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No person, extra ball, text, floating racket, second racket, or prop cove
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

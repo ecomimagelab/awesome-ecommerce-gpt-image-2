@@ -6,7 +6,9 @@
 
 Keeps one three-flavor sparkling-water trio coherent across grocery retail, splash-led DTC, adult beach creator, colorful picnic, and graphic Pinterest packaging.
 
-> 5 production-ready prompts · Food and beverage · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Food and beverage · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0053-amazon-grocery-can-trio"></a>
 
@@ -233,9 +235,12 @@ Avoid: No child, alcohol, drinking action, logo swimwear, extra can, distorted f
 
 ---
 
-<a id="prompt-ec-0053-xiaohongshu-citrus-picnic"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Food and beverage — Citrus Botanical Sparkling Water Platform Set: XIAOHONGSHU CITRUS PICNIC
+<a id="bonus-ec-0053-xiaohongshu-citrus-picnic"></a>
+
+### No. 1: Food and beverage — Citrus Botanical Sparkling Water Platform Set: XIAOHONGSHU CITRUS PICNIC
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Xiaohongshu](https://img.shields.io/badge/Platform-Xiaohongshu-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No person, readable napkin, extra beverage, straw, snack branding, extra 
 
 ---
 
-<a id="prompt-ec-0053-pinterest-gradient-packaging"></a>
+<a id="bonus-ec-0053-pinterest-gradient-packaging"></a>
 
-### No. 5: Food and beverage — Citrus Botanical Sparkling Water Platform Set: PINTEREST GRADIENT PACKAGING
+### No. 2: Food and beverage — Citrus Botanical Sparkling Water Platform Set: PINTEREST GRADIENT PACKAGING
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No fruit, people, water, text, extra can, floating product, duplicate col
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

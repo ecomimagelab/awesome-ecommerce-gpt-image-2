@@ -6,7 +6,9 @@
 
 Keeps one forest ceramic olive-oil bottle consistent across grocery retail, orchard DTC, sunlit Pinterest dining, adult chef action, and harvest maker story.
 
-> 5 production-ready prompts · Food and beverage · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Food and beverage · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0051-amazon-grocery-bottle-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No people, second bottle, wine, readable menu, excessive food, flowers, o
 
 ---
 
-<a id="prompt-ec-0051-instagram-adult-chef-drizzle"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: INSTAGRAM CHEF DRIZZLE
+<a id="bonus-ec-0051-instagram-adult-chef-drizzle"></a>
+
+### No. 1: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: INSTAGRAM CHEF DRIZZLE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, extra fingers, logo apron, excessive pour, hot flame, second bo
 
 ---
 
-<a id="prompt-ec-0051-etsy-harvest-maker"></a>
+<a id="bonus-ec-0051-etsy-harvest-maker"></a>
 
-### No. 5: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: ETSY HARVEST MAKER
+### No. 2: Food and beverage — Forest Ceramic Olive Oil Bottle Platform Set: ETSY HARVEST MAKER
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No person, handwritten tag, extra bottle, pottery tools, logo stamp, exce
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

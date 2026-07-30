@@ -6,7 +6,9 @@
 
 Builds three distinct beauty-commerce treatments around one fictional garnet lipstick: clean catalog clarity, lacquered luxury launch art, and a flash-lit social editorial.
 
-> 3 production-ready prompts · Beauty and skincare · Published 2026-07-22
+> 3 primary previews · Beauty and skincare · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0020-sephora-clean-catalog"></a>
 
@@ -199,5 +201,6 @@ Create a single photorealistic portrait 5:8 social-commerce beauty photograph fe
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

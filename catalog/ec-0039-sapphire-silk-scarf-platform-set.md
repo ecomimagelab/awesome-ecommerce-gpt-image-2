@@ -6,7 +6,9 @@
 
 Preserves one sapphire botanical silk square across refined catalog, wind-led adult fashion, lacquer launch, atelier macro, and gallery still life.
 
-> 5 production-ready prompts · Fashion · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Fashion · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0039-farfetch-soft-catalog"></a>
 
@@ -235,9 +237,12 @@ Avoid: No mannequin, person, smoke, gold logo, text, extra cloth, crushed folds,
 
 ---
 
-<a id="prompt-ec-0039-shopify-atelier-macro"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Fashion — Sapphire Silk Scarf Platform Set: SHOPIFY ATELIER MACRO
+<a id="bonus-ec-0039-shopify-atelier-macro"></a>
+
+### No. 1: Fashion — Sapphire Silk Scarf Platform Set: SHOPIFY ATELIER MACRO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -310,9 +315,9 @@ Avoid: No scissors touching fabric, written ruler numbers, loose damaged thread,
 
 ---
 
-<a id="prompt-ec-0039-pinterest-gallery-chair"></a>
+<a id="bonus-ec-0039-pinterest-gallery-chair"></a>
 
-### No. 5: Fashion — Sapphire Silk Scarf Platform Set: PINTEREST GALLERY CHAIR
+### No. 2: Fashion — Sapphire Silk Scarf Platform Set: PINTEREST GALLERY CHAIR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -384,5 +389,7 @@ Avoid: No person, vase, book, second textile, wall art, text, or scarf pooled on
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

@@ -6,7 +6,9 @@
 
 Locks one technical alpine pack across marketplace, rain-performance, mountain DTC, adult hiking, and organized gear-flat-lay imagery.
 
-> 5 production-ready prompts · Bags and accessories · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Bags and accessories · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0041-amazon-pack-clean-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No tent, trekking pole, campfire, text, snow on product, or pack floating
 
 ---
 
-<a id="prompt-ec-0041-tiktok-adult-ridge-hike"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Bags and accessories — Ember Alpine Backpack Platform Set: TIKTOK SHOP RIDGE HIKE
+<a id="bonus-ec-0041-tiktok-adult-ridge-hike"></a>
+
+### No. 1: Bags and accessories — Ember Alpine Backpack Platform Set: TIKTOK SHOP RIDGE HIKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-TikTok Shop](https://img.shields.io/badge/Platform-TikTok_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, dangerous cliff edge, extra backpack, trekking logo, distorted 
 
 ---
 
-<a id="prompt-ec-0041-pinterest-gear-flatlay"></a>
+<a id="bonus-ec-0041-pinterest-gear-flatlay"></a>
 
-### No. 5: Bags and accessories — Ember Alpine Backpack Platform Set: PINTEREST GEAR FLAT LAY
+### No. 2: Bags and accessories — Ember Alpine Backpack Platform Set: PINTEREST GEAR FLAT LAY
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No text labels, map, compass branding, knife, food, excessive gear, secon
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

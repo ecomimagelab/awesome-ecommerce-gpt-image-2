@@ -6,7 +6,9 @@
 
 Preserves one two-tone sculptural vase across home retail, sunset architecture, colorful interiors, adult floristry, and glassmaker craft.
 
-> 5 production-ready prompts · Home and furniture · Published 2026-07-23
+> 3 primary previews · 2 additional platform examples · Home and furniture · Published 2026-07-23
+
+## Primary prompts
 
 <a id="prompt-ec-0054-wayfair-vase-clean-main"></a>
 
@@ -233,9 +235,12 @@ Avoid: No flowers, books, extra vase, text, clutter, chair overlapping vase, or 
 
 ---
 
-<a id="prompt-ec-0054-instagram-adult-florist"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: INSTAGRAM ADULT FLORIST
+<a id="bonus-ec-0054-instagram-adult-florist"></a>
+
+### No. 1: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: INSTAGRAM ADULT FLORIST
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -308,9 +313,9 @@ Avoid: No child, extra fingers, extra vase, water spill, logo apron, flowers hid
 
 ---
 
-<a id="prompt-ec-0054-etsy-glassmaker-bench"></a>
+<a id="bonus-ec-0054-etsy-glassmaker-bench"></a>
 
-### No. 5: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: ETSY GLASSMAKER BENCH
+### No. 2: Home and furniture — Amber-and-Cobalt Sculptural Glass Vase Platform Set: ETSY GLASSMAKER BENCH
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Etsy](https://img.shields.io/badge/Platform-Etsy-6857ff)
 
@@ -382,5 +387,7 @@ Avoid: No active molten glass, person, fire touching vase, written tools, extra 
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

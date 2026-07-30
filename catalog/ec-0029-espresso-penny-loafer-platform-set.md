@@ -6,7 +6,9 @@
 
 Keeps one burnished espresso loafer consistent across marketplace precision, stone editorial, street motion, atelier detail, and a library-inspired Pinterest image.
 
-> 5 production-ready prompts · Footwear · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Footwear · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0029-amazon-fashion-main-image"></a>
 
@@ -203,9 +205,12 @@ Create one energetic ultra-photorealistic portrait 5:8 TikTok Shop street-fashio
 
 ---
 
-<a id="prompt-ec-0029-shopify-atelier-detail"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Footwear — Espresso Penny Loafer Platform Set: SHOPIFY ATELIER DETAIL
+<a id="bonus-ec-0029-shopify-atelier-detail"></a>
+
+### No. 1: Footwear — Espresso Penny Loafer Platform Set: SHOPIFY ATELIER DETAIL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
@@ -268,9 +273,9 @@ Create one ultra-photorealistic portrait 4:5 Shopify craftsmanship detail photog
 
 ---
 
-<a id="prompt-ec-0029-pinterest-library-still-life"></a>
+<a id="bonus-ec-0029-pinterest-library-still-life"></a>
 
-### No. 5: Footwear — Espresso Penny Loafer Platform Set: PINTEREST LIBRARY STILL LIFE
+### No. 2: Footwear — Espresso Penny Loafer Platform Set: PINTEREST LIBRARY STILL LIFE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -332,5 +337,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest menswear stil
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

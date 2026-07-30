@@ -6,7 +6,9 @@
 
 Moves one forest-green Dutch oven from white-background retail clarity to a save-worthy Mediterranean still life and a believable home-cooking ritual.
 
-> 3 production-ready prompts · Cookware · Published 2026-07-22
+> 3 primary previews · Cookware · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0022-amazon-home-main-image"></a>
 
@@ -199,5 +201,6 @@ Create one portrait 4:5 appetizing social-commerce lifestyle photograph of the s
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

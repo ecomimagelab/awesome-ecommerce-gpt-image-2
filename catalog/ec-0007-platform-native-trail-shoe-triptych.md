@@ -6,7 +6,9 @@
 
 Presents one technical trail shoe as a clean marketplace hero, a kinetic social ad, and a tactile Pinterest editorial.
 
-> 3 production-ready prompts · Footwear · Published 2026-07-21
+> 3 primary previews · Footwear · Published 2026-07-21
+
+## Primary prompts
 
 <a id="prompt-ec-0007-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

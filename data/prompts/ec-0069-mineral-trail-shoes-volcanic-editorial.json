@@ -10,12 +10,29 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "footwear",
-  "useCases": ["catalog-image"],
-  "styles": ["outdoor-performance", "editorial", "natural-organic"],
-  "backgrounds": ["natural-material"],
-  "platforms": ["amazon-fashion"],
-  "aspectRatios": ["4:5"],
-  "assetPurpose": "catalog-image",
+  "useCases": [
+    "catalog-image",
+    "main-image",
+    "social-ad"
+  ],
+  "styles": [
+    "outdoor-performance",
+    "editorial",
+    "natural-organic"
+  ],
+  "backgrounds": [
+    "natural-material",
+    "pure-white"
+  ],
+  "platforms": [
+    "amazon-fashion",
+    "instagram-shop"
+  ],
+  "aspectRatios": [
+    "4:5",
+    "5:8"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded shoe design; use owned product photography when adapting it to a real SKU."
@@ -32,7 +49,9 @@
       "title": "AMAZON FASHION VOLCANIC EDITORIAL",
       "useCase": "catalog-image",
       "assetPurpose": "catalog-image",
-      "platforms": ["amazon-fashion"],
+      "platforms": [
+        "amazon-fashion"
+      ],
       "background": "natural-material",
       "aspectRatio": "4:5",
       "prompt": "Use case: product-mockup.\nAsset type: Amazon Fashion footwear editorial listing image, portrait 4:5.\nPrimary request: Create one ultra-photorealistic premium still-life photograph of exactly one matching pair of fictional unbranded technical trail-running shoes.\nProduct design: Show two shoes in mineral-gray engineered mesh with pale-sage fused overlays, one continuous burnt-orange heel pull tab per shoe, charcoal round laces threaded through six paired eyelets per shoe, a sculpted warm-white foam midsole, and a dark graphite lugged rubber outsole. Show no logo, text, letter, or symbol.\nScene/backdrop: Use a sculptural volcanic-stone set with one low black basalt slab, fine rust-colored mineral dust, and a distant soft sage gradient backdrop. Add no plants or outdoor landscape.\nComposition/framing: Use a portrait 4:5 low three-quarter product view. Place one shoe upright in front at a slight outward angle and the matching shoe behind it in a complementary side profile. Keep both complete shoes, both soles, both heel tabs, and all laces visible; let the products fill about 70% of the frame.\nLighting/mood: Use precise warm sunrise edge light with cool soft fill, premium athletic-editorial contrast, believable contact shadows, and subtle airborne dust only in the far background.\nMaterials/textures: Render woven mesh, bonded overlays, matte lace fibers, fine foam cells, deep rubber tread, porous basalt, and dry mineral powder.\nProduct invariants: Preserve exactly two matching shoes with the same design and color, six paired eyelets and one heel tab per shoe, continuous sole construction, and natural neatly threaded laces.\nConstraints: Keep footwear geometry commercially plausible; openings, tongues, toe boxes, midsoles, and outsoles must connect correctly; no floating shoe or impossible lace path.\nAvoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, extra lace, melted sole, distorted toe, mismatched pair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.",
@@ -43,22 +62,82 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "amazon-fashion-pair-main",
+      "title": "AMAZON FASHION PAIR MAIN",
+      "useCase": "main-image",
+      "assetPurpose": "main-image",
+      "platforms": [
+        "amazon-fashion"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: marketplace-main-image. Create an Amazon Fashion footwear main image, portrait 4:5. Show exactly one matching pair of trail-running shoes: light mineral-gray engineered-mesh uppers, muted sage structural overlays, dark charcoal laces and eyelets, ivory sculpted midsoles, black lugged outsoles, and one burnt-orange heel pull tab on each shoe. Use pure #FFFFFF with no rocks or soil. Arrange two complete shoes as a conventional catalog pair, one left and one right, with a front shoe angled toward camera and the second behind showing its opposite side; neither may be cropped. Use neutral softbox lighting, accurate textures, and soft shadows. No foot, leg, person, extra shoe, floating lace, text, logo, brand, watermark, dirt, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/footwear-mineral-trail-shoes/preview-2.png",
+        "alt": "Matching pair of mineral-gray and sage trail shoes isolated on white",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "instagram-wet-basalt",
+      "title": "INSTAGRAM WET BASALT",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "instagram-shop"
+      ],
+      "background": "natural-material",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create an Instagram premium trail-footwear campaign, portrait 5:8. Show exactly one matching pair of trail-running shoes with mineral-gray mesh, muted sage overlays, charcoal laces, ivory sculpted midsoles, black lugged outsoles, and one burnt-orange heel pull on each shoe. Place both complete shoes on one rain-darkened black basalt slab above rust-red mineral ground with sparse deep-green moss at the edges. Frame the front shoe low toward camera and the second behind and higher, both structurally correct and fully visible. Use dramatic overcast top light, one warm copper rim, and tiny realistic water beads. No feet, legs, person, extra shoe, floating lace, text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/footwear-mineral-trail-shoes/preview-3.png",
+        "alt": "Pair of mineral trail shoes on rain-darkened basalt and rust soil",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
   "source": {
     "type": "original",
     "url": null,
     "permission": "repository-authored",
     "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
-    "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
   },
   "license": "CC-BY-4.0",
-  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {
-    "zh": {"title": "矿物灰越野跑鞋火山岩编辑图", "description": "面向 Amazon Fashion 的鞋履静物图，在黑色玄武岩和铁锈色矿物粉尘场景中展示一双结构完整的矿物灰越野跑鞋。"}
+    "zh": {
+      "title": "矿物灰越野跑鞋火山岩编辑图",
+      "description": "面向 Amazon Fashion 的鞋履静物图，在黑色玄武岩和铁锈色矿物粉尘场景中展示一双结构完整的矿物灰越野跑鞋。"
+    }
   }
 }

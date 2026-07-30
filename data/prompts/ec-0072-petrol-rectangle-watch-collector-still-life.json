@@ -10,12 +10,28 @@
   "language": "en",
   "mode": "text-to-image",
   "category": "watches",
-  "useCases": ["catalog-image"],
-  "styles": ["luxury-premium", "dark-moody", "technical"],
-  "backgrounds": ["dark-studio"],
-  "platforms": ["chrono24"],
-  "aspectRatios": ["4:5"],
-  "assetPurpose": "catalog-image",
+  "useCases": [
+    "catalog-image",
+    "branded-hero"
+  ],
+  "styles": [
+    "luxury-premium",
+    "dark-moody",
+    "technical"
+  ],
+  "backgrounds": [
+    "dark-studio",
+    "soft-studio"
+  ],
+  "platforms": [
+    "chrono24",
+    "pinterest"
+  ],
+  "aspectRatios": [
+    "4:5",
+    "5:8"
+  ],
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded watch; use owned macro photography and product-edit mode for real inventory."
@@ -32,7 +48,9 @@
       "title": "CHRONO24 MARBLE COLLECTOR",
       "useCase": "catalog-image",
       "assetPurpose": "catalog-image",
-      "platforms": ["chrono24"],
+      "platforms": [
+        "chrono24"
+      ],
       "background": "dark-studio",
       "aspectRatio": "4:5",
       "prompt": "Use case: product-mockup.\nAsset type: Chrono24 collector watch editorial, portrait 4:5.\nPrimary request: Create one ultra-photorealistic high-watchmaking still life featuring exactly one fictional unbranded rectangular mechanical wristwatch.\nProduct design: Show one slim rounded-rectangle brushed-platinum case, a smoked sapphire crystal, a deep petrol-green translucent dial revealing a restrained mechanical movement, twelve short applied silver baton hour markers with no numerals, two silver dauphine hands fixed at 10:10, one small seconds subdial at 6 o'clock, one ridged crown on the right side, and one matching dark-oxblood alligator-texture two-piece leather strap set with tonal stitching and a single buckle. Show no logo, word, date window, or extra dial.\nScene/backdrop: Rest the watch diagonally across one dark green veined-marble step, with a second lower plane in muted burgundy lacquer and a soft charcoal gradient background. Add no jewelry or props.\nComposition/framing: Use a portrait 4:5 close three-quarter view. Show the complete case, crown, both strap halves, buckle, and adjustment holes; keep the dial face readable and the watch centered slightly above the middle. Do not crop through the case or buckle.\nLighting/mood: Use a narrow cool-white strip light tracing the platinum case and crystal, warm burgundy bounce under the strap, deep controlled shadows, and collector-grade luxury.\nMaterials/textures: Render brushed platinum, optical sapphire reflections, finely layered mechanical parts, a translucent dial, polished markers, leather grain, marble veins, and satin lacquer.\nProduct invariants: Preserve exactly one watch, one case, one crown, one matching two-piece strap set, twelve baton markers, two main hands at 10:10, and one small seconds subdial at 6.\nConstraints: Keep correct case-to-lug and strap connections; dial geometry is centered and coherent; hands originate from one center pinion; no gibberish markings; strap halves may curve naturally but cannot split or duplicate.\nAvoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date window, floating gear, melted case, broken strap, mismatched buckle, readable text, brand, trademark, watermark, collage, split screen, frame, or border.",
@@ -43,16 +61,82 @@
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
       }
+    },
+    {
+      "id": "chrono24-flat-catalog",
+      "title": "CHRONO24 FLAT CATALOG",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "chrono24"
+      ],
+      "background": "soft-studio",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: catalog-image. Create a Chrono24 luxury watch catalog image, portrait 4:5. Show exactly one complete wristwatch with a brushed-silver rounded rectangular case, deep petrol-green skeleton-style dial, silver baton markers, two broad silver central hands, one small lower subdial, right-side fluted crown, and burgundy crocodile-embossed leather strap with silver buckle. Arrange the watch flat and straight vertically on seamless warm light gray, with both strap ends and buckle fully visible and no overlap or crop. Use a near-overhead centered view, generous margins, and a large diffused softbox for precise metal, glass, and leather detail. No second watch, hand, wrist, box, extra strap, text, logo, brand, watermark, distorted numerals, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/watch-petrol-rectangle/preview-2.png",
+        "alt": "Complete petrol-green rectangular watch laid flat on warm light gray",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-petrol-pedestal",
+      "title": "PINTEREST PETROL PEDESTAL",
+      "useCase": "branded-hero",
+      "assetPurpose": "branded-hero",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "dark-studio",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: branded-hero. Create a Pinterest luxury watch campaign, portrait 5:8. Show exactly one complete wristwatch with a brushed-silver rounded rectangular case, deep petrol-green skeleton dial, silver baton markers, two broad central hands, one small lower subdial, right-side crown, and burgundy crocodile-embossed leather strap with silver buckle. Drape the complete watch in a gentle curve across a low petrol-green lacquer pedestal on an oxblood-red floor against charcoal, keeping both strap ends visible and connected. Use a close three-quarter view with the face dominant and fully readable, one narrow warm spotlight, and cool silver edge light. No wrist, hand, person, second watch, box, loose strap, text, logo, brand, watermark, distorted face, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/watch-petrol-rectangle/preview-3.png",
+        "alt": "Petrol-green rectangular watch draped over a lacquer pedestal in dramatic light",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
     }
   ],
-  "author": {"name": "Ecommerce GPT Image Prompts Studio", "url": "https://github.com/ecomimagelab"},
-  "source": {"type": "original", "url": null, "permission": "repository-authored", "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.", "references": [{"type": "visual-research", "url": "docs/VISUAL_RESEARCH.md"}]},
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original prompt and generated preview created for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
   "license": "CC-BY-4.0",
-  "platformPolicy": {"status": "design-guidance-only", "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.", "reviewedAt": null, "sources": []},
-  "review": {"status": "approved", "rights": "reviewed", "promptQuality": "reviewed", "previewQuality": "reviewed", "reviewedAt": "2026-07-29"},
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
   "featured": true,
   "publishedAt": "2026-07-29",
   "translations": {
-    "zh": {"title": "深青绿方形机械表收藏家静物图", "description": "面向 Chrono24 的收藏级静物图，展示铂金色方形表壳、深青绿透视机械表盘和酒红色两段式皮革表带。"}
+    "zh": {
+      "title": "深青绿方形机械表收藏家静物图",
+      "description": "面向 Chrono24 的收藏级静物图，展示铂金色方形表壳、深青绿透视机械表盘和酒红色两段式皮革表带。"
+    }
   }
 }

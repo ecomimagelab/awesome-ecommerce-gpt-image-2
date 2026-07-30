@@ -6,7 +6,9 @@
 
 Shows one washed-linen bedding set as a clean folded catalog, a restful bedroom, and a textile-first editorial.
 
-> 3 production-ready prompts · Bedding and textiles · Published 2026-07-21
+> 3 primary previews · Bedding and textiles · Published 2026-07-21
+
+## Primary prompts
 
 <a id="prompt-ec-0015-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: no readable text, no logos, no watermark, no peo
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

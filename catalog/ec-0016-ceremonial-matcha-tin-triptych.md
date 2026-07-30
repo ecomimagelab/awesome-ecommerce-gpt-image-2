@@ -6,7 +6,9 @@
 
 Takes one celadon matcha tin from grocery clarity to a contemporary tea ritual and a bright iced-latte social image.
 
-> 3 production-ready prompts · Tea and grocery · Published 2026-07-21
+> 3 primary previews · Tea and grocery · Published 2026-07-21
+
+## Primary prompts
 
 <a id="prompt-ec-0016-variant-1"></a>
 
@@ -205,5 +207,6 @@ Quality and safety constraints: no readable text, no logos, no watermark, no ext
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)

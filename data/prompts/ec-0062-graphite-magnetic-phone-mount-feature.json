@@ -11,7 +11,9 @@
   "mode": "text-to-image",
   "category": "automotive-accessories",
   "useCases": [
-    "feature-callout"
+    "feature-callout",
+    "catalog-image",
+    "social-ad"
   ],
   "styles": [
     "technical",
@@ -19,15 +21,19 @@
     "dark-moody"
   ],
   "backgrounds": [
-    "lifestyle-location"
+    "lifestyle-location",
+    "soft-studio"
   ],
   "platforms": [
-    "amazon"
+    "amazon",
+    "ebay",
+    "tiktok-shop"
   ],
   "aspectRatios": [
-    "4:5"
+    "4:5",
+    "5:8"
   ],
-  "assetPurpose": "secondary-image",
+  "assetPurpose": "campaign-set",
   "inputRequirements": {
     "referenceImages": 0,
     "instructions": "No reference image is required for this fictional unbranded accessory; use owned product and vehicle photography when adapting it to a real mount."
@@ -56,6 +62,44 @@
         "alt": "Graphite magnetic phone mount installed on a dawn-lit dashboard",
         "license": "CC-BY-4.0",
         "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "ebay-clean-studio",
+      "title": "EBAY CLEAN STUDIO",
+      "useCase": "catalog-image",
+      "assetPurpose": "catalog-image",
+      "platforms": [
+        "ebay"
+      ],
+      "background": "soft-studio",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: catalog-image. Create an eBay automotive accessory catalog image, portrait 4:5. Show exactly one complete magnetic phone-mount assembly: a circular matte-graphite magnetic face with thin burnt-orange silicone ring, satin-aluminum ball joint and tapered support stem, low black adhesive base, and exactly one graphite smartphone centered on the face with a plain inactive black screen. Use a seamless very-light cool-gray studio with one low oval shadow and no props. Frame a close centered three-quarter view with the entire phone, face, joint, stem, and base visible. Make every connection mechanically plausible and the base grounded. No car, dashboard, hand, person, cable, second mount, vent clip, suction cup, floating phone, missing joint, readable UI, text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/automotive-graphite-phone-mount/preview-2.png",
+        "alt": "Complete graphite magnetic phone mount and blank phone on light gray",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "tiktok-parked-night",
+      "title": "TIKTOK SHOP PARKED NIGHT",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "tiktok-shop"
+      ],
+      "background": "lifestyle-location",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: social-creative. Create a TikTok Shop automotive image, portrait 5:8, in a premium parked-car night cockpit. Show one circular matte-graphite mount face with thin burnt-orange ring, one satin-aluminum ball-joint arm, one low black dashboard base, and one centered graphite phone with an inactive black screen. Keep all connections fully visible and mechanically plausible. Use a deep-indigo windshield, restrained red-orange ambient dashboard line, and subtle city bokeh, with no occupants. Frame from the passenger side so the entire phone and complete mount mechanism are visible. Use crisp flash on the product balanced with moody indigo cabin light. No driver, passenger, hand, road motion, navigation UI, cable, vent clip, second device, readable text, logo, brand, watermark, collage, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/automotive-graphite-phone-mount/preview-3.png",
+        "alt": "Graphite phone mount with blank phone in a parked indigo night cockpit",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded prompt, using a repository-owned identity reference for visual consistency; no third-party preview image is redistributed."
       }
     }
   ],
@@ -87,7 +131,7 @@
     "rights": "reviewed",
     "promptQuality": "reviewed",
     "previewQuality": "reviewed",
-    "reviewedAt": "2026-07-29"
+    "reviewedAt": "2026-07-30"
   },
   "featured": true,
   "publishedAt": "2026-07-29",

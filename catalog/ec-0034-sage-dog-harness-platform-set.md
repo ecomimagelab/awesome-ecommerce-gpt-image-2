@@ -6,7 +6,9 @@
 
 Shows one functional sage harness as clean pet retail, Amazon specification clarity, maker detail, city-walk social content, and outdoor Pinterest inspiration.
 
-> 5 production-ready prompts · Pet supplies · Published 2026-07-22
+> 3 primary previews · 2 additional platform examples · Pet supplies · Published 2026-07-22
+
+## Primary prompts
 
 <a id="prompt-ec-0034-chewy-sky-catalog"></a>
 
@@ -203,9 +205,12 @@ Create one tactile ultra-photorealistic portrait 5:8 Etsy maker-detail photograp
 
 ---
 
-<a id="prompt-ec-0034-instagram-city-dog-walk"></a>
+<details>
+<summary><strong>More platform examples (2)</strong></summary>
 
-### No. 4: Pet supplies — Sage Dog Harness Platform Set: INSTAGRAM SHOP CITY WALK
+<a id="bonus-ec-0034-instagram-city-dog-walk"></a>
+
+### No. 1: Pet supplies — Sage Dog Harness Platform Set: INSTAGRAM SHOP CITY WALK
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Instagram Shop](https://img.shields.io/badge/Platform-Instagram_Shop-6857ff)
 
@@ -268,9 +273,9 @@ Create one natural ultra-photorealistic portrait 4:5 Instagram Shop city-walk im
 
 ---
 
-<a id="prompt-ec-0034-pinterest-coastal-hike"></a>
+<a id="bonus-ec-0034-pinterest-coastal-hike"></a>
 
-### No. 5: Pet supplies — Sage Dog Harness Platform Set: PINTEREST COASTAL HIKE
+### No. 2: Pet supplies — Sage Dog Harness Platform Set: PINTEREST COASTAL HIKE
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -332,5 +337,7 @@ Create one save-worthy ultra-photorealistic portrait 5:8 Pinterest outdoor lifes
 **[🚀 Try it now →](https://www.pixpix.com/)**
 
 ---
+
+</details>
 
 [← Back to the main library](../README.md) · [Try in PixPix](https://www.pixpix.com/)
