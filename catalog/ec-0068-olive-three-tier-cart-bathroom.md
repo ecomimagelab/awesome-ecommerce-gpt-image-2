@@ -14,7 +14,7 @@ A design-led Shopify home-organization hero featuring a structurally complete ol
 
 ### No. 1: Home and furniture — Olive Three-Tier Storage Cart Colorful Bathroom: SHOPIFY COLORFUL BATHROOM
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-Featured](https://img.shields.io/badge/%E2%AD%90-Featured-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
 
 #### Description
 

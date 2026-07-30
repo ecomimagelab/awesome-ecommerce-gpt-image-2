@@ -1,0 +1,151 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 2,
+  "id": "ec-0074",
+  "slug": "sage-ergonomic-office-chair-platform-set",
+  "model": "gpt-image-2",
+  "title": "Sage Ergonomic Office Chair Platform Set",
+  "description": "A three-platform office-furniture collection that moves one fictional sage mesh ergonomic chair from an Amazon Home white-background main image to a warm Wayfair workspace and a bold Pinterest color-blocked editorial.",
+  "prompt": "Create one fictional unbranded premium ergonomic office chair with a sage mesh back, darker-sage lumbar pad, warm-sand woven seat, two graphite armrests, satin-aluminum support, black gas lift, and a complete five-spoke caster base. Preserve the same product identity while adapting the background, composition, and lighting to the requested commerce platform. Keep the full chair structurally plausible and free of text, logos, and trademarks.",
+  "language": "en",
+  "mode": "text-to-image",
+  "category": "home-and-furniture",
+  "useCases": [
+    "main-image",
+    "lifestyle-scene",
+    "social-ad"
+  ],
+  "styles": [
+    "luxury-premium",
+    "minimalist-clean",
+    "architectural"
+  ],
+  "backgrounds": [
+    "pure-white",
+    "home-interior",
+    "graphic-set"
+  ],
+  "platforms": [
+    "amazon-home",
+    "wayfair",
+    "pinterest"
+  ],
+  "aspectRatios": [
+    "4:5",
+    "5:8"
+  ],
+  "assetPurpose": "campaign-set",
+  "inputRequirements": {
+    "referenceImages": 0,
+    "instructions": "No reference image is required for this fictional unbranded chair; when adapting the prompts to a real SKU, use owned product photography and compare the generated structure, colors, materials, and wheel count before publication."
+  },
+  "productInvariants": [
+    "Preserve one softly rounded rectangular sage-green breathable mesh backrest and one integrated darker-sage horizontal lumbar pad.",
+    "Preserve one warm-sand woven waterfall seat, two matte-graphite adjustable armrests, and the satin-aluminum support structure.",
+    "Preserve one centered black gas-lift column and one satin-aluminum base with exactly five connected spokes and five black twin-wheel caster assemblies.",
+    "Keep the chair headrest-free, structurally upright, fully connected, and completely unbranded."
+  ],
+  "negativePrompt": "No person, hand, body part, headrest, second chair, extra armrest, extra spoke, missing caster, detached wheel, bent column, floating component, product crop, readable text, letters, logo, brand, trademark, watermark, fake UI, collage, split screen, frame, or border.",
+  "variants": [
+    {
+      "id": "amazon-home-white-main",
+      "title": "AMAZON HOME WHITE MAIN IMAGE",
+      "useCase": "main-image",
+      "assetPurpose": "main-image",
+      "platforms": [
+        "amazon-home"
+      ],
+      "background": "pure-white",
+      "aspectRatio": "4:5",
+      "prompt": "Use case: product-mockup.\nAsset type: Amazon Home premium office-chair marketplace main image, portrait 4:5.\nPrimary request: Create one ultra-photorealistic fictional unbranded ergonomic office chair, isolated as a clean product photograph.\nProduct design: Show exactly one chair with one softly rounded rectangular sage-green breathable mesh backrest, one integrated darker-sage horizontal lumbar pad, one warm-sand woven upholstered seat with a softly waterfall front edge, two matching matte-graphite height-adjustable armrests, one continuous satin-aluminum support connecting the back and seat, one centered black gas-lift column, and one satin-aluminum five-spoke base. The base has exactly five evenly spaced spokes radiating from one hub and exactly one small black twin-wheel caster attached to the end of each spoke. Add no headrest.\nScene/backdrop: Use a pure #FFFFFF seamless studio with no horizon and no props.\nComposition/framing: Use a centered front three-quarter view from slightly above seat height. Keep the complete chair from backrest top to every caster visible, with all five spokes and five caster assemblies readable and countable. Fill about 78% of the frame with generous white margins and no crop.\nLighting/mood: Use a large neutral softbox, precise aluminum edge highlights, truthful mesh transparency, a soft grounding shadow, and premium catalog clarity.\nMaterials/textures: Render breathable technical mesh, woven seat textile, matte graphite polymer, satin bead-blasted aluminum, and black rubber casters.\nConstraints: Keep the chair structurally plausible; back-to-support, seat-to-column, armrest-to-seat, and spoke-to-caster connections remain intact; geometry is symmetrical and upright.\nAvoid: No person, hand, desk, headrest, second chair, extra armrest, extra spoke, missing caster, detached wheel, bent column, floating part, readable text, letters, logo, brand, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-sage-ergonomic-chair/preview-1.png",
+        "alt": "Sage mesh ergonomic office chair with sand seat and five-spoke aluminum base on white",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "wayfair-apricot-workspace",
+      "title": "WAYFAIR APRICOT WORKSPACE",
+      "useCase": "lifestyle-scene",
+      "assetPurpose": "branded-hero",
+      "platforms": [
+        "wayfair"
+      ],
+      "background": "home-interior",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: Wayfair premium home-office lifestyle image, portrait 5:8.\nPrimary request: Create one elegant residential workspace featuring exactly one fictional unbranded ergonomic office chair.\nProduct design: Preserve one rounded rectangular sage-green mesh backrest, one darker-sage horizontal lumbar pad, one warm-sand woven waterfall seat, two matte-graphite adjustable armrests, a satin-aluminum support structure, centered black gas lift, and one satin-aluminum five-spoke base with exactly five black twin-wheel caster assemblies. Add no headrest.\nScene/backdrop: Use a quiet upscale home office with a warm-apricot limewash wall, one slim smoked-oak writing desk positioned behind and to the side of the chair, one cobalt wool rug beneath the chair, one blank closed ivory notebook, and one small unlit opal-glass desk lamp. Add no other furniture or decoration.\nComposition/framing: Use an eye-level front three-quarter view. Pull the chair fully away from the desk and keep it dominant. Show the complete chair from backrest top to all caster assemblies; the desk stays secondary and does not block the seat, support, gas lift, spokes, or wheels. Leave generous wall negative space.\nLighting/mood: Use late-morning window light from the side with one soft architectural shadow, gentle warm interior bounce, truthful mesh transparency, visible fabric texture, and sophisticated residential editorial styling.\nColor palette: Sage, warm sand, smoked oak, cobalt, apricot, restrained graphite, and aluminum.\nConstraints: Exactly one chair, natural scale, realistic contact shadow, and physically connected chair parts.\nAvoid: No second chair, person, body part, hand, plant, wall art, shelf, book pile, monitor, keyboard, loose caster, missing spoke, headrest, readable text, letters, logo, brand, watermark, distorted furniture, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-sage-ergonomic-chair/preview-2.png",
+        "alt": "Sage ergonomic chair in an apricot home office with smoked-oak desk and cobalt rug",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt, using the repository-owned white-background preview as an identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    },
+    {
+      "id": "pinterest-sculptural-color-set",
+      "title": "PINTEREST SCULPTURAL COLOR SET",
+      "useCase": "social-ad",
+      "assetPurpose": "social-creative",
+      "platforms": [
+        "pinterest"
+      ],
+      "background": "graphic-set",
+      "aspectRatio": "5:8",
+      "prompt": "Use case: product-mockup.\nAsset type: Pinterest save-worthy furniture design editorial, portrait 5:8.\nPrimary request: Present exactly one fictional unbranded sage ergonomic office chair as a sculptural color-blocked design object.\nProduct design: Preserve one rounded rectangular sage-green mesh backrest, one darker-sage horizontal lumbar pad, one warm-sand woven waterfall seat, two matte-graphite adjustable armrests, a satin-aluminum support structure, centered black gas lift, and one satin-aluminum five-spoke base with exactly five attached black twin-wheel caster assemblies. Add no headrest.\nScene/backdrop: Use a minimalist gallery set with a matte oxblood-red limewash wall, deep cobalt-blue floor, and one large warm-apricot circular light shape cast on the wall behind the chair. Add no furniture, props, text, or decoration.\nComposition/framing: Use a low front three-quarter view. Show the entire chair from backrest top to all spokes and casters, centered slightly below the middle with generous oxblood negative space and clearly separated components. Do not crop the product.\nLighting/mood: Use direct late-afternoon editorial sun creating one long crisp chair shadow, controlled cool cobalt floor bounce, a fine aluminum edge light, and rich sage-sand-oxblood-cobalt contrast. Keep the result premium architectural photography rather than CGI.\nMaterials/textures: Render real mesh weave, woven upholstery, matte graphite polymer, satin aluminum, limewash texture, and a matte painted floor.\nConstraints: Exactly one chair; structurally plausible connections; five-spoke base and five casters remain complete and grounded.\nAvoid: No person, hand, desk, lamp, plant, second chair, pedestal, headrest, extra armrest, extra spoke, missing caster, detached wheel, bent column, floating part, readable text, letters, logo, brand, watermark, collage, split screen, frame, or border.",
+      "sample": {
+        "before": null,
+        "after": "assets/prompts/home-sage-ergonomic-chair/preview-3.png",
+        "alt": "Sage ergonomic chair in an oxblood, apricot, and cobalt sculptural gallery set",
+        "license": "CC-BY-4.0",
+        "provenance": "Generated specifically for this repository from the recorded standalone prompt, using the repository-owned white-background preview as an identity reference for visual consistency; no third-party preview image is redistributed."
+      }
+    }
+  ],
+  "author": {
+    "name": "Ecommerce GPT Image Prompts Studio",
+    "url": "https://github.com/ecomimagelab"
+  },
+  "source": {
+    "type": "original",
+    "url": null,
+    "permission": "repository-authored",
+    "notes": "Original three-platform prompt collection and generated previews created specifically for this repository; no external preview asset is included.",
+    "references": [
+      {
+        "type": "visual-research",
+        "url": "docs/VISUAL_RESEARCH.md"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "platformPolicy": {
+    "status": "design-guidance-only",
+    "note": "Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.",
+    "reviewedAt": null,
+    "sources": []
+  },
+  "review": {
+    "status": "approved",
+    "rights": "reviewed",
+    "promptQuality": "reviewed",
+    "previewQuality": "reviewed",
+    "reviewedAt": "2026-07-30"
+  },
+  "featured": true,
+  "featuredVariantId": "pinterest-sculptural-color-set",
+  "publishedAt": "2026-07-30",
+  "translations": {
+    "zh": {
+      "title": "鼠尾草绿人体工学办公椅三平台合集",
+      "description": "同一把虚构的鼠尾草绿网背人体工学办公椅，分别适配 Amazon Home 白底主图、Wayfair 居家办公场景和 Pinterest 高级色块视觉。"
+    },
+    "zh-TW": {
+      "title": "鼠尾草綠人體工學辦公椅三平台合集",
+      "description": "同一張虛構的鼠尾草綠網背人體工學辦公椅，分別適配 Amazon Home 白底主圖、Wayfair 居家辦公情境與 Pinterest 高級色塊視覺。"
+    }
+  }
+}

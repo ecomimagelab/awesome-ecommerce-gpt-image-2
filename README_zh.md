@@ -40,7 +40,7 @@
 - **使用场景**
   - [生活方式场景](#usecases-lifestyle-scene) · [品牌首图](#usecases-branded-hero) · [平台主图](#usecases-main-image) · [社交电商广告](#usecases-social-ad) · [目录商品图](#usecases-catalog-image) · [模特上身](#usecases-on-model) · [功能卖点图](#usecases-feature-callout) · [细节与微距](#usecases-detail-macro)
 - **电商平台**
-  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [Amazon](#platforms-amazon) · [TikTok Shop](#platforms-tiktok-shop) · [小红书](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [天猫奢品](#platforms-tmall-luxury) · [Amazon Home](#platforms-amazon-home) · [Best Buy](#platforms-best-buy) · [Amazon Fashion](#platforms-amazon-fashion) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [天猫](#platforms-tmall) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [Wayfair](#platforms-wayfair) · [迪卡侬](#platforms-decathlon) · [Chewy](#platforms-chewy) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [户外零售](#platforms-outdoor-retail) · [Chrono24](#platforms-chrono24) · [eBay](#platforms-ebay) · [京东](#platforms-jd) · [Shopee](#platforms-shopee) · [Amazon A+](#platforms-amazon-a-plus) · [美团](#platforms-meituan) · [Uber Eats](#platforms-uber-eats)
+  - [Pinterest](#platforms-pinterest) · [Shopify](#platforms-shopify) · [Instagram Shop](#platforms-instagram-shop) · [Amazon](#platforms-amazon) · [TikTok Shop](#platforms-tiktok-shop) · [小红书](#platforms-xiaohongshu) · [Etsy](#platforms-etsy) · [Amazon Home](#platforms-amazon-home) · [天猫奢品](#platforms-tmall-luxury) · [Best Buy](#platforms-best-buy) · [Amazon Fashion](#platforms-amazon-fashion) · [Farfetch](#platforms-farfetch) · [Sephora](#platforms-sephora) · [天猫](#platforms-tmall) · [Wayfair](#platforms-wayfair) · [Amazon Grocery](#platforms-amazon-grocery) · [Amazon Sports](#platforms-amazon-sports) · [迪卡侬](#platforms-decathlon) · [Chewy](#platforms-chewy) · [Deliveroo](#platforms-deliveroo) · [DoorDash](#platforms-doordash) · [户外零售](#platforms-outdoor-retail) · [Chrono24](#platforms-chrono24) · [eBay](#platforms-ebay) · [京东](#platforms-jd) · [Shopee](#platforms-shopee) · [Amazon A+](#platforms-amazon-a-plus) · [美团](#platforms-meituan) · [Uber Eats](#platforms-uber-eats)
 
 ---
 
@@ -83,10 +83,10 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 提示词总数 | **281** |
-| 商品系列 | **73** |
+| 提示词总数 | **284** |
+| 商品系列 | **74** |
 | ⭐ 精选提示词 | **6** |
-| 生成预览图 | **281** |
+| 生成预览图 | **284** |
 | 商品行业 | **22** |
 | 电商平台 | **29** |
 | 最后更新 | **2026-07-30** |
@@ -99,9 +99,83 @@
 
 > 每次新发布的提示词都会优先完整展示在这里，并附上准确提示词和真实生成预览图。
 
+<a id="latest-ec-0074-pinterest-sculptural-color-set"></a>
+
+### No. 1: 家居与家具 — 鼠尾草绿人体工学办公椅三平台合集: PINTEREST SCULPTURAL COLOR SET
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+
+#### 描述
+
+同一把虚构的鼠尾草绿网背人体工学办公椅，分别适配 Amazon Home 白底主图、Wayfair 居家办公场景和 Pinterest 高级色块视觉。
+
+**社交电商广告 · Pinterest · 5:8**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: Pinterest save-worthy furniture design editorial, portrait 5:8.
+Primary request: Present exactly one fictional unbranded sage ergonomic office chair as a sculptural color-blocked design object.
+Product design: Preserve one rounded rectangular sage-green mesh backrest, one darker-sage horizontal lumbar pad, one warm-sand woven waterfall seat, two matte-graphite adjustable armrests, a satin-aluminum support structure, centered black gas lift, and one satin-aluminum five-spoke base with exactly five attached black twin-wheel caster assemblies. Add no headrest.
+Scene/backdrop: Use a minimalist gallery set with a matte oxblood-red limewash wall, deep cobalt-blue floor, and one large warm-apricot circular light shape cast on the wall behind the chair. Add no furniture, props, text, or decoration.
+Composition/framing: Use a low front three-quarter view. Show the entire chair from backrest top to all spokes and casters, centered slightly below the middle with generous oxblood negative space and clearly separated components. Do not crop the product.
+Lighting/mood: Use direct late-afternoon editorial sun creating one long crisp chair shadow, controlled cool cobalt floor bounce, a fine aluminum edge light, and rich sage-sand-oxblood-cobalt contrast. Keep the result premium architectural photography rather than CGI.
+Materials/textures: Render real mesh weave, woven upholstery, matte graphite polymer, satin aluminum, limewash texture, and a matte painted floor.
+Constraints: Exactly one chair; structurally plausible connections; five-spoke base and five casters remain complete and grounded.
+Avoid: No person, hand, desk, lamp, plant, second chair, pedestal, headrest, extra armrest, extra spoke, missing caster, detached wheel, bent column, floating part, readable text, letters, logo, brand, watermark, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Sage ergonomic chair in an oxblood, apricot, and cobalt sculptural gallery set](assets/prompts/home-sage-ergonomic-chair/preview-3.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-30
+- **语言:** en
+- **适用平台:** Pinterest
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 家居与家具 | 社交电商广告 | 5:8 |
+
+- **视觉风格:** 高端奢华, 极简干净, 建筑感
+- **背景类型:** 图形化布景
+- **素材用途:** 社交创意
+- **输入要求:** No reference image is required for this fictional unbranded chair; when adapting the prompts to a real SKU, use owned product photography and compare the generated structure, colors, materials, and wheel count before publication.
+- **商品保真项:**
+  - Preserve one softly rounded rectangular sage-green breathable mesh backrest and one integrated darker-sage horizontal lumbar pad.
+  - Preserve one warm-sand woven waterfall seat, two matte-graphite adjustable armrests, and the satin-aluminum support structure.
+  - Preserve one centered black gas-lift column and one satin-aluminum base with exactly five connected spokes and five black twin-wheel caster assemblies.
+  - Keep the chair headrest-free, structurally upright, fully connected, and completely unbranded.
+- **负面约束:** No person, hand, body part, headrest, second chair, extra armrest, extra spoke, missing caster, detached wheel, bent column, floating component, product crop, readable text, letters, logo, brand, trademark, watermark, fake UI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt, using the repository-owned white-background preview as an identity reference for visual consistency; no third-party preview image is redistributed.
+- Original three-platform prompt collection and generated previews created specifically for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0074](data/prompts/ec-0074-sage-ergonomic-office-chair-platform-set.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
 <a id="latest-ec-0073-pinterest-brutalist-courtyard"></a>
 
-### No. 1: 园艺与花器 — 陶土红橄榄树花器粗野主义庭院图: PINTEREST BRUTALIST COURTYARD
+### No. 2: 园艺与花器 — 陶土红橄榄树花器粗野主义庭院图: PINTEREST BRUTALIST COURTYARD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -177,7 +251,7 @@ Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root
 
 <a id="latest-ec-0072-chrono24-marble-collector"></a>
 
-### No. 2: 腕表 — 深青绿方形机械表收藏家静物图: CHRONO24 MARBLE COLLECTOR
+### No. 3: 腕表 — 深青绿方形机械表收藏家静物图: CHRONO24 MARBLE COLLECTOR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Chrono24](https://img.shields.io/badge/Platform-Chrono24-6857ff)
 
@@ -251,7 +325,7 @@ Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date wind
 
 <a id="latest-ec-0071-deliveroo-summer-overhead"></a>
 
-### No. 3: 食品与饮料 — 炙烤玉米塔可夏日俯拍图: DELIVEROO SUMMER OVERHEAD
+### No. 4: 食品与饮料 — 炙烤玉米塔可夏日俯拍图: DELIVEROO SUMMER OVERHEAD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Deliveroo](https://img.shields.io/badge/Platform-Deliveroo-6857ff)
 
@@ -326,7 +400,7 @@ Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cut
 
 <a id="latest-ec-0070-tmall-luxury-blue-hour-terminal"></a>
 
-### No. 4: 旅行与箱包 — 杏橙色铝合金登机箱机场主视觉: TMALL LUXURY BLUE-HOUR TERMINAL
+### No. 5: 旅行与箱包 — 杏橙色铝合金登机箱机场主视觉: TMALL LUXURY BLUE-HOUR TERMINAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -398,80 +472,6 @@ Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra whe
 
 ---
 
-<a id="latest-ec-0069-amazon-fashion-volcanic-editorial"></a>
-
-### No. 5: 鞋履 — 矿物灰越野跑鞋火山岩编辑图: AMAZON FASHION VOLCANIC EDITORIAL
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
-
-#### 描述
-
-面向 Amazon Fashion 的鞋履静物图，在黑色玄武岩和铁锈色矿物粉尘场景中展示一双结构完整的矿物灰越野跑鞋。
-
-**目录商品图 · Amazon Fashion · 4:5**
-
-#### 提示词
-
-```text
-Use case: product-mockup.
-Asset type: Amazon Fashion footwear editorial listing image, portrait 4:5.
-Primary request: Create one ultra-photorealistic premium still-life photograph of exactly one matching pair of fictional unbranded technical trail-running shoes.
-Product design: Show two shoes in mineral-gray engineered mesh with pale-sage fused overlays, one continuous burnt-orange heel pull tab per shoe, charcoal round laces threaded through six paired eyelets per shoe, a sculpted warm-white foam midsole, and a dark graphite lugged rubber outsole. Show no logo, text, letter, or symbol.
-Scene/backdrop: Use a sculptural volcanic-stone set with one low black basalt slab, fine rust-colored mineral dust, and a distant soft sage gradient backdrop. Add no plants or outdoor landscape.
-Composition/framing: Use a portrait 4:5 low three-quarter product view. Place one shoe upright in front at a slight outward angle and the matching shoe behind it in a complementary side profile. Keep both complete shoes, both soles, both heel tabs, and all laces visible; let the products fill about 70% of the frame.
-Lighting/mood: Use precise warm sunrise edge light with cool soft fill, premium athletic-editorial contrast, believable contact shadows, and subtle airborne dust only in the far background.
-Materials/textures: Render woven mesh, bonded overlays, matte lace fibers, fine foam cells, deep rubber tread, porous basalt, and dry mineral powder.
-Product invariants: Preserve exactly two matching shoes with the same design and color, six paired eyelets and one heel tab per shoe, continuous sole construction, and natural neatly threaded laces.
-Constraints: Keep footwear geometry commercially plausible; openings, tongues, toe boxes, midsoles, and outsoles must connect correctly; no floating shoe or impossible lace path.
-Avoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, extra lace, melted sole, distorted toe, mismatched pair, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Matching mineral-gray trail shoes displayed on black basalt and rust mineral dust](assets/prompts/footwear-mineral-trail-shoes/preview-1.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-29
-- **语言:** en
-- **适用平台:** Amazon Fashion
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 鞋履 | 目录商品图 | 4:5 |
-
-- **视觉风格:** 户外机能, 编辑大片, 自然有机
-- **背景类型:** 天然材质
-- **素材用途:** 目录商品图
-- **输入要求:** No reference image is required for this fictional unbranded shoe design; use owned product photography when adapting it to a real SKU.
-- **商品保真项:**
-  - Preserve exactly one matching pair of mineral-gray mesh trail shoes with pale-sage overlays.
-  - Keep one burnt-orange heel tab, six paired eyelets, charcoal laces, warm-white midsole, and graphite lugged outsole per shoe.
-  - Keep both products complete and grounded with plausible openings, tongues, toe boxes, midsoles, outsoles, and lace paths.
-- **负面约束:** No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, extra lace, melted sole, distorted toe, mismatched pair, floating product, readable text, brand, logo, trademark, watermark, collage, split screen, frame, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0069](data/prompts/ec-0069-mineral-trail-shoes-volcanic-editorial.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
 ---
 
 <a id="featured-prompts"></a>
@@ -480,9 +480,83 @@ Avoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, 
 
 > ⭐ 由团队精选，重点保证电商视觉质量与提示词可复现性。
 
+<a id="featured-ec-0074-pinterest-sculptural-color-set"></a>
+
+### No. 1: 家居与家具 — 鼠尾草绿人体工学办公椅三平台合集: PINTEREST SCULPTURAL COLOR SET
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
+
+#### 描述
+
+同一把虚构的鼠尾草绿网背人体工学办公椅，分别适配 Amazon Home 白底主图、Wayfair 居家办公场景和 Pinterest 高级色块视觉。
+
+**社交电商广告 · Pinterest · 5:8**
+
+#### 提示词
+
+```text
+Use case: product-mockup.
+Asset type: Pinterest save-worthy furniture design editorial, portrait 5:8.
+Primary request: Present exactly one fictional unbranded sage ergonomic office chair as a sculptural color-blocked design object.
+Product design: Preserve one rounded rectangular sage-green mesh backrest, one darker-sage horizontal lumbar pad, one warm-sand woven waterfall seat, two matte-graphite adjustable armrests, a satin-aluminum support structure, centered black gas lift, and one satin-aluminum five-spoke base with exactly five attached black twin-wheel caster assemblies. Add no headrest.
+Scene/backdrop: Use a minimalist gallery set with a matte oxblood-red limewash wall, deep cobalt-blue floor, and one large warm-apricot circular light shape cast on the wall behind the chair. Add no furniture, props, text, or decoration.
+Composition/framing: Use a low front three-quarter view. Show the entire chair from backrest top to all spokes and casters, centered slightly below the middle with generous oxblood negative space and clearly separated components. Do not crop the product.
+Lighting/mood: Use direct late-afternoon editorial sun creating one long crisp chair shadow, controlled cool cobalt floor bounce, a fine aluminum edge light, and rich sage-sand-oxblood-cobalt contrast. Keep the result premium architectural photography rather than CGI.
+Materials/textures: Render real mesh weave, woven upholstery, matte graphite polymer, satin aluminum, limewash texture, and a matte painted floor.
+Constraints: Exactly one chair; structurally plausible connections; five-spoke base and five casters remain complete and grounded.
+Avoid: No person, hand, desk, lamp, plant, second chair, pedestal, headrest, extra armrest, extra spoke, missing caster, detached wheel, bent column, floating part, readable text, letters, logo, brand, watermark, collage, split screen, frame, or border.
+```
+
+#### 生成预览图
+
+##### 图片 1
+
+![Sage ergonomic chair in an oxblood, apricot, and cobalt sculptural gallery set](assets/prompts/home-sage-ergonomic-chair/preview-3.png)
+
+#### 详细信息
+
+- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
+- **来源:** 本仓库原创内容
+- **发布日期:** 2026-07-30
+- **语言:** en
+- **适用平台:** Pinterest
+- **许可证:** CC-BY-4.0
+
+<details>
+<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
+
+| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
+|---|---|---|---|
+| `text-to-image` | 家居与家具 | 社交电商广告 | 5:8 |
+
+- **视觉风格:** 高端奢华, 极简干净, 建筑感
+- **背景类型:** 图形化布景
+- **素材用途:** 社交创意
+- **输入要求:** No reference image is required for this fictional unbranded chair; when adapting the prompts to a real SKU, use owned product photography and compare the generated structure, colors, materials, and wheel count before publication.
+- **商品保真项:**
+  - Preserve one softly rounded rectangular sage-green breathable mesh backrest and one integrated darker-sage horizontal lumbar pad.
+  - Preserve one warm-sand woven waterfall seat, two matte-graphite adjustable armrests, and the satin-aluminum support structure.
+  - Preserve one centered black gas-lift column and one satin-aluminum base with exactly five connected spokes and five black twin-wheel caster assemblies.
+  - Keep the chair headrest-free, structurally upright, fully connected, and completely unbranded.
+- **负面约束:** No person, hand, body part, headrest, second chair, extra armrest, extra spoke, missing caster, detached wheel, bent column, floating component, product crop, readable text, letters, logo, brand, trademark, watermark, fake UI, collage, split screen, frame, or border.
+
+**来源与版权**
+
+- Generated specifically for this repository from the recorded standalone prompt, using the repository-owned white-background preview as an identity reference for visual consistency; no third-party preview image is redistributed.
+- Original three-platform prompt collection and generated previews created specifically for this repository; no external preview asset is included.
+- [visual-research](docs/VISUAL_RESEARCH.md)
+- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
+- **商品系列:** [ec-0074](data/prompts/ec-0074-sage-ergonomic-office-chair-platform-set.json)
+
+</details>
+
+**[🚀 立即体验 →](https://www.pixpix.com/)**
+
+---
+
 <a id="featured-ec-0073-pinterest-brutalist-courtyard"></a>
 
-### No. 1: 园艺与花器 — 陶土红橄榄树花器粗野主义庭院图: PINTEREST BRUTALIST COURTYARD
+### No. 2: 园艺与花器 — 陶土红橄榄树花器粗野主义庭院图: PINTEREST BRUTALIST COURTYARD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Pinterest](https://img.shields.io/badge/Platform-Pinterest-6857ff)
 
@@ -558,7 +632,7 @@ Avoid: No person, hand, second plant, extra planter, fruit, flower, exposed root
 
 <a id="featured-ec-0072-chrono24-marble-collector"></a>
 
-### No. 2: 腕表 — 深青绿方形机械表收藏家静物图: CHRONO24 MARBLE COLLECTOR
+### No. 3: 腕表 — 深青绿方形机械表收藏家静物图: CHRONO24 MARBLE COLLECTOR
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Chrono24](https://img.shields.io/badge/Platform-Chrono24-6857ff)
 
@@ -632,7 +706,7 @@ Avoid: No wrist, hand, second watch, extra crown, numeral, word, logo, date wind
 
 <a id="featured-ec-0071-deliveroo-summer-overhead"></a>
 
-### No. 3: 食品与饮料 — 炙烤玉米塔可夏日俯拍图: DELIVEROO SUMMER OVERHEAD
+### No. 4: 食品与饮料 — 炙烤玉米塔可夏日俯拍图: DELIVEROO SUMMER OVERHEAD
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Deliveroo](https://img.shields.io/badge/Platform-Deliveroo-6857ff)
 
@@ -707,7 +781,7 @@ Avoid: No hand, person, fourth taco, missing taco, second plate, whole lime, cut
 
 <a id="featured-ec-0070-tmall-luxury-blue-hour-terminal"></a>
 
-### No. 4: 旅行与箱包 — 杏橙色铝合金登机箱机场主视觉: TMALL LUXURY BLUE-HOUR TERMINAL
+### No. 5: 旅行与箱包 — 杏橙色铝合金登机箱机场主视觉: TMALL LUXURY BLUE-HOUR TERMINAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-天猫奢品](https://img.shields.io/badge/Platform-%E5%A4%A9%E7%8C%AB%E5%A5%A2%E5%93%81-6857ff)
 
@@ -781,7 +855,7 @@ Avoid: No person, hand, second suitcase, luggage cart, floating wheel, extra whe
 
 <a id="featured-ec-0069-amazon-fashion-volcanic-editorial"></a>
 
-### No. 5: 鞋履 — 矿物灰越野跑鞋火山岩编辑图: AMAZON FASHION VOLCANIC EDITORIAL
+### No. 6: 鞋履 — 矿物灰越野跑鞋火山岩编辑图: AMAZON FASHION VOLCANIC EDITORIAL
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Amazon Fashion](https://img.shields.io/badge/Platform-Amazon_Fashion-6857ff)
 
@@ -853,82 +927,6 @@ Avoid: No foot, person, hand, sock, third shoe, missing shoe, duplicate tongue, 
 
 ---
 
-<a id="featured-ec-0068-shopify-colorful-bathroom"></a>
-
-### No. 6: 家居与家具 — 橄榄绿三层收纳车彩色浴室场景: SHOPIFY COLORFUL BATHROOM
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue) ![⭐-精选](https://img.shields.io/badge/%E2%AD%90-%E7%B2%BE%E9%80%89-gold) ![Platform-Shopify](https://img.shields.io/badge/Platform-Shopify-6857ff)
-
-#### 描述
-
-面向 Shopify 的设计感家居收纳主视觉，在玫瑰与酒红色浴室中完整展示三层托盘、四条支腿和四个橙色脚轮。
-
-**生活方式场景 · Shopify · 4:5**
-
-#### 提示词
-
-```text
-Use case: photorealistic-natural.
-Asset type: Shopify home-organization lifestyle hero, portrait 4:5.
-Primary request: Create one ultra-photorealistic premium interior product photograph for exactly one fictional unbranded modular rolling storage cart.
-Product design: Use one slim three-tier cart in muted olive powder-coated steel, with three identical shallow rounded trays, four straight tubular legs, two arched side handles integrated into the frame, and exactly four small burnt-orange caster wheels touching the floor. All tray-to-leg and leg-to-wheel connections must be continuous and structurally plausible.
-Contents: Arrange a restrained set of folded cream hand towels, two amber glass bottles with blank label-free surfaces, one natural-bristle brush, and three rolled sage washcloths across the trays. Show no readable packaging.
-Scene/backdrop: Use a characterful contemporary bathroom with a burgundy micro-cement floor, pale rose limewash walls, one fluted-glass partition softly out of focus, and a narrow stripe of morning sunlight. Show no toilet, bathtub, sink, or person.
-Style/medium: Use elevated colorful-interior editorial photography with design-magazine sophistication and warm lived-in realism.
-Composition/framing: Use a portrait 4:5 eye-level three-quarter view. Show the entire cart including all four wheels, the complete frame, and all three trays. Let the cart fill about 65% of the frame and use negative space with architectural color blocking.
-Lighting/mood: Use warm directional morning light, soft deep shadows, olive-and-burgundy color harmony, and polished but natural contrast.
-Materials/textures: Render powder-coated steel, matte micro-cement, fluffy cotton, amber glass, soft limewash, and fluted glass.
-Product invariants: Preserve exactly one cart, three trays, four legs, two handles, and four wheels.
-Constraints: Keep a straight vertical frame, level trays, grounded wheels, realistic load and shadows, and unobstructed structural connections.
-Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, bathroom fixtures, readable text, letters, numbers, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
-```
-
-#### 生成预览图
-
-##### 图片 1
-
-![Olive three-tier rolling storage cart in a rose-and-burgundy bathroom](assets/prompts/home-olive-storage-cart/preview-1.png)
-
-#### 详细信息
-
-- **作者:** [Ecommerce GPT Image Prompts Studio](https://github.com/ecomimagelab)
-- **来源:** 本仓库原创内容
-- **发布日期:** 2026-07-29
-- **语言:** en
-- **适用平台:** Shopify
-- **许可证:** CC-BY-4.0
-
-<details>
-<summary><strong>生产参数、商品保真项与溯源信息</strong></summary>
-
-| 生成模式 | 商品行业 | 使用场景 | 宽高比 |
-|---|---|---|---|
-| `text-to-image` | 家居与家具 | 生活方式场景 | 4:5 |
-
-- **视觉风格:** 建筑感, 静谧生活, 编辑大片
-- **背景类型:** 家居空间
-- **素材用途:** 品牌首图
-- **输入要求:** No reference image is required for this fictional unbranded cart; use owned product and interior photography when adapting it to a real storefront.
-- **商品保真项:**
-  - Preserve one muted-olive powder-coated steel cart with exactly three identical shallow rounded trays.
-  - Preserve four straight tubular legs, two arched side handles, and exactly four burnt-orange caster wheels touching the floor.
-  - Keep the frame straight, trays level, wheels grounded, and every tray-to-leg and leg-to-wheel connection continuous.
-- **负面约束:** No person, hand, extra wheel, missing wheel, bent frame, floating shelf, warped tray, duplicate cart, toilet, bathtub, sink, readable text, letter, number, label, brand, logo, trademark, watermark, collage, split screen, frame, or border.
-
-**来源与版权**
-
-- Generated specifically for this repository from the recorded standalone prompt; no third-party preview image is redistributed.
-- Original prompt and generated preview created for this repository; no external preview asset is included.
-- [visual-research](docs/VISUAL_RESEARCH.md)
-- **平台规则状态:** Platform names identify intended visual treatment only; verify current listing and advertising requirements before publication.
-- **商品系列:** [ec-0068](data/prompts/ec-0068-olive-three-tier-cart-bathroom.json)
-
-</details>
-
-**[🚀 立即体验 →](https://www.pixpix.com/)**
-
----
-
 <a id="all-prompts"></a>
 
 ## 全部提示词
@@ -937,6 +935,7 @@ Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf,
 
 | 预览图 | 商品系列 | 商品行业 | 提示词数量 |
 |---|---|---|---:|
+| [![Sage mesh ergonomic office chair with sand seat and five-spoke aluminum base on white](assets/prompts/home-sage-ergonomic-chair/preview-1.png)](catalog/ec-0074-sage-ergonomic-office-chair-platform-set.md) | [**鼠尾草绿人体工学办公椅三平台合集**](catalog/ec-0074-sage-ergonomic-office-chair-platform-set.md)<br>2026-07-30 | 家居与家具 | **3** |
 | [![Terracotta self-watering planter with dwarf olive tree in a cobalt-tiled courtyard](assets/prompts/garden-terracotta-olive-planter/preview-1.png)](catalog/ec-0073-terracotta-olive-planter-courtyard.md) | [**陶土红橄榄树花器粗野主义庭院图**](catalog/ec-0073-terracotta-olive-planter-courtyard.md)<br>2026-07-29 | 园艺与花器 | **3** |
 | [![Rectangular platinum mechanical watch with petrol-green dial on dark marble](assets/prompts/watch-petrol-rectangle/preview-1.png)](catalog/ec-0072-petrol-rectangle-watch-collector-still-life.md) | [**深青绿方形机械表收藏家静物图**](catalog/ec-0072-petrol-rectangle-watch-collector-still-life.md)<br>2026-07-29 | 腕表 | **3** |
 | [![Three blue-corn tacos with charred corn and avocado on an aubergine plate](assets/prompts/food-charred-corn-tacos/preview-1.png)](catalog/ec-0071-charred-corn-tacos-overhead.md) | [**炙烤玉米塔可夏日俯拍图**](catalog/ec-0071-charred-corn-tacos-overhead.md)<br>2026-07-29 | 食品与饮料 | **3** |
@@ -1011,7 +1010,7 @@ Avoid: No person, hands, extra wheel, missing wheel, bent frame, floating shelf,
 | [![Technical jacket in a flash-lit fisheye streetwear scene](assets/prompts/fashion-jacket/preview-1.png)](catalog/ec-0002-social-native-technical-jacket-triptych.md) | [**社交平台原生机能夹克三场景**](catalog/ec-0002-social-native-technical-jacket-triptych.md)<br>2026-07-20 | 服装 | **3** |
 | [![Celadon serum framed by a sculptural arc of water](assets/prompts/beauty-serum/preview-1.png)](catalog/ec-0001-platform-native-serum-campaign-triptych.md) | [**平台原生精华液三场景艺术指导**](catalog/ec-0001-platform-native-serum-campaign-triptych.md)<br>2026-07-20 | 美妆与护肤 | **3** |
 
-> 提示词总数: **281** · 查看完整系列: click any preview or collection title.
+> 提示词总数: **284** · 查看完整系列: click any preview or collection title.
 
 <a id="how-to-contribute"></a>
 
